@@ -18,7 +18,7 @@ Python. Run each script from the repository root.
 
 ### Method in six lines
 
-1. Landrace coordinates shared by 10 or more accessions are treated as place centroids and dropped, as in Luigi Guarino's analysis.
+1. Landrace coordinates shared by 10 or more accessions are treated as place centroids and dropped, as in Guarino (2026).
 2. Each record takes the climate of its 0.05° cell. Rainfall is the yearly mean of CHIRPS v3 and temperature the mean daily maximum and minimum of CHIRTS-ERA5, both for 2014 to 2023.
 3. Cells with a day-night range under 5 °C are treated as water and left out.
 4. Climate distance is Euclidean in log rainfall, day temperature and night temperature, each standardised with the landrace cells.

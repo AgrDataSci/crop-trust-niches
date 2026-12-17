@@ -37,7 +37,7 @@ p,ul,ol{max-width:46rem;margin:0} a{color:var(--accent)} li{margin:.25rem 0}
     <div class="kicker">Collection gap analysis, December 2026</div>
     <h1>Does the cowpea collection cover the climates where cowpea is grown?</h1>
     <p class="lede">Almost entirely. Of 999 production cells in the core cowpea area, 984 have a close climate match among the collection sites of landrace accessions. The 15 that do not are all in eastern Niger.</p>
-    <p class="byline">Prepared by Kauê de Sousa with Claude, on the data of the 2024 study for the Global Crop Diversity Trust by Julian Ramirez-Villegas, Kauê de Sousa and Hannes Gaisberger. It follows Luigi Guarino's post <a href="https://agro.biodiver.se/2026/12/probing-the-climatic-envelope-of-cowpea/">Probing the climatic envelope of cowpea</a>. Climate values fetched on 2026-12-17.</p>
+    <p class="byline">Prepared by Kauê de Sousa with Claude, on the data of the 2024 study for the Global Crop Diversity Trust by Julian Ramirez-Villegas, Kauê de Sousa and Hannes Gaisberger. It follows the blog post by Guarino (2026), <a href="https://agro.biodiver.se/2026/12/probing-the-climatic-envelope-of-cowpea/">Probing the climatic envelope of cowpea</a>. Climate values fetched on 2026-12-17.</p>
   </section>
 </header>
 
@@ -144,10 +144,10 @@ details summary{cursor:pointer;color:var(--accent);font-weight:500}
 </section>
 
 <section>
-  <h2>The extremes, next to Luigi's counts</h2>
-  <p>Luigi counted accessions in the corners of the African envelope, using the hottest, coldest, driest and wettest tenth. The same rule on this dataset gives a similar picture.</p>
+  <h2>The extremes, next to the counts in Guarino (2026)</h2>
+  <p>Guarino (2026) counted accessions in the corners of the African envelope, using the hottest, coldest, driest and wettest tenth. The same rule on this dataset gives a similar picture.</p>
   <div class="tablewrap"><table>
-    <thead><tr><th>Corner</th><th>This analysis (landraces, five databases)</th><th>Luigi's post (IITA accessions)</th></tr></thead>
+    <thead><tr><th>Corner</th><th>This analysis (landraces, five databases)</th><th>Guarino 2026 (IITA accessions)</th></tr></thead>
     <tbody>
       <tr><td>Hot and dry</td><td>214 in 73 cells</td><td>148 in 51 cells</td></tr>
       <tr><td>Cold and wet</td><td>67 in 33 cells</td><td>71 in 10 cells</td></tr>
@@ -195,12 +195,12 @@ th button::after{content:" \2195";opacity:.5}
     <li>All 5,773 cells were answered by the environment data server in 31 calls. 5,661 are usable. 110 were set aside as water or coast (day-night range under 5 °C) and 2 have no values.</li>
     <li>60 cells were asked a second time in separate calls. Every value matched.</li>
     <li>4,278 cells were compared with their neighbours within 0.3°. 8 differ strongly, all in mountain areas where that is expected.</li>
-    <li>190 coordinates shared by 10 or more accessions (4,343 records) were dropped as place centroids, the rule Luigi used.</li>
+    <li>190 coordinates shared by 10 or more accessions (4,343 records) were dropped as place centroids, the rule used by Guarino (2026).</li>
     <li>97 lone accessions with climates far from every other one are listed for a coordinate check and were kept out of the shortlist.</li>
   </ul>
   <h3>Limits</h3>
   <ul>
-    <li>Values are 10-year means, not growing-season values. Luigi's first suggestion, growing-season windows, remains open. It needs daily values, which the workspace of this analysis could not download.</li>
+    <li>Values are 10-year means, not growing-season values. Growing-season windows, the first next step named by Guarino (2026), remain open. It needs daily values, which the workspace of this analysis could not download.</li>
     <li>CHIRTS-ERA5 is an experimental product and may run warm at some highland sites.</li>
     <li>The window 2014 to 2023 is the recent climate. It is not the climate at collection and not a projection.</li>
     <li>The production set describes the West African core. Smaller production areas in East and Southern Africa, Asia and the Americas are not in it.</li>
@@ -216,7 +216,7 @@ th button::after{content:" \2195";opacity:.5}
 <section>
   <h2>Data and code</h2>
   <p>Everything is in <a href="https://github.com/AgrDataSci/crop-trust-niches">AgrDataSci/crop-trust-niches</a>. The result tables are in <code>output/cowpea-envelope</code>, the scripts in <code>script/cowpea-envelope</code> and every answer of the climate server in <code>data/environment/cowpea/raw</code>. The page is rebuilt from the result tables by <code>06-build-site.py</code>.</p>
-  <p>Generated with AI through <a href="https://doi.org/10.5281/zenodo.24011051">maniva</a>, an open commons for agricultural research, and its <a href="https://doi.org/10.5281/zenodo.25092615">environment data layer</a>. Rainfall from CHIRPS v3 (Funk et al. 2026, <a href="https://doi.org/10.15780/G2JQ0P">doi 10.15780/G2JQ0P</a>). Temperature from <a href="https://huggingface.co/datasets/CGIAR-CDH/chirts-era5-daily">CHIRTS-ERA5</a>. Landraces from Ramirez-Villegas et al. (2022, <a href="https://doi.org/10.1038/s41477-022-01144-8">Nature Plants</a>). Production areas from MapSPAM 2010 v2.0 (<a href="https://doi.org/10.7910/DVN/PRFF8V">IFPRI 2019</a>).</p>
+  <p>Generated with AI through <a href="https://doi.org/10.5281/zenodo.24011051">maniva</a>, an open commons for agricultural research, and its <a href="https://doi.org/10.5281/zenodo.25092615">environment data layer</a>. Rainfall from CHIRPS v3 (Funk et al. 2026, <a href="https://doi.org/10.15780/G2JQ0P">doi 10.15780/G2JQ0P</a>). Temperature from <a href="https://huggingface.co/datasets/CGIAR-CDH/chirts-era5-daily">CHIRTS-ERA5</a>. Guarino L (2026), <a href="https://agro.biodiver.se/2026/12/probing-the-climatic-envelope-of-cowpea/">Probing the climatic envelope of cowpea</a>, Agricultural Biodiversity Weblog. Landraces from Ramirez-Villegas et al. (2022, <a href="https://doi.org/10.1038/s41477-022-01144-8">Nature Plants</a>). Production areas from MapSPAM 2010 v2.0 (<a href="https://doi.org/10.7910/DVN/PRFF8V">IFPRI 2019</a>).</p>
 </section>
 
 </main>

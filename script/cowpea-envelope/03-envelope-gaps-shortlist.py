@@ -113,7 +113,7 @@ for g, col in [("landrace", "n_landrace"), ("wild", "n_wild"), ("production", "n
 env = pd.DataFrame(rows, columns=["group", "variable", "cells", "min", "p05", "p25", "median", "p75", "p95", "max"])
 env.to_csv(OUT / "envelope-summary.csv", index=False)
 
-# --- joint extremes, the way Luigi Guarino counted them (Africa, top and bottom 10 per cent) ------
+# --- joint extremes, counted as in Guarino (2026) (Africa, top and bottom 10 per cent) ------
 la = use[(use.n_landrace > 0) & use.africa & ~use.arid]
 hot, cold = la.tmean_c >= la.tmean_c.quantile(0.9), la.tmean_c <= la.tmean_c.quantile(0.1)
 dry, wet = la.rain_mm_year <= la.rain_mm_year.quantile(0.1), la.rain_mm_year >= la.rain_mm_year.quantile(0.9)

@@ -16,7 +16,7 @@ Words such as cell, climate distance and gap are explained in the [glossary](#gl
 
 ## What the cowpea analysis found
 
-The analysis follows Luigi Guarino's post [Probing the climatic envelope of cowpea](https://agro.biodiver.se/2026/12/probing-the-climatic-envelope-of-cowpea/) and extends it. It uses the same climate window (2014 to 2023) and the same sources (CHIRPS v3 rainfall and CHIRTS-ERA5 temperature), fetched through the environment data layer of [maniva](https://github.com/AgrDataSci/maniva).
+The analysis follows the blog post by Guarino (2026), [Probing the climatic envelope of cowpea](https://agro.biodiver.se/2026/12/probing-the-climatic-envelope-of-cowpea/) and extends it. It uses the same climate window (2014 to 2023) and the same sources (CHIRPS v3 rainfall and CHIRTS-ERA5 temperature), fetched through the environment data layer of [maniva](https://github.com/AgrDataSci/maniva).
 
 | Question | Answer |
 |---|---|
@@ -29,9 +29,9 @@ The analysis follows Luigi Guarino's post [Probing the climatic envelope of cowp
 
 The result agrees with the first recommendation of the 2024 report, which named the Sahel as the priority for new collecting, and it now carries numbers and coordinates.
 
-### What is different from Luigi's analysis
+### What is different from Guarino (2026)
 
-| Luigi's post | This analysis |
+| Guarino (2026) | This analysis |
 |---|---|
 | 15,326 IITA accessions from Genesys | 12,015 landrace records from five databases (Genesys, IITA, WIEWS, GBIF, USDA) and 1,513 wild cowpea records, already in this repository |
 | Half-degree cells | The 0.05° cells of the climate grids, about 5 km |
@@ -40,7 +40,7 @@ The result agrees with the first recommendation of the 2024 report, which named 
 | Oases and irrigated sites removed by judgement | One rule. Sites under 250 mm per year are left out of the shortlist |
 | 50 accessions chosen with Claude | 50 accessions chosen by a stated algorithm that anyone can rerun |
 
-One item on Luigi's list remains open. Growing-season windows need daily weather, and the workspace where this analysis ran could not download daily tables (see [Limits](#limits)). The analysis therefore uses 10-year means, as Luigi's did.
+One item on the list of next steps in Guarino (2026) remains open. Growing-season windows need daily weather, and the workspace where this analysis ran could not download daily tables (see [Limits](#limits)). The analysis therefore uses 10-year means, as the post did.
 
 ## Repository map
 
@@ -110,6 +110,7 @@ Cite the data sources for any value you use.
 - Youngberg B, de Sousa K. Environmental data access for research. AI-ready tools for weather, soil and elevation. https://doi.org/10.5281/zenodo.25092615
 - Funk C et al. (2026). The Climate Hazards Center Infrared Precipitation with Stations, Version 3. Scientific Data 13, 718. Data https://doi.org/10.15780/G2JQ0P
 - CHIRTS-ERA5 daily temperature, Climate Hazards Center, redistributed at https://huggingface.co/datasets/CGIAR-CDH/chirts-era5-daily (accessed 17 December 2026)
+- Guarino L (2026). Probing the climatic envelope of cowpea. Agricultural Biodiversity Weblog. https://agro.biodiver.se/2026/12/probing-the-climatic-envelope-of-cowpea/
 - Ramirez-Villegas J et al. (2022). State of ex situ conservation of landrace groups of 25 major crops. Nature Plants 8, 491-499. https://doi.org/10.1038/s41477-022-01144-8
 - Castañeda-Álvarez NP et al. (2016). Global conservation priorities for crop wild relatives. Nature Plants 2, 1-6.
 - IFPRI (2019). Global Spatially-Disaggregated Crop Production Statistics Data for 2010 Version 2.0. https://doi.org/10.7910/DVN/PRFF8V

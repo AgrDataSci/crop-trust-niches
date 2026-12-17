@@ -18,11 +18,11 @@ DOCS = ROOT / "docs"                           # website
 CROP = "Cowpea"            # file name in data/landrace-processed and data/cwr-processed
 SPAM_CODE = "cowp"         # crop code in data/spam-production-areas-sampled-points.csv
 GRID = 0.05                # degrees, the CHIRPS v3 and CHIRTS-ERA5 grid
-RECENT = ("2014-01-01", "2023-12-31")   # the window Luigi Guarino used
+RECENT = ("2014-01-01", "2023-12-31")   # the window used by Guarino (2026)
 SHARED_COORD = 10          # a coordinate carrying this many accessions or more is treated as a place centroid
 N_PRODUCTION = 1000        # production pixels drawn from each of the two production files in data/
 SEED = 20261217
-WATER_DTR = 5.0            # °C, a cell with a smaller day-night range is treated as water (Luigi's rule)
+WATER_DTR = 5.0            # °C, a cell with a smaller day-night range is treated as water (rule of Guarino 2026)
 GAP_QUANTILE = 0.95        # a production cell is a gap beyond this quantile of distances inside the collection
 N_SHORTLIST = 50
 
