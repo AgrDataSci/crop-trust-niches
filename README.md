@@ -135,11 +135,11 @@ Julian Ramirez-Villegas, Kauê de Sousa and Hannes Gaisberger, Alliance of Biove
 
 ### The 2026 analysis
 
-Kauê de Sousa and Marie-Angélique Laporte prepared the climate envelopes, the gap analysis and the website in December 2026, with Claude (Anthropic) as AI assistant, on the data of the 2024 study. The approach follows Luigi Guarino, who set the question and the method for cowpea in his blog post. Brayden Youngberg and Kauê de Sousa built the environment data layer of maniva that supplied the climate.
+Kauê de Sousa and Marie-Angélique Laporte, Alliance of Bioversity International and CIAT, prepared the climate envelopes, the gap analysis and the website in December 2026, with Claude (Anthropic) as AI assistant, on the data of the 2024 study. The approach follows Luigi Guarino, who set the question and the method for cowpea in his blog post. Brayden Youngberg and Kauê de Sousa built the environment data layer of maniva that supplied the climate.
 
 To cite this repository, name the 2024 report above and the repository address. It has no DOI and no licence file yet.
 
-> de Sousa K, Laporte M-A (2026). crop-trust-niches. Climate envelopes of crop collections and their gaps against production areas. https://github.com/AgrDataSci/crop-trust-niches
+> de Sousa K, Laporte M-A (2026). crop-trust-niches. Climate envelopes of crop collections and their gaps against production areas. Alliance of Bioversity International and CIAT. https://github.com/AgrDataSci/crop-trust-niches
 
 ### Data and tools this work rests on
 
