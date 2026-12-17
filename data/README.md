@@ -39,17 +39,17 @@ Everything the analyses read. Large rasters are not in the repository. `script/R
 | `final_lat`, `final_lon`, `hascoord` | Coordinates and whether they exist. `\N` marks a missing value |
 | `provider_institute_id`, `source` | Provider and record type |
 
-## Files of the cowpea analysis, in `environment/cowpea/`
+## Files of the 2026 analysis, in `environment/all-crops/`
 
 | File | Rows | What it is |
 |---|---|---|
-| `accessions.csv` | 9,185 | Landrace and wild cowpea records kept after cleaning, each with its cell |
-| `cells.csv` | 5,773 | Grid cells with the number of landraces, wild records and production pixels they hold |
-| `cleaning-log.csv` | 18 | Counts at each cleaning step |
-| `requests/*.json` | 30 files | The cells in batches of 200, as sent to the environment data server |
-| `raw/answer-*.txt` | 31 files | Every answer of the server, as received on 17 December 2026 |
-| `raw-check/check-*.txt` | 2 files | A second request for 60 cells, used as a check |
-| `climate-2014-2023.csv` | 5,773 | One row per cell with the climate values and the flags below |
+| `cells.csv` | 59,514 | Every 0.05° cell that any crop needs, with its identifier and centre |
+| `membership.csv` | one per cell and crop | Number of landrace records, wild relative records and production pixels of each crop in each cell |
+| `accessions/<crop>.csv.gz` | one per record kept | Landrace and wild relative records after cleaning, each with its cell |
+| `cleaning-log.csv` | | Counts at each cleaning step, per crop |
+| `climate-2014-2023.csv` | 59,514 | One row per cell with the climate values and the flags below |
+| `climate-monthly-means-2014-2023.parquet` | 59,514 | Mean rainfall, maximum and minimum temperature of each calendar month |
+| `cell-geography.csv` | 59,514 | Country and region of each cell, from `world-map/world_borders_adm0.shp` |
 | `climate-provenance.json` | | Sources, period, retrieval date and counts |
 
 ### Columns of `climate-2014-2023.csv`
@@ -57,15 +57,21 @@ Everything the analyses read. Large rasters are not in the repository. `script/R
 | Column | Unit | Meaning |
 |---|---|---|
 | `id`, `lat`, `lon` | degrees | Cell identifier and centre |
-| `n_landrace`, `n_wild`, `n_production`, `n_production_hi` | count | Records in the cell. `n_production` counts all-systems pixels, `n_production_hi` high-input pixels |
 | `rain_mm_year` | mm | Mean yearly rainfall 2014 to 2023, CHIRPS v3 |
 | `tmax_c`, `tmin_c` | °C | Mean daily maximum and minimum temperature 2014 to 2023, CHIRTS-ERA5 |
-| `tmean_c`, `dtr_c` | °C | Their mean and their difference |
-| `complete` | | Every day of the period holds a value |
+| `rain_cv_pct` | % | Coefficient of variation of the ten yearly rainfall totals |
+| `season_start_month` | 1 to 12 | First month of the wettest window of four consecutive months |
+| `season_rain_mm` | mm | Mean rainfall of that window |
+| `season_tmax_c`, `season_tmin_c` | °C | Mean daily maximum and minimum temperature of that window |
+| `season_rain_share_pct` | % | Share of the yearly rainfall that falls in that window |
 | `water_like` | | Day-night range under 5 °C, the sign of a water or coastal cell |
-| `usable` | | Complete and not water-like |
+| `usable` | | Every day of the period holds a value in all three variables, and the cell is not water-like |
 
 Values are gridded estimates for the cell, not station readings.
+
+## Files of the cowpea pilot, in `environment/cowpea/`
+
+The pilot fetched climate for 5,773 cowpea cells through the environment-data server of maniva. The folder holds the requests, every answer as received on 17 December 2026 and the table made from them. The main analysis uses it as an independent check.
 
 ## Tips for new files
 

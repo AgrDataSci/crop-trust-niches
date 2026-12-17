@@ -2,39 +2,41 @@
 
 Two sets of scripts live here. Both are numbered in the order they run.
 
-## Cowpea climate envelope (2026), in `cowpea-envelope/`
+## Climate envelopes of all crops (2026), in `crop-envelopes/`
 
-Python. Run each script from the repository root.
+Python scripts, numbered in the order they run. Run them from the repository root.
 
-| Script | What it does | Reads | Writes |
-|---|---|---|---|
-| `common.py` | Settings shared by all steps (crop, period, thresholds, colours) | | |
-| `01-build-cells.py` | Cleans the cowpea records, draws the production pixels, snaps everything to the 0.05° grid | `data/landrace-processed`, `data/cwr-processed`, `data/spam-*.csv` | `data/environment/cowpea/accessions.csv`, `cells.csv`, `requests/` |
-| `02-read-climate.py` | Reads the answers of the environment data server into one table and checks they are complete | `data/environment/cowpea/raw/` | `climate-2014-2023.csv`, `climate-provenance.json` |
-| `03-envelope-gaps-shortlist.py` | Envelope, extremes, gap analysis, wild relatives, shortlist | the two tables above | `output/cowpea-envelope/*.csv`, `results.json` |
-| `04-figures.py` | Five figures | `output/cowpea-envelope/` | `output/cowpea-envelope/fig*.png`, `docs/figures/` |
-| `05-checks.py` | Second request, table consistency, coherence with neighbouring cells | all of the above | `checks.json`, `cells-unlike-neighbours.csv` |
-| `06-build-site.py` | Fills the website with the numbers and tables of the results | `output/cowpea-envelope/` | `docs/index.html` |
+| Script | What it does | Needs the network |
+|---|---|---|
+| `common.py` | Settings shared by all scripts, including the list of crops | no |
+| `01-build-cells.py` | Cleans landrace, wild relative and production records of every crop and assigns them to 0.05° cells | no |
+| `02-fetch-climate.py` | Reads daily CHIRPS v3 rainfall and CHIRTS-ERA5 temperature for every cell, 2014 to 2023, and reduces them to monthly and yearly values | yes |
+| `03-envelope-gaps-shortlist.py` | Per crop, the envelope, the gaps against production, what wild relatives add, and a shortlist of 50 | no |
+| `04-figures.py` | Four figures per crop and one overview, written to `docs/figures/` | no |
+| `05-checks.py` | Compares the climate values with the cowpea pilot and every count with its table | no |
+| `06-build-site.py` | Builds `docs/index.html` and one page per crop from the result tables | no |
 
-### Method in six lines
+### Method in seven lines
 
 1. Landrace coordinates shared by 10 or more accessions are treated as place centroids and dropped, as in Guarino (2026).
-2. Each record takes the climate of its 0.05° cell. Rainfall is the yearly mean of CHIRPS v3 and temperature the mean daily maximum and minimum of CHIRTS-ERA5, both for 2014 to 2023.
-3. Cells with a day-night range under 5 °C are treated as water and left out.
-4. Climate distance is Euclidean in log rainfall, day temperature and night temperature, each standardised with the landrace cells.
-5. A production cell is a gap when its distance to the nearest landrace cell exceeds the 95th percentile of the nearest-neighbour distances inside the collection.
-6. The shortlist takes the landrace cell nearest to each cluster of gaps, then adds cells by farthest-point selection until 50 are chosen. Sites under 250 mm per year and lone outliers are not eligible.
+2. Wild relatives are the closest genepool level the file holds (primary for nine crops, secondary for pigeonpea and sweet potato). Cultivated *Oryza glaberrima* is left out of the wild sets.
+3. Production cells are the MapSPAM 2010 pixels with 500 ha or more of the crop, all systems, from `data/spam-crop-presence.csv`.
+4. Each cell takes its 2014 to 2023 mean rainfall and mean daily maximum and minimum temperature. Cells with a day-night range under 5 °C are set aside as water.
+5. Rainfall (log10), day temperature and night temperature are standardised with the landrace cells of the crop. Distance is Euclidean in that space.
+6. A production cell is a gap when its nearest landrace cell is farther than the 95th percentile of nearest-neighbour distances among landrace cells. The same is repeated with the climate of the wettest four months.
+7. The shortlist takes the landrace cells nearest to clusters of gap cells, then the centre of the envelope, then the cell farthest from those already chosen, until 50.
 
-### Getting climate values for new cells
+### Getting climate values
 
-The values come from the environment data layer of maniva, https://github.com/AgrDataSci/environment-data.
+`02-fetch-climate.py` reads the same stores as the environment data layer of maniva (https://github.com/AgrDataSci/environment-data). It reads each block of the stores once and keeps only the cells of the analysis, which makes 59,514 cells with ten years of daily values a matter of minutes. A firewall must allow `dynamical-ucsb-chc-chirps.s3.us-west-2.amazonaws.com`, `huggingface.co` and `us.aws.cdn.hf.co`. Where those hosts are closed, the environment-data server of maniva returns period totals for 200 cells per call, which is how the cowpea pilot was run.
 
-- On a computer with open internet, use its scripts. `skills/chirps-rainfall/scripts/fetch.py` and `skills/chirts-temperature/scripts/fetch.py` take a CSV with `id`, `lat`, `lon` (the columns of `cells.csv`) and a period, and return daily values. Daily values also open the way to growing-season windows and to the climatrends indices of its `climate-hazards` skill.
-- Inside an AI assistant whose network blocks the data stores, use the environment-data connector. Its `daily_weather` tool with `summary` set to `total` returns one row per cell for a period. The files in `requests/` are ready for it, 200 cells at a time. Save each answer in `raw/` as `answer-<first id>-<last id>.txt`. This is how the values in the repository were fetched.
+### Adding a crop
 
-### Running it for another crop
+Add a row to `CROPS` in `common.py` with the file name in `data/landrace-processed` and `data/cwr-processed`, the MapSPAM code and the genepool level to keep. Then run all steps.
 
-Change `CROP` and `SPAM_CODE` in `common.py`, point `ENV` and `OUT` to new folders, run step 1 and fetch the climate values for the new cells. The wild relative filter in step 1 keeps the primary genepool, which suits cowpea. Check it for each crop.
+## Cowpea pilot (2026), in `cowpea-envelope/`
+
+The first version of the analysis, for cowpea only, with climate fetched through the environment-data server. Its values are kept as an independent check (`05-checks.py` above). Its website script was replaced by `crop-envelopes/06-build-site.py`.
 
 ## The 2024 study, R scripts in this folder
 

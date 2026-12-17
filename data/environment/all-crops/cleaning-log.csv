@@ -1,0 +1,125 @@
+crop,step,n
+african-rice,landrace records in file,3144
+african-rice,landrace coordinates with 10 or more accessions,47
+african-rice,"landrace records on those coordinates, dropped",1836
+african-rice,landrace records kept,1308
+african-rice,wild relative records in file,28271
+african-rice,"wild relative records outside the primary genepool, left out",2248
+african-rice,"records of cultivated taxa in the wild relative file, left out",15524
+african-rice,"wild relative records kept (primary genepool, with coordinates)",7573
+african-rice,"production pixels (MapSPAM 2010, 500 ha or more, all systems)",0
+chickpea,landrace records in file,61389
+chickpea,landrace coordinates with 10 or more accessions,1252
+chickpea,"landrace records on those coordinates, dropped",39810
+chickpea,landrace records kept,21579
+chickpea,wild relative records in file,1079
+chickpea,"wild relative records outside the primary genepool, left out",879
+chickpea,"wild relative records kept (primary genepool, with coordinates)",182
+chickpea,"production pixels (MapSPAM 2010, 500 ha or more, all systems)",2000
+common-bean,landrace records in file,19834
+common-bean,landrace coordinates with 10 or more accessions,429
+common-bean,"landrace records on those coordinates, dropped",11077
+common-bean,landrace records kept,8757
+common-bean,wild relative records in file,10204
+common-bean,"wild relative records outside the primary genepool, left out",10111
+common-bean,"wild relative records kept (primary genepool, with coordinates)",52
+common-bean,"production pixels (MapSPAM 2010, 500 ha or more, all systems)",2000
+cowpea,landrace records in file,12015
+cowpea,landrace coordinates with 10 or more accessions,190
+cowpea,"landrace records on those coordinates, dropped",4343
+cowpea,landrace records kept,7672
+cowpea,wild relative records in file,17239
+cowpea,"wild relative records outside the primary genepool, left out",14930
+cowpea,"wild relative records kept (primary genepool, with coordinates)",1513
+cowpea,"production pixels (MapSPAM 2010, 500 ha or more, all systems)",2000
+maize,landrace records in file,25272
+maize,landrace coordinates with 10 or more accessions,376
+maize,"landrace records on those coordinates, dropped",7283
+maize,landrace records kept,17989
+maize,wild relative records in file,1820
+maize,"wild relative records outside the primary genepool, left out",959
+maize,"wild relative records kept (primary genepool, with coordinates)",816
+maize,"production pixels (MapSPAM 2010, 500 ha or more, all systems)",2000
+pigeonpea,landrace records in file,3622
+pigeonpea,landrace coordinates with 10 or more accessions,55
+pigeonpea,"landrace records on those coordinates, dropped",977
+pigeonpea,landrace records kept,2645
+pigeonpea,wild relative records in file,1463
+pigeonpea,"wild relative records outside the secondary genepool, left out",126
+pigeonpea,"wild relative records kept (secondary genepool, with coordinates)",989
+pigeonpea,"production pixels (MapSPAM 2010, 500 ha or more, all systems)",2000
+potato,landrace records in file,5909
+potato,landrace coordinates with 10 or more accessions,97
+potato,"landrace records on those coordinates, dropped",2573
+potato,landrace records kept,3336
+potato,wild relative records in file,29168
+potato,"wild relative records outside the primary genepool, left out",16663
+potato,"wild relative records kept (primary genepool, with coordinates)",6608
+potato,"production pixels (MapSPAM 2010, 500 ha or more, all systems)",2000
+rice,landrace records in file,72728
+rice,landrace coordinates with 10 or more accessions,1187
+rice,"landrace records on those coordinates, dropped",54377
+rice,landrace records kept,18351
+rice,wild relative records in file,28271
+rice,"wild relative records outside the primary genepool, left out",2248
+rice,"records of cultivated taxa in the wild relative file, left out",15524
+rice,"wild relative records kept (primary genepool, with coordinates)",7573
+rice,"production pixels (MapSPAM 2010, 500 ha or more, all systems)",2000
+sorghum,landrace records in file,25904
+sorghum,landrace coordinates with 10 or more accessions,465
+sorghum,"landrace records on those coordinates, dropped",11844
+sorghum,landrace records kept,14060
+sorghum,wild relative records in file,1518
+sorghum,"wild relative records outside the primary genepool, left out",710
+sorghum,"wild relative records kept (primary genepool, with coordinates)",217
+sorghum,"production pixels (MapSPAM 2010, 500 ha or more, all systems)",2000
+sweet-potato,landrace records in file,5137
+sweet-potato,landrace coordinates with 10 or more accessions,62
+sweet-potato,"landrace records on those coordinates, dropped",2170
+sweet-potato,landrace records kept,2967
+sweet-potato,wild relative records in file,14152
+sweet-potato,"wild relative records outside the secondary genepool, left out",1880
+sweet-potato,"wild relative records kept (secondary genepool, with coordinates)",5507
+sweet-potato,"production pixels (MapSPAM 2010, 500 ha or more, all systems)",2000
+wheat,landrace records in file,54231
+wheat,landrace coordinates with 10 or more accessions,683
+wheat,"landrace records on those coordinates, dropped",25997
+wheat,landrace records kept,28234
+wheat,wild relative records in file,82379
+wheat,"wild relative records outside the primary genepool, left out",60173
+wheat,"wild relative records kept (primary genepool, with coordinates)",11533
+wheat,"production pixels (MapSPAM 2010, 500 ha or more, all systems)",2000
+african-rice,cells with landrace,431
+african-rice,cells with wild,2211
+african-rice,cells with production,0
+chickpea,cells with landrace,3849
+chickpea,cells with wild,26
+chickpea,cells with production,2000
+common-bean,cells with landrace,2857
+common-bean,cells with wild,28
+common-bean,cells with production,2000
+cowpea,cells with landrace,3192
+cowpea,cells with wild,700
+cowpea,cells with production,2000
+maize,cells with landrace,7124
+maize,cells with wild,352
+maize,cells with production,2000
+pigeonpea,cells with landrace,1251
+pigeonpea,cells with wild,362
+pigeonpea,cells with production,2000
+potato,cells with landrace,1103
+potato,cells with wild,1339
+potato,cells with production,2000
+rice,cells with landrace,3545
+rice,cells with wild,2211
+rice,cells with production,2000
+sorghum,cells with landrace,5049
+sorghum,cells with wild,134
+sorghum,cells with production,2000
+sweet-potato,cells with landrace,1082
+sweet-potato,cells with wild,1449
+sweet-potato,cells with production,2000
+wheat,cells with landrace,9776
+wheat,cells with wild,1233
+wheat,cells with production,2000
+all,cells in total,59514

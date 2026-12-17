@@ -1,0 +1,19 @@
+{
+ "sources": {
+  "rain": "CHIRPS v3 daily rainfall, 0.05 degree grid, Icechunk store s3://dynamical-ucsb-chc-chirps/ucsb-chc-chirps-analysis-final/v0.1.0.icechunk",
+  "tmax, tmin": "CHIRTS-ERA5 daily temperature, 0.05 degree grid, https://huggingface.co/datasets/CGIAR-CDH/chirts-era5-daily/resolve/main/chirts-era5-daily.zarr"
+ },
+ "period": "2014-01-01 to 2023-12-31",
+ "days_in_period": 3652,
+ "retrieved": {
+  "rain": "2026-12-17",
+  "tmax": "2026-12-17",
+  "tmin": "2026-12-17"
+ },
+ "cells_asked": 59514,
+ "cells_complete": 59440,
+ "cells_without_all_values": 74,
+ "cells_water_like": 1433,
+ "cells_usable": 58007,
+ "note": "Values are gridded estimates for the 0.05 degree cell, not station readings. rain_mm_year is the period total divided by the period length in years. tmax_c and tmin_c are means of the daily values. A cell with any missing day in a variable has no value for it. The season is the wettest window of consecutive calendar months in the monthly means."
+}
