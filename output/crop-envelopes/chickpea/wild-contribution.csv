@@ -1,0 +1,27 @@
+id,lat,lon,country,region,n_wild,taxa,rain_mm_year,tmax_c,tmin_c,d_landrace,beyond_landraces
+g54157,40.575,43.125,Turkey,West Asia,2,Cicer reticulatum,555.769,15.331,3.571,0.237,True
+g51341,37.925,42.325,Turkey,West Asia,5,Cicer reticulatum,850.112,19.376,7.044,0.187,True
+g50720,37.475,43.625,Turkey,West Asia,4,Cicer reticulatum,828.961,16.669,5.101,0.119,False
+g51749,38.325,39.725,Turkey,West Asia,3,Cicer reticulatum,863.469,21.356,9.929,0.095,False
+g51336,37.925,41.925,Turkey,West Asia,4,Cicer reticulatum,697.729,22.810,10.206,0.091,False
+g52514,39.075,34.925,Turkey,West Asia,1,Cicer reticulatum,414.816,18.430,5.856,0.086,False
+g53216,39.775,39.475,Turkey,West Asia,2,Cicer reticulatum,459.905,17.617,5.634,0.076,False
+g50881,37.575,40.975,Turkey,West Asia,9,Cicer reticulatum,555.161,22.490,11.023,0.072,False
+g50607,37.375,40.775,Turkey,West Asia,4,Cicer reticulatum,709.011,23.032,11.504,0.063,False
+g50481,37.275,38.775,Turkey,West Asia,7,Cicer reticulatum,462.245,24.669,13.474,0.054,False
+g50324,37.175,38.775,Turkey,West Asia,1,Cicer reticulatum,461.919,25.213,13.888,0.052,False
+g50958,37.625,40.525,Turkey,West Asia,3,Cicer reticulatum,567.311,23.644,11.418,0.051,False
+g50542,37.325,38.525,Turkey,West Asia,1,Cicer reticulatum,464.652,24.618,13.737,0.050,False
+g51325,37.925,37.875,Turkey,West Asia,1,Cicer reticulatum,585.461,19.340,8.213,0.045,False
+g51379,37.975,40.175,Turkey,West Asia,1,Cicer reticulatum,506.915,23.747,10.977,0.039,False
+g50605,37.375,40.075,Turkey,West Asia,3,Cicer reticulatum,504.374,24.135,12.172,0.026,False
+g50883,37.575,42.375,Turkey,West Asia,1,Cicer reticulatum,842.312,21.678,9.360,0.017,False
+g50603,37.375,39.875,Turkey,West Asia,1,Cicer reticulatum,528.260,23.734,12.106,0.012,False
+g51550,38.125,40.025,Turkey,West Asia,2,Cicer reticulatum,617.128,22.935,10.518,0.011,False
+g50803,37.525,40.975,Turkey,West Asia,99,Cicer reticulatum,561.375,22.727,11.570,0.000,False
+g50545,37.325,40.725,Turkey,West Asia,6,Cicer reticulatum,714.339,23.693,11.970,0.000,False
+g50802,37.525,40.875,Turkey,West Asia,10,Cicer reticulatum,586.352,23.170,11.898,0.000,False
+g51329,37.925,40.225,Turkey,West Asia,1,Cicer reticulatum,498.749,24.143,11.378,0.000,False
+g51269,37.875,40.225,Turkey,West Asia,1,Cicer reticulatum,492.560,24.214,11.545,0.000,False
+g51151,37.775,38.275,Turkey,West Asia,3,Cicer reticulatum,756.740,22.419,11.005,0.000,False
+g50804,37.525,41.025,Turkey,West Asia,7,Cicer reticulatum,547.984,22.843,11.728,0.000,False

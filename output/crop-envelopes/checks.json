@@ -1,0 +1,66 @@
+{
+ "server_against_direct_read": {
+  "cells_in_both": 4946,
+  "cells_with_values_in_both": 4944,
+  "max_abs_difference_c": {
+   "tmax_c": 0.0005,
+   "tmin_c": 0.0005
+  },
+  "max_rel_difference_rain_pct": 0.037,
+  "values_present_in_one_route_only": 4
+ },
+ "tables": "consistent",
+ "per_crop": {
+  "african-rice": {
+   "cells": 2551,
+   "shortlist": 50
+  },
+  "chickpea": {
+   "cells": 5786,
+   "shortlist": 50
+  },
+  "common-bean": {
+   "cells": 4792,
+   "shortlist": 50
+  },
+  "cowpea": {
+   "cells": 5698,
+   "shortlist": 50
+  },
+  "maize": {
+   "cells": 9095,
+   "shortlist": 50
+  },
+  "pigeonpea": {
+   "cells": 3484,
+   "shortlist": 50
+  },
+  "potato": {
+   "cells": 4238,
+   "shortlist": 50
+  },
+  "rice": {
+   "cells": 7106,
+   "shortlist": 50
+  },
+  "sorghum": {
+   "cells": 7034,
+   "shortlist": 50
+  },
+  "sweet-potato": {
+   "cells": 3829,
+   "shortlist": 50
+  },
+  "wheat": {
+   "cells": 12376,
+   "shortlist": 50
+  }
+ },
+ "climate": {
+  "cells_asked": 59514,
+  "cells_complete": 59440,
+  "cells_without_all_values": 74,
+  "cells_water_like": 1433,
+  "cells_usable": 58007
+ }
+}

@@ -1,0 +1,463 @@
+{
+ "crop": {
+  "slug": "maize",
+  "name": "Maize",
+  "species": "Zea mays",
+  "wild_level": "primary",
+  "has_production": true
+ },
+ "pca": {
+  "variance_share": [
+   0.707,
+   0.265,
+   0.027
+  ],
+  "standardised_with": {
+   "log_rain": {
+    "mean": 2.976,
+    "sd": 0.303
+   },
+   "tmax_c": {
+    "mean": 27.726,
+    "sd": 4.465
+   },
+   "tmin_c": {
+    "mean": 17.201,
+    "sd": 5.329
+   }
+  }
+ },
+ "counts": {
+  "landrace records in file": 25272,
+  "landrace coordinates with 10 or more accessions": 376,
+  "landrace records on those coordinates, dropped": 7283,
+  "landrace records kept": 17989,
+  "wild relative records in file": 1820,
+  "wild relative records outside the primary genepool, left out": 959,
+  "wild relative records kept (primary genepool, with coordinates)": 816,
+  "production pixels (MapSPAM 2010, 500 ha or more, all systems)": 2000,
+  "cells with landrace": 7124,
+  "cells with wild": 352,
+  "cells with production": 2000,
+  "cells of the crop": 9377,
+  "cells usable": 9095,
+  "cells dropped as water-like": 281,
+  "cells without all climate values": 1,
+  "landrace cells usable": 6878,
+  "wild cells usable": 352,
+  "production cells usable": 1963,
+  "landrace accessions in usable cells": 17487,
+  "wild accessions in usable cells": 816,
+  "landrace cells under 250 mm per year": 265
+ },
+ "landrace_countries": {
+  "Mexico": 2128,
+  "Brazil": 562,
+  "Argentina": 542,
+  "Peru": 443,
+  "Bolivia": 267,
+  "Colombia": 259
+ },
+ "wild_taxa": {
+  "Zea mays subsp. mexicana": 443,
+  "Zea mays subsp. parviglumis": 372,
+  "Zea mays subsp. huehuetenangensis": 1
+ },
+ "envelope": {
+  "landrace": {
+   "rain_mm_year": {
+    "min": 2.76,
+    "p05": 308.38,
+    "median": 1024.27,
+    "p95": 2336.46,
+    "max": 8699.68
+   },
+   "tmax_c": {
+    "min": 9.52,
+    "p05": 19.5,
+    "median": 28.15,
+    "p95": 34.09,
+    "max": 39.31
+   },
+   "tmin_c": {
+    "min": -1.68,
+    "p05": 8.6,
+    "median": 17.31,
+    "p95": 25.24,
+    "max": 30.45
+   },
+   "season_rain_mm": {
+    "min": 1.38,
+    "p05": 195.51,
+    "median": 647.7,
+    "p95": 1347.43,
+    "max": 3272.51
+   },
+   "season_rain_share_pct": {
+    "min": 35.2,
+    "p05": 41.8,
+    "median": 63.73,
+    "p95": 82.08,
+    "max": 97.17
+   }
+  },
+  "wild": {
+   "rain_mm_year": {
+    "min": 263.68,
+    "p05": 586.0,
+    "median": 967.02,
+    "p95": 1377.71,
+    "max": 2426.27
+   },
+   "tmax_c": {
+    "min": 22.38,
+    "p05": 23.64,
+    "median": 28.08,
+    "p95": 31.45,
+    "max": 33.41
+   },
+   "tmin_c": {
+    "min": 7.88,
+    "p05": 11.26,
+    "median": 15.08,
+    "p95": 19.67,
+    "max": 25.72
+   },
+   "season_rain_mm": {
+    "min": 200.61,
+    "p05": 401.95,
+    "median": 724.81,
+    "p95": 1081.32,
+    "max": 1913.37
+   },
+   "season_rain_share_pct": {
+    "min": 55.5,
+    "p05": 64.97,
+    "median": 76.63,
+    "p95": 81.03,
+    "max": 86.47
+   }
+  },
+  "production": {
+   "rain_mm_year": {
+    "min": 2.63,
+    "p05": 527.16,
+    "median": 996.87,
+    "p95": 2140.42,
+    "max": 4311.85
+   },
+   "tmax_c": {
+    "min": 8.01,
+    "p05": 12.83,
+    "median": 23.8,
+    "p95": 33.81,
+    "max": 38.59
+   },
+   "tmin_c": {
+    "min": -2.48,
+    "p05": 2.7,
+    "median": 13.23,
+    "p95": 24.18,
+    "max": 28.86
+   },
+   "season_rain_mm": {
+    "min": 2.25,
+    "p05": 273.03,
+    "median": 547.22,
+    "p95": 1308.21,
+    "max": 3345.79
+   },
+   "season_rain_share_pct": {
+    "min": 35.07,
+    "p05": 39.77,
+    "median": 58.76,
+    "p95": 84.77,
+    "max": 96.03
+   }
+  }
+ },
+ "threshold": 0.17,
+ "gaps": {
+  "production_cells": 1963,
+  "gap_cells": 311,
+  "gap_share_pct": 15.8,
+  "gap_share_ci95_pct": [
+   14.3,
+   17.4
+  ],
+  "sensitivity": {
+   "p90": 24.0,
+   "p95": 15.8,
+   "p99": 4.8
+  },
+  "gap_cells_with_wild": 311,
+  "gaps_closed_by_wild": 0,
+  "outside_range_cells": 8,
+  "median_distance": 0.076,
+  "share_within_half_threshold_pct": 55.6,
+  "drivers": {
+   "lower day temperature": 84,
+   "lower rainfall": 66,
+   "higher rainfall": 46,
+   "lower night temperature": 44,
+   "higher day temperature": 41,
+   "higher night temperature": 30
+  },
+  "gap_countries": {
+   "China": 123,
+   "United States of America": 81,
+   "Romania": 22,
+   "India": 12,
+   "Canada": 11,
+   "Moldova": 10
+  },
+  "gap_country_shares": {
+   "China": [
+    123,
+    320
+   ],
+   "United States of America": [
+    81,
+    427
+   ],
+   "Romania": [
+    22,
+    56
+   ],
+   "India": [
+    12,
+    131
+   ],
+   "Canada": [
+    11,
+    16
+   ],
+   "Moldova": [
+    10,
+    10
+   ]
+  },
+  "by_region": {
+   "North and Central America": {
+    "production_cells": 554,
+    "gaps": 96,
+    "gap_share_pct": 17.3
+   },
+   "East Asia": {
+    "production_cells": 323,
+    "gaps": 124,
+    "gap_share_pct": 38.4
+   },
+   "South America": {
+    "production_cells": 254,
+    "gaps": 2,
+    "gap_share_pct": 0.8
+   },
+   "Europe": {
+    "production_cells": 177,
+    "gaps": 53,
+    "gap_share_pct": 29.9
+   },
+   "East Africa": {
+    "production_cells": 177,
+    "gaps": 1,
+    "gap_share_pct": 0.6
+   },
+   "South Asia": {
+    "production_cells": 158,
+    "gaps": 17,
+    "gap_share_pct": 10.8
+   },
+   "West Africa": {
+    "production_cells": 137,
+    "gaps": 4,
+    "gap_share_pct": 2.9
+   },
+   "Southeast Asia": {
+    "production_cells": 79,
+    "gaps": 6,
+    "gap_share_pct": 7.6
+   },
+   "Southern Africa": {
+    "production_cells": 49,
+    "gaps": 1,
+    "gap_share_pct": 2.0
+   },
+   "Central Africa": {
+    "production_cells": 40,
+    "gaps": 4,
+    "gap_share_pct": 10.0
+   },
+   "West Asia": {
+    "production_cells": 8,
+    "gaps": 0,
+    "gap_share_pct": 0.0
+   },
+   "North Africa": {
+    "production_cells": 6,
+    "gaps": 2,
+    "gap_share_pct": 33.3
+   },
+   "Central Asia": {
+    "production_cells": 1,
+    "gaps": 1,
+    "gap_share_pct": 100.0
+   }
+  },
+  "gap_climate": {
+   "rain_mm_year": [
+    23.853,
+    652.274,
+    3781.753
+   ],
+   "tmax_c": [
+    8.006,
+    14.994,
+    38.593
+   ],
+   "tmin_c": [
+    -2.483,
+    5.003,
+    26.712
+   ]
+  },
+  "season": {
+   "months": 4,
+   "threshold": 0.171,
+   "gap_share_pct": 6.1
+  },
+  "local": {
+   "median_km_to_matching_accession": 779.3,
+   "share_matching_within_100km_pct": 27.0,
+   "share_matching_within_500km_pct": 40.0,
+   "share_matching_only_beyond_500km_pct": 44.2,
+   "far_match_countries": {
+    "China": 197,
+    "India": 119,
+    "United States of America": 77,
+    "South Africa": 40,
+    "Brazil": 37,
+    "Romania": 34
+   }
+  }
+ },
+ "production_countries": {
+  "United States of America": 427,
+  "China": 320,
+  "Brazil": 149,
+  "India": 131,
+  "Mexico": 83,
+  "Nigeria": 76,
+  "Argentina": 58,
+  "Romania": 56
+ },
+ "collection_beyond_production": {
+  "threshold": 0.207,
+  "landrace_cells": 1512,
+  "share_pct": 22.0,
+  "accessions": 3901,
+  "colder_nights_than_any_production_cell": 0,
+  "wetter_than_any_production_cell": 26,
+  "drier_than_any_production_cell": 0,
+  "hotter_days_than_any_production_cell": 4
+ },
+ "wild": {
+  "cells": 352,
+  "cells_beyond_landrace_envelope": 4,
+  "share_beyond_pct": 1.1,
+  "beyond_countries": {
+   "Mexico": 3,
+   "Guatemala": 1
+  },
+  "range": {
+   "rain_mm_year": [
+    263.68,
+    2426.269
+   ],
+   "tmax_c": [
+    22.379,
+    33.406
+   ],
+   "tmin_c": [
+    7.884,
+    25.717
+   ]
+  }
+ },
+ "landrace_range": {
+  "rain_mm_year": [
+   2.761,
+   8699.677
+  ],
+  "tmax_c": [
+   9.516,
+   39.313
+  ],
+  "tmin_c": [
+   -1.678,
+   30.452
+  ]
+ },
+ "isolated": {
+  "accessions": 114,
+  "countries": {
+   "Mexico": 19,
+   "Colombia": 18,
+   "Ecuador": 9,
+   "Peru": 8,
+   "United States of America": 8,
+   "Somalia": 7
+  }
+ },
+ "shortlist": {
+  "n": 50,
+  "roles": {
+   "edge of the envelope": 25,
+   "inside the envelope": 14,
+   "faces a gap": 10,
+   "centre of the envelope": 1
+  },
+  "regions": {
+   "North and Central America": 22,
+   "South America": 21,
+   "West Africa": 3,
+   "Central Africa": 2,
+   "Southern Africa": 1,
+   "East Africa": 1
+  },
+  "countries": 20,
+  "sources": {
+   "cimmyt": 31,
+   "paper": 8,
+   "iita": 5,
+   "usda": 4,
+   "genesys": 2
+  },
+  "range": {
+   "rain_mm_year": [
+    255.584,
+    8699.677
+   ],
+   "tmax_c": [
+    10.686,
+    38.014
+   ],
+   "tmin_c": [
+    2.179,
+    30.452
+   ]
+  },
+  "max_distance_to_a_selected_cell": 0.818
+ },
+ "settings": {
+  "arid_mm_per_year": 250,
+  "gap_quantile": 0.95,
+  "seed": 20261217,
+  "variables": [
+   "log_rain",
+   "tmax_c",
+   "tmin_c"
+  ],
+  "season_months": 4
+ }
+}

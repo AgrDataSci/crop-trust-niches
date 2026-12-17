@@ -1,0 +1,451 @@
+{
+ "crop": {
+  "slug": "sweet-potato",
+  "name": "Sweet potato",
+  "species": "Ipomoea batatas",
+  "wild_level": "secondary",
+  "has_production": true
+ },
+ "pca": {
+  "variance_share": [
+   0.693,
+   0.285,
+   0.022
+  ],
+  "standardised_with": {
+   "log_rain": {
+    "mean": 3.013,
+    "sd": 0.449
+   },
+   "tmax_c": {
+    "mean": 27.31,
+    "sd": 3.927
+   },
+   "tmin_c": {
+    "mean": 18.59,
+    "sd": 4.288
+   }
+  }
+ },
+ "counts": {
+  "landrace records in file": 5137,
+  "landrace coordinates with 10 or more accessions": 62,
+  "landrace records on those coordinates, dropped": 2170,
+  "landrace records kept": 2967,
+  "wild relative records in file": 14152,
+  "wild relative records outside the secondary genepool, left out": 1880,
+  "wild relative records kept (secondary genepool, with coordinates)": 5507,
+  "production pixels (MapSPAM 2010, 500 ha or more, all systems)": 2000,
+  "cells with landrace": 1082,
+  "cells with wild": 1449,
+  "cells with production": 2000,
+  "cells of the crop": 4091,
+  "cells usable": 3829,
+  "cells dropped as water-like": 258,
+  "cells without all climate values": 4,
+  "landrace cells usable": 988,
+  "wild cells usable": 1335,
+  "production cells usable": 1912,
+  "landrace accessions in usable cells": 2610,
+  "wild accessions in usable cells": 4956,
+  "landrace cells under 250 mm per year": 111
+ },
+ "landrace_countries": {
+  "Peru": 358,
+  "Colombia": 118,
+  "Guatemala": 98,
+  "Ecuador": 96,
+  "Brazil": 66,
+  "Argentina": 66
+ },
+ "wild_taxa": {
+  "Ipomoea batatas": 4479,
+  "Ipomoea trifida": 468,
+  "Ipomoea tabascana": 6,
+  "Ipomoea littoralis": 3
+ },
+ "envelope": {
+  "landrace": {
+   "rain_mm_year": {
+    "min": 23.82,
+    "p05": 89.29,
+    "median": 1389.77,
+    "p95": 3316.37,
+    "max": 5710.49
+   },
+   "tmax_c": {
+    "min": 15.71,
+    "p05": 20.01,
+    "median": 27.81,
+    "p95": 32.49,
+    "max": 35.19
+   },
+   "tmin_c": {
+    "min": 0.03,
+    "p05": 11.03,
+    "median": 18.75,
+    "p95": 24.99,
+    "max": 28.14
+   },
+   "season_rain_mm": {
+    "min": 10.51,
+    "p05": 66.46,
+    "median": 727.85,
+    "p95": 1917.65,
+    "max": 2895.88
+   },
+   "season_rain_share_pct": {
+    "min": 35.3,
+    "p05": 40.82,
+    "median": 56.72,
+    "p95": 84.83,
+    "max": 97.97
+   }
+  },
+  "wild": {
+   "rain_mm_year": {
+    "min": 23.82,
+    "p05": 87.58,
+    "median": 1427.6,
+    "p95": 3321.1,
+    "max": 7084.14
+   },
+   "tmax_c": {
+    "min": 14.79,
+    "p05": 19.86,
+    "median": 28.34,
+    "p95": 33.22,
+    "max": 35.8
+   },
+   "tmin_c": {
+    "min": 1.68,
+    "p05": 10.42,
+    "median": 19.25,
+    "p95": 25.65,
+    "max": 29.58
+   },
+   "season_rain_mm": {
+    "min": 10.51,
+    "p05": 63.54,
+    "median": 753.34,
+    "p95": 1877.89,
+    "max": 2930.08
+   },
+   "season_rain_share_pct": {
+    "min": 35.37,
+    "p05": 40.95,
+    "median": 57.06,
+    "p95": 82.49,
+    "max": 97.94
+   }
+  },
+  "production": {
+   "rain_mm_year": {
+    "min": 83.36,
+    "p05": 544.0,
+    "median": 1315.26,
+    "p95": 2599.76,
+    "max": 4563.03
+   },
+   "tmax_c": {
+    "min": 11.4,
+    "p05": 16.72,
+    "median": 26.17,
+    "p95": 32.62,
+    "max": 35.17
+   },
+   "tmin_c": {
+    "min": 1.57,
+    "p05": 7.17,
+    "median": 17.75,
+    "p95": 24.64,
+    "max": 26.91
+   },
+   "season_rain_mm": {
+    "min": 61.56,
+    "p05": 362.99,
+    "median": 759.2,
+    "p95": 1453.47,
+    "max": 2782.19
+   },
+   "season_rain_share_pct": {
+    "min": 36.49,
+    "p05": 43.67,
+    "median": 58.77,
+    "p95": 73.06,
+    "max": 93.77
+   }
+  }
+ },
+ "threshold": 0.253,
+ "gaps": {
+  "production_cells": 1912,
+  "gap_cells": 270,
+  "gap_share_pct": 14.1,
+  "gap_share_ci95_pct": [
+   12.5,
+   15.7
+  ],
+  "sensitivity": {
+   "p90": 22.8,
+   "p95": 14.1,
+   "p99": 6.3
+  },
+  "gap_cells_with_wild": 142,
+  "gaps_closed_by_wild": 128,
+  "outside_range_cells": 95,
+  "median_distance": 0.147,
+  "share_within_half_threshold_pct": 38.0,
+  "drivers": {
+   "lower day temperature": 121,
+   "higher night temperature": 60,
+   "higher day temperature": 50,
+   "lower rainfall": 24,
+   "higher rainfall": 14,
+   "lower night temperature": 1
+  },
+  "gap_countries": {
+   "China": 187,
+   "Ghana": 50,
+   "Madagascar": 5,
+   "Egypt": 5,
+   "Uganda": 4,
+   "Indonesia": 4
+  },
+  "gap_country_shares": {
+   "China": [
+    187,
+    971
+   ],
+   "Ghana": [
+    50,
+    50
+   ],
+   "Egypt": [
+    5,
+    5
+   ],
+   "Madagascar": [
+    5,
+    22
+   ],
+   "Indonesia": [
+    4,
+    12
+   ],
+   "Uganda": [
+    4,
+    216
+   ]
+  },
+  "by_region": {
+   "East Asia": {
+    "production_cells": 976,
+    "gaps": 190,
+    "gap_share_pct": 19.5
+   },
+   "East Africa": {
+    "production_cells": 507,
+    "gaps": 9,
+    "gap_share_pct": 1.8
+   },
+   "West Africa": {
+    "production_cells": 311,
+    "gaps": 54,
+    "gap_share_pct": 17.4
+   },
+   "Oceania": {
+    "production_cells": 49,
+    "gaps": 2,
+    "gap_share_pct": 4.1
+   },
+   "Southeast Asia": {
+    "production_cells": 32,
+    "gaps": 5,
+    "gap_share_pct": 15.6
+   },
+   "South America": {
+    "production_cells": 10,
+    "gaps": 2,
+    "gap_share_pct": 20.0
+   },
+   "North and Central America": {
+    "production_cells": 10,
+    "gaps": 2,
+    "gap_share_pct": 20.0
+   },
+   "Central Africa": {
+    "production_cells": 8,
+    "gaps": 0,
+    "gap_share_pct": 0.0
+   },
+   "North Africa": {
+    "production_cells": 5,
+    "gaps": 5,
+    "gap_share_pct": 100.0
+   },
+   "South Asia": {
+    "production_cells": 3,
+    "gaps": 0,
+    "gap_share_pct": 0.0
+   },
+   "West Asia": {
+    "production_cells": 1,
+    "gaps": 1,
+    "gap_share_pct": 100.0
+   }
+  },
+  "gap_climate": {
+   "rain_mm_year": [
+    83.355,
+    1056.744,
+    4563.028
+   ],
+   "tmax_c": [
+    11.399,
+    21.779,
+    35.173
+   ],
+   "tmin_c": [
+    1.568,
+    15.337,
+    26.515
+   ]
+  },
+  "season": {
+   "months": 4,
+   "threshold": 0.258,
+   "gap_share_pct": 3.8
+  },
+  "local": {
+   "median_km_to_matching_accession": 14896.843,
+   "share_matching_within_100km_pct": 0.5,
+   "share_matching_within_500km_pct": 0.6,
+   "share_matching_only_beyond_500km_pct": 85.3,
+   "far_match_countries": {
+    "China": 784,
+    "Nigeria": 257,
+    "Uganda": 212,
+    "Tanzania": 141,
+    "Burundi": 70,
+    "Papua New Guinea": 47
+   }
+  }
+ },
+ "production_countries": {
+  "China": 971,
+  "Nigeria": 260,
+  "Uganda": 216,
+  "Tanzania": 141,
+  "Burundi": 70,
+  "Ghana": 50,
+  "Papua New Guinea": 49,
+  "Rwanda": 27
+ },
+ "collection_beyond_production": {
+  "threshold": 0.143,
+  "landrace_cells": 563,
+  "share_pct": 57.0,
+  "accessions": 1678,
+  "colder_nights_than_any_production_cell": 1,
+  "wetter_than_any_production_cell": 15,
+  "drier_than_any_production_cell": 41,
+  "hotter_days_than_any_production_cell": 1
+ },
+ "wild": {
+  "cells": 1335,
+  "cells_beyond_landrace_envelope": 83,
+  "share_beyond_pct": 6.2,
+  "beyond_countries": {
+   "Peru": 36,
+   "Mexico": 10,
+   "Venezuela": 9,
+   "Ecuador": 7,
+   "Colombia": 6,
+   "Costa Rica": 5
+  },
+  "range": {
+   "rain_mm_year": [
+    23.819,
+    7084.14
+   ],
+   "tmax_c": [
+    14.793,
+    35.795
+   ],
+   "tmin_c": [
+    1.679,
+    29.581
+   ]
+  }
+ },
+ "landrace_range": {
+  "rain_mm_year": [
+   23.819,
+   5710.486
+  ],
+  "tmax_c": [
+   15.71,
+   35.188
+  ],
+  "tmin_c": [
+   0.025,
+   28.139
+  ]
+ },
+ "isolated": {
+  "accessions": 13,
+  "countries": {
+   "Ecuador": 4,
+   "Peru": 3,
+   "Bolivia": 2,
+   "Argentina": 1,
+   "Colombia": 1,
+   "Nicaragua": 1
+  }
+ },
+ "shortlist": {
+  "n": 50,
+  "roles": {
+   "inside the envelope": 25,
+   "edge of the envelope": 16,
+   "faces a gap": 8,
+   "centre of the envelope": 1
+  },
+  "regions": {
+   "South America": 37,
+   "North and Central America": 13
+  },
+  "countries": 11,
+  "sources": {
+   "cip": 48,
+   "genesys": 2
+  },
+  "range": {
+   "rain_mm_year": [
+    260.087,
+    5710.486
+   ],
+   "tmax_c": [
+    16.729,
+    35.188
+   ],
+   "tmin_c": [
+    5.542,
+    26.347
+   ]
+  },
+  "max_distance_to_a_selected_cell": 0.569
+ },
+ "settings": {
+  "arid_mm_per_year": 250,
+  "gap_quantile": 0.95,
+  "seed": 20261217,
+  "variables": [
+   "log_rain",
+   "tmax_c",
+   "tmin_c"
+  ],
+  "season_months": 4
+ }
+}

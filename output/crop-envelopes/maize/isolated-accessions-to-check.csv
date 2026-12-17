@@ -1,0 +1,115 @@
+database_id,source_db,lat,lon,country,region,rain_mm_year,tmax_c,tmin_c,mahalanobis
+paper_1217,paper,49.88,-97.17,Canada,North and Central America,507.46,9.57,-0.62,4.15
+paper_615,paper,0.03,-77.97,Ecuador,South America,1030.83,10.96,2.49,4.12
+paper_1220,paper,52.17,-106.62,Canada,North and Central America,365.34,9.52,-1.68,4.11
+iita_246,iita,1.93,44.88,Somalia,East Africa,380.12,32.24,26.90,3.59
+cimmyt_11461,cimmyt,-0.82,-80.47,Ecuador,South America,342.62,29.96,24.65,3.57
+iita_139,iita,12.93,14.47,Cameroon,Central Africa,311.14,37.87,29.15,3.55
+iita_275,iita,3.77,42.52,Somalia,East Africa,331.69,39.31,29.14,3.55
+cimmyt_15066,cimmyt,2.73,-76.83,Colombia,South America,3532.83,18.02,10.59,3.49
+iita_208,iita,0.07,42.73,Somalia,East Africa,513.18,33.62,28.56,3.48
+paper_1221,paper,43.02,-80.12,Canada,North and Central America,919.98,14.05,5.92,3.46
+gbif_113627,gbif,-30.52,-70.47,Chile,South America,250.84,16.48,7.96,3.41
+paper_364,paper,11.57,-72.92,Colombia,South America,597.55,33.56,28.49,3.31
+iita_126,iita,12.88,14.53,Chad,Central Africa,346.91,37.85,28.24,3.27
+gbif_114059,gbif,-32.42,-70.42,Chile,South America,271.25,15.96,6.30,3.15
+iita_130,iita,2.02,44.92,Somalia,East Africa,418.74,32.64,26.37,3.13
+paper_692,paper,-11.47,-76.67,Peru,South America,351.07,20.40,13.49,3.12
+usda_1299,usda,15.82,-3.02,Mali,West Africa,326.56,36.66,23.09,3.10
+cimmyt_8217,cimmyt,-9.47,-77.88,Peru,South America,303.63,22.19,15.19,3.08
+cimmyt_5067,cimmyt,-0.93,-80.42,Ecuador,South America,363.03,30.37,23.88,3.03
+usda_521,usda,-10.97,-76.97,Peru,South America,442.37,18.97,11.79,3.00
+paper_410,paper,5.88,-76.17,Colombia,South America,3295.60,20.82,13.63,2.94
+cimmyt_2230,cimmyt,11.53,-72.88,Colombia,South America,609.61,33.34,27.46,2.94
+usda_1023,usda,44.52,-98.97,United States of America,North and Central America,605.24,14.70,3.19,2.92
+paper_1260,paper,45.02,-101.12,United States of America,North and Central America,546.54,14.81,2.65,2.91
+cimmyt_15106,cimmyt,3.12,-75.83,Colombia,South America,1705.20,17.24,8.53,2.90
+usda_1109,usda,29.43,-110.38,Mexico,North and Central America,476.01,32.76,16.75,2.90
+cimmyt_19936,cimmyt,16.18,-97.97,Mexico,North and Central America,1158.15,35.17,29.92,2.87
+usda_1216,usda,36.52,-105.97,United States of America,North and Central America,343.31,16.38,2.12,2.85
+cimmyt_15056,cimmyt,5.38,-75.28,Colombia,South America,2107.17,18.25,7.76,2.82
+cimmyt_8754,cimmyt,23.48,-110.22,Mexico,North and Central America,255.22,28.52,20.37,2.80
+cimmyt_11621,cimmyt,-0.23,-78.78,Ecuador,South America,2771.18,22.39,16.37,2.79
+cimmyt_2503,cimmyt,8.62,-83.03,Costa Rica,North and Central America,4356.45,32.85,27.77,2.78
+paper_427,paper,2.33,-76.47,Colombia,South America,1817.96,18.37,10.21,2.77
+cimmyt_15789,cimmyt,-12.72,-75.72,Peru,South America,453.34,17.76,9.20,2.74
+genesys_4082,genesys,39.48,-104.67,United States of America,North and Central America,504.74,17.46,2.84,2.74
+cimmyt_7978,cimmyt,10.53,-71.47,Venezuela,South America,488.32,33.20,26.20,2.73
+usda_2455,usda,-16.38,-70.97,Peru,South America,277.75,16.63,4.65,2.72
+cimmyt_2317,cimmyt,9.38,-83.78,Costa Rica,North and Central America,3344.17,26.88,21.80,2.71
+cimmyt_8294,cimmyt,-11.47,-75.67,Peru,South America,419.98,18.83,10.54,2.69
+cimmyt_13195,cimmyt,2.48,-76.88,Colombia,South America,3038.86,21.50,13.83,2.67
+iita_1139,iita,2.17,45.08,Somalia,East Africa,462.95,32.67,25.38,2.63
+cimmyt_2928,cimmyt,18.52,-69.17,Dominican Rep.,North and Central America,1219.74,32.77,27.62,2.63
+cimmyt_10349,cimmyt,-1.48,-77.97,Ecuador,South America,5378.79,27.29,19.03,2.63
+genesys_10683,genesys,-23.32,43.73,Madagascar,East Africa,360.73,32.72,24.27,2.59
+cimmyt_8395,cimmyt,-16.48,-69.12,Peru,South America,732.54,16.60,6.67,2.59
+paper_878,paper,29.02,-110.12,Mexico,North and Central America,526.70,32.30,16.92,2.58
+iita_295,iita,1.98,42.33,Somalia,East Africa,622.39,37.63,26.98,2.56
+cimmyt_15061,cimmyt,5.33,-74.97,Colombia,South America,4518.30,29.30,18.43,2.54
+usda_1631,usda,27.27,-108.72,Mexico,North and Central America,755.99,32.21,16.90,2.53
+cimmyt_13205,cimmyt,11.47,-72.88,Colombia,South America,694.01,33.18,26.63,2.52
+usda_1102,usda,35.17,-82.72,United States of America,North and Central America,2116.91,19.64,9.65,2.51
+paper_604,paper,0.12,-78.67,Ecuador,South America,1647.00,22.37,16.20,2.50
+cimmyt_17178,cimmyt,-37.17,-70.67,Argentina,South America,447.54,18.22,4.01,2.49
+cimmyt_2211,cimmyt,2.52,-76.83,Colombia,South America,2655.00,21.78,14.05,2.48
+cimmyt_12660,cimmyt,-16.62,-68.72,Bolivia,South America,602.68,16.66,5.14,2.48
+cimmyt_15059,cimmyt,5.33,-74.83,Colombia,South America,3697.61,32.00,20.41,2.45
+cimmyt_15058,cimmyt,6.17,-75.67,Colombia,South America,2863.89,22.37,11.69,2.44
+usda_5,usda,39.98,-108.28,United States of America,North and Central America,384.25,17.84,4.41,2.43
+cimmyt_2313,cimmyt,9.47,-83.67,Costa Rica,North and Central America,3161.75,23.99,16.93,2.42
+iita_503,iita,-30.07,28.48,Lesotho,Southern Africa,645.57,21.18,6.05,2.41
+cimmyt_16217,cimmyt,-36.67,-69.78,Argentina,South America,251.45,19.13,6.06,2.41
+paper_482,paper,0.12,-78.78,Ecuador,South America,1869.18,25.28,19.73,2.40
+iita_117,iita,3.48,42.92,Somalia,East Africa,558.47,36.55,25.68,2.40
+cimmyt_17173,cimmyt,-37.02,-70.78,Argentina,South America,618.14,17.70,4.60,2.40
+paper_433,paper,5.72,-75.28,Colombia,South America,2402.06,21.13,10.60,2.40
+cimmyt_19937,cimmyt,15.97,-97.08,Mexico,North and Central America,744.53,33.99,27.02,2.40
+usda_1626,usda,26.52,-107.33,Mexico,North and Central America,971.22,26.88,11.47,2.38
+cimmyt_1183,cimmyt,14.32,-90.97,Guatemala,North and Central America,4429.81,32.65,22.80,2.37
+cimmyt_15025,cimmyt,6.33,-75.22,Colombia,South America,3207.93,23.14,13.63,2.37
+genesys_9881,genesys,37.33,-108.62,United States of America,North and Central America,324.99,20.00,5.44,2.37
+cimmyt_10275,cimmyt,-36.12,-69.78,Argentina,South America,378.95,18.24,5.37,2.29
+cimmyt_7416,cimmyt,-1.38,-80.58,Ecuador,South America,529.85,28.72,21.77,2.28
+usda_2457,usda,-7.17,-78.97,Peru,South America,353.61,25.84,17.71,2.28
+cimmyt_11636,cimmyt,-1.07,-80.42,Ecuador,South America,556.01,30.86,23.67,2.26
+cimmyt_11267,cimmyt,-32.92,-71.28,Chile,South America,251.20,21.74,11.17,2.25
+paper_421,paper,5.92,-75.42,Colombia,South America,2824.09,23.27,12.89,2.24
+cimmyt_4899,cimmyt,15.62,-90.08,Guatemala,North and Central America,3839.09,26.13,17.47,2.23
+cimmyt_15167,cimmyt,3.67,-74.72,Colombia,South America,2161.12,21.80,13.56,2.20
+cimmyt_13717,cimmyt,-21.27,-65.67,Bolivia,South America,311.22,23.10,8.25,2.17
+cimmyt_710,cimmyt,13.88,-90.17,Guatemala,North and Central America,1620.06,35.84,28.60,2.17
+cimmyt_13709,cimmyt,-20.62,-66.03,Bolivia,South America,382.42,21.86,7.24,2.12
+cimmyt_983,cimmyt,25.52,-104.53,Mexico,North and Central America,361.63,29.80,15.39,2.10
+cimmyt_13733,cimmyt,15.03,-92.17,Mexico,North and Central America,3847.67,31.56,21.94,2.09
+cimmyt_2737,cimmyt,8.47,-81.08,Panama,North and Central America,2014.08,28.53,22.65,2.09
+usda_575,usda,25.57,-104.28,Mexico,North and Central America,314.34,30.19,16.58,2.07
+usda_105,usda,25.52,-103.53,Mexico,North and Central America,337.07,31.37,18.25,2.07
+cimmyt_557,cimmyt,25.57,-108.38,Mexico,North and Central America,529.36,33.31,19.96,2.07
+cimmyt_2343,cimmyt,10.12,-84.62,Costa Rica,North and Central America,2962.60,28.70,22.10,2.04
+cimmyt_2501,cimmyt,9.22,-83.42,Costa Rica,North and Central America,3549.80,28.59,20.98,2.02
+cimmyt_1565,cimmyt,21.07,-104.58,Mexico,North and Central America,1174.47,31.28,17.31,2.01
+cimmyt_1800,cimmyt,15.68,-91.72,Guatemala,North and Central America,3002.83,27.92,16.75,2.00
+cimmyt_489,cimmyt,15.43,-92.92,Mexico,North and Central America,2287.31,35.07,27.00,1.92
+genesys_9402,genesys,38.88,-99.33,United States of America,North and Central America,710.67,20.96,7.59,1.88
+cimmyt_3970,cimmyt,15.72,-91.62,Guatemala,North and Central America,2824.02,26.84,16.26,1.84
+cimmyt_12134,cimmyt,-3.73,-39.77,Brazil,South America,525.75,31.21,22.60,1.84
+cimmyt_2107,cimmyt,-7.08,-36.02,Brazil,South America,402.42,27.11,18.23,1.82
+cimmyt_9494,cimmyt,-34.38,-71.72,Chile,South America,339.38,21.29,9.53,1.82
+paper_907,paper,15.22,-92.28,Mexico,North and Central America,3018.26,26.93,17.54,1.80
+usda_217,usda,26.98,-102.03,Mexico,North and Central America,320.66,29.50,17.27,1.79
+usda_1423,usda,10.72,-10.03,Guinea,West Africa,1578.26,34.89,23.73,1.78
+cimmyt_9401,cimmyt,9.43,-72.78,Venezuela,South America,2847.59,32.36,22.29,1.77
+cimmyt_2626,cimmyt,13.43,-88.17,El Salvador,North and Central America,1419.74,35.55,25.97,1.76
+cimmyt_15215,cimmyt,3.77,-76.53,Colombia,South America,1200.05,24.47,17.21,1.75
+cimmyt_12751,cimmyt,-8.28,-35.62,Brazil,South America,904.55,27.00,19.91,1.71
+usda_890,usda,19.02,-99.33,Mexico,North and Central America,1485.42,24.65,11.98,1.70
+cimmyt_1020,cimmyt,20.73,-99.67,Mexico,North and Central America,340.60,25.88,12.28,1.68
+cimmyt_8038,cimmyt,10.57,-69.67,Venezuela,South America,415.28,31.27,19.74,1.66
+usda_1135,usda,-34.98,-70.97,Chile,South America,498.67,21.04,8.72,1.63
+cimmyt_7367,cimmyt,10.53,-66.83,Venezuela,South America,772.85,25.97,18.21,1.55
+usda_717,usda,21.23,-104.72,Mexico,North and Central America,1238.92,30.57,17.65,1.52
+cimmyt_14762,cimmyt,-5.12,-38.08,Brazil,South America,725.19,33.38,23.30,1.51
+paper_817,paper,15.57,-91.78,Guatemala,North and Central America,1980.37,27.86,16.24,1.48
+cimmyt_2147,cimmyt,-11.57,-39.27,Brazil,South America,499.34,27.92,18.21,1.25
+cimmyt_16457,cimmyt,-17.88,-64.72,Bolivia,South America,709.87,24.95,16.02,1.19

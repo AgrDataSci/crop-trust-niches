@@ -1,0 +1,18 @@
+database_id,source_db,lat,lon,country,region,rain_mm_year,tmax_c,tmin_c,mahalanobis
+GNS_33443,genesys,38.73,0.07,Spain,Europe,663.49,22.99,17.95,4.38
+ICC_2394,icrisat,10.07,77.08,India,South Asia,4185.48,23.51,16.05,3.37
+GNS_33249,genesys,43.17,-4.67,Spain,Europe,1330.08,16.31,9.73,3.26
+GNS_33250,genesys,43.17,-4.62,Spain,Europe,868.68,17.78,11.20,3.22
+GNS_33686,genesys,42.48,-0.17,Spain,Europe,1189.98,12.37,1.81,2.91
+GNS_33552,genesys,42.98,-4.92,Spain,Europe,1431.13,14.04,5.50,2.80
+GNS_24549,genesys,20.88,93.72,Myanmar,Southeast Asia,2557.84,24.10,13.36,2.66
+ICC_2921,icrisat,36.58,72.92,Pakistan,South Asia,250.78,15.03,4.82,2.59
+GNS_29454,genesys,36.62,72.92,Pakistan,South Asia,254.76,15.93,5.74,2.48
+GNS_33801,genesys,43.17,-6.53,Spain,Europe,1339.12,17.07,8.78,2.42
+GNS_33470,genesys,42.92,-2.02,Spain,Europe,1490.35,17.56,8.62,2.28
+GNS_33559,genesys,42.27,-7.42,Spain,Europe,1360.66,16.86,7.49,2.24
+ICC_2916,icrisat,36.17,71.97,Pakistan,South Asia,320.53,16.13,5.10,2.03
+GNS_33258,genesys,41.62,-7.62,Portugal,Europe,1361.15,19.43,9.76,1.87
+GNS_33612,genesys,40.17,-5.22,Spain,Europe,1442.70,21.46,11.47,1.71
+GNS_33374,genesys,37.17,-2.23,Spain,Europe,403.01,22.86,12.95,1.41
+GNS_33545,genesys,40.17,-6.97,Spain,Europe,960.98,21.53,11.26,1.16

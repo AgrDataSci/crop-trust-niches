@@ -1,0 +1,1336 @@
+id,lat,lon,country,region,n_wild,taxa,rain_mm_year,tmax_c,tmin_c,d_landrace,beyond_landraces
+g45506,32.625,-115.075,Mexico,North and Central America,1,Ipomoea batatas,86.171,32.381,17.651,0.843,True
+g10638,-1.425,-78.425,Ecuador,South America,1,Ipomoea batatas,1761.586,15.697,6.999,0.699,True
+g12733,3.875,-76.925,Colombia,South America,1,Ipomoea trifida,7084.140,32.315,26.820,0.695,True
+g23772,13.825,-90.175,Guatemala,North and Central America,4,Ipomoea trifida,1492.842,35.795,29.581,0.667,True
+g23773,13.825,-90.125,Guatemala,North and Central America,2,Ipomoea trifida,1531.647,35.753,29.486,0.651,True
+g10603,-1.475,-78.075,Ecuador,South America,3,Ipomoea batatas,5414.913,21.666,13.495,0.630,True
+g4705,-15.975,-71.475,Peru,South America,5,Ipomoea batatas,328.995,16.503,4.094,0.629,True
+g19917,11.525,-72.825,Colombia,South America,1,Ipomoea batatas,616.472,33.311,27.409,0.627,True
+g38360,24.925,-107.575,Mexico,North and Central America,1,Ipomoea batatas,622.791,34.044,21.376,0.596,True
+g3628,-17.975,-69.975,Peru,South America,1,Ipomoea batatas,58.552,21.428,14.665,0.567,True
+g30459,18.925,-102.125,Mexico,North and Central America,2,Ipomoea trifida,704.428,34.167,21.402,0.566,True
+g10602,-1.475,-78.125,Ecuador,South America,10,Ipomoea batatas,4699.600,20.719,12.592,0.541,True
+g27532,16.425,-95.025,Mexico,North and Central America,4,Ipomoea trifida,957.442,34.879,26.622,0.541,True
+g12370,2.375,-77.675,Colombia,South America,2,Ipomoea batatas,6639.845,30.915,25.794,0.539,True
+g12057,1.225,-77.375,Colombia,South America,6,Ipomoea batatas,880.555,14.793,6.639,0.530,True
+g5194,-14.975,-71.675,Peru,South America,1,Ipomoea batatas,837.398,15.894,1.679,0.475,True
+g29310,17.975,-101.875,Mexico,North and Central America,2,Ipomoea trifida,909.782,34.419,27.613,0.458,True
+g27396,16.325,-95.225,Mexico,North and Central America,1,Ipomoea batatas,820.568,34.707,25.365,0.458,True
+g5283,-14.825,-74.475,Peru,South America,1,Ipomoea batatas,259.898,21.397,10.803,0.438,True
+g6819,-11.175,-77.425,Peru,South America,3,Ipomoea batatas,28.089,25.473,20.026,0.433,True
+g13044,4.925,-76.575,Colombia,South America,2,Ipomoea batatas,5702.514,31.707,25.564,0.427,True
+g27441,16.375,-98.275,Mexico,North and Central America,2,Ipomoea trifida,1082.109,34.716,27.312,0.412,True
+g17893,10.325,-85.825,Costa Rica,North and Central America,1,Ipomoea trifida,1752.192,34.328,29.223,0.406,True
+g6615,-11.825,-76.575,Peru,South America,12,Ipomoea batatas,230.765,20.160,13.438,0.395,True
+g8392,-6.625,-79.325,Peru,South America,2,Ipomoea batatas,256.757,29.635,21.336,0.394,True
+g29285,17.925,-101.775,Mexico,North and Central America,2,Ipomoea trifida,964.290,34.131,27.535,0.385,True
+g8690,-5.975,-79.975,Peru,South America,1,Ipomoea batatas,113.985,30.773,19.224,0.372,True
+g19759,11.425,-72.475,Colombia,South America,1,Ipomoea trifida,653.130,32.784,24.172,0.371,True
+g8850,-5.475,-80.225,Peru,South America,7,Ipomoea batatas,162.442,30.015,18.060,0.366,True
+g7968,-7.625,-79.125,Peru,South America,6,Ipomoea batatas,61.110,26.851,18.652,0.365,True
+g6530,-12.075,-76.425,Peru,South America,6,Ipomoea batatas,236.966,20.326,13.261,0.365,True
+g32015,19.875,-99.625,Mexico,North and Central America,1,Ipomoea batatas,964.070,23.979,10.814,0.358,True
+g18322,10.575,-85.675,Costa Rica,North and Central America,1,Ipomoea trifida,1694.717,34.225,29.095,0.355,True
+g5713,-13.825,-75.725,Peru,South America,7,Ipomoea batatas,64.709,25.347,17.606,0.353,True
+g4836,-15.725,-73.875,Peru,South America,14,Ipomoea batatas,140.009,22.988,14.706,0.352,True
+g26776,15.675,-91.575,Guatemala,North and Central America,1,Ipomoea batatas,2539.292,25.282,14.706,0.351,True
+g1821,-24.825,-65.125,Argentina,South America,2,Ipomoea batatas,602.671,27.409,16.025,0.345,True
+g5330,-14.675,-74.725,Peru,South America,1,Ipomoea batatas,156.417,22.883,14.201,0.341,True
+g20891,12.175,-86.275,Nicaragua,North and Central America,20,Ipomoea trifida,1214.227,34.654,25.432,0.337,True
+g24284,14.125,-90.625,Guatemala,North and Central America,2,Ipomoea trifida,2445.932,35.242,28.158,0.333,True
+g11935,0.925,-78.225,Ecuador,South America,1,Ipomoea batatas,2195.187,21.739,15.870,0.330,True
+g17319,9.925,-83.625,Costa Rica,North and Central America,1,Ipomoea trifida,2847.597,27.692,21.133,0.329,True
+g10851,-0.975,-77.975,Ecuador,South America,1,Ipomoea batatas,4002.847,24.878,17.517,0.327,True
+g11296,-0.175,-78.175,Ecuador,South America,1,Ipomoea batatas,842.205,17.083,8.849,0.320,True
+g8074,-7.325,-78.975,Peru,South America,6,Ipomoea batatas,326.466,23.599,14.876,0.319,True
+g6510,-12.125,-76.425,Peru,South America,4,Ipomoea batatas,227.537,20.440,13.550,0.319,True
+g7765,-8.225,-78.625,Peru,South America,5,Ipomoea batatas,291.239,23.935,16.886,0.318,True
+g18065,10.425,-64.125,Venezuela,South America,2,Ipomoea batatas,554.696,31.670,26.267,0.318,True
+g7596,-8.825,-78.175,Peru,South America,3,Ipomoea batatas,217.044,23.481,14.739,0.314,True
+g1811,-24.875,-66.025,Argentina,South America,1,Ipomoea batatas,702.542,20.896,8.347,0.313,True
+g24943,14.475,-90.925,Guatemala,North and Central America,1,Ipomoea batatas,3512.064,26.616,16.995,0.310,True
+g9353,-4.175,-80.825,Peru,South America,10,Ipomoea batatas,403.690,29.762,21.542,0.309,True
+g18201,10.525,-85.675,Costa Rica,North and Central America,2,Ipomoea trifida,1769.366,33.974,28.698,0.309,True
+g5524,-14.225,-71.275,Peru,South America,2,Ipomoea batatas,736.673,17.779,4.398,0.308,True
+g15495,8.475,-82.825,Panama,North and Central America,1,Ipomoea batatas,3169.507,32.892,27.578,0.307,True
+g9493,-3.825,-80.325,Peru,South America,15,Ipomoea batatas,944.433,29.371,21.011,0.304,True
+g17428,10.025,-63.625,Venezuela,South America,2,Ipomoea batatas,895.540,29.756,21.102,0.303,True
+g6496,-12.175,-76.475,Peru,South America,4,Ipomoea batatas,168.687,20.082,13.714,0.300,True
+g17637,10.175,-68.475,Venezuela,South America,6,Ipomoea trifida,972.421,29.479,20.735,0.293,True
+g5760,-13.725,-75.375,Peru,South America,3,Ipomoea batatas,271.586,21.005,13.084,0.292,True
+g5881,-13.575,-70.325,Peru,South America,1,Ipomoea batatas,4118.960,25.238,16.831,0.288,True
+g7841,-7.975,-78.975,Peru,South America,25,Ipomoea batatas,72.491,25.834,17.795,0.288,True
+g17635,10.175,-69.475,Venezuela,South America,2,Ipomoea trifida,395.748,28.706,18.255,0.287,True
+g6241,-12.975,-75.975,Peru,South America,34,Ipomoea batatas,171.293,20.703,14.507,0.286,True
+g17512,10.075,-63.675,Venezuela,South America,6,Ipomoea batatas,970.989,29.469,20.655,0.284,True
+g17513,10.075,-63.625,Venezuela,South America,2,Ipomoea batatas,977.490,29.197,20.596,0.283,True
+g5938,-13.475,-75.975,Peru,South America,4,Ipomoea batatas,87.235,25.766,20.288,0.282,True
+g6987,-10.625,-77.425,Peru,South America,5,Ipomoea batatas,126.376,24.257,17.537,0.277,True
+g8689,-5.975,-80.825,Peru,South America,10,Ipomoea batatas,70.971,28.413,22.110,0.275,True
+g5365,-14.575,-70.775,Peru,South America,1,Ipomoea batatas,959.795,17.430,3.450,0.273,True
+g16997,9.675,-83.975,Costa Rica,North and Central America,1,Ipomoea batatas,2151.345,23.308,16.897,0.272,True
+g15506,8.475,-71.425,Venezuela,South America,1,Ipomoea batatas,661.362,28.679,20.930,0.268,True
+g5637,-13.975,-73.975,Peru,South America,1,Ipomoea batatas,891.419,18.100,6.340,0.268,True
+g10601,-1.475,-78.475,Ecuador,South America,1,Ipomoea batatas,1178.971,17.496,8.565,0.267,True
+g3981,-17.325,-70.825,Peru,South America,21,Ipomoea batatas,80.007,21.701,13.649,0.265,True
+g17185,9.825,-69.825,Venezuela,South America,6,Ipomoea batatas,590.620,28.827,18.916,0.265,True
+g29365,18.025,-102.175,Mexico,North and Central America,2,Ipomoea trifida,1281.611,34.559,28.363,0.264,True
+g16999,9.675,-70.875,Venezuela,South America,1,Ipomoea batatas,1190.073,33.049,26.110,0.264,True
+g21134,12.325,-86.775,Nicaragua,North and Central America,1,Ipomoea trifida,1678.881,34.920,27.349,0.264,True
+g5869,-13.575,-75.725,Peru,South America,8,Ipomoea batatas,113.330,24.338,17.891,0.263,True
+g5695,-13.875,-72.775,Peru,South America,4,Ipomoea batatas,899.852,18.310,7.203,0.262,True
+g8306,-6.825,-79.425,Peru,South America,12,Ipomoea batatas,130.520,28.888,20.377,0.259,True
+g5982,-13.425,-75.975,Peru,South America,2,Ipomoea batatas,92.047,25.659,20.114,0.255,True
+g10924,-0.825,-78.175,Ecuador,South America,1,Ipomoea batatas,2414.493,21.434,14.064,0.253,False
+g7367,-9.425,-78.175,Peru,South America,12,Ipomoea batatas,60.156,27.379,22.225,0.253,False
+g4104,-17.075,-71.475,Peru,South America,6,Ipomoea batatas,58.705,23.128,16.265,0.251,False
+g24224,14.075,-90.375,Guatemala,North and Central America,2,Ipomoea trifida,2136.614,34.002,25.508,0.251,False
+g7244,-9.825,-75.125,Peru,South America,4,Ipomoea batatas,2131.953,34.178,25.257,0.250,False
+g30208,18.675,-70.725,Dominican Rep.,North and Central America,5,Ipomoea batatas,1028.874,27.090,20.074,0.250,False
+g15496,8.475,-82.775,Panama,North and Central America,1,Ipomoea batatas,3387.035,32.517,26.993,0.249,False
+g12154,1.525,-77.575,Colombia,South America,4,Ipomoea batatas,2237.366,18.960,12.195,0.248,False
+g18203,10.525,-85.575,Costa Rica,North and Central America,2,Ipomoea trifida,1860.956,34.461,27.390,0.248,False
+g9228,-4.475,-79.975,Peru,South America,19,Ipomoea batatas,581.536,29.677,20.586,0.246,False
+g10686,-1.325,-78.325,Ecuador,South America,1,Ipomoea batatas,2346.164,19.847,11.541,0.243,False
+g8853,-5.475,-78.725,Peru,South America,2,Ipomoea batatas,1043.823,29.203,20.110,0.242,False
+g24876,14.425,-90.925,Guatemala,North and Central America,1,Ipomoea batatas,4661.330,28.832,19.144,0.241,False
+g8146,-7.175,-79.075,Peru,South America,6,Ipomoea batatas,252.358,26.204,18.125,0.240,False
+g7082,-10.225,-77.425,Peru,South America,8,Ipomoea batatas,442.903,20.386,12.952,0.240,False
+g8801,-5.675,-79.725,Peru,South America,1,Ipomoea batatas,474.471,28.657,18.240,0.240,False
+g7956,-7.675,-79.075,Peru,South America,10,Ipomoea batatas,70.693,27.085,18.998,0.239,False
+g3839,-17.575,-70.975,Peru,South America,6,Ipomoea batatas,46.316,23.758,15.962,0.238,False
+g5192,-14.975,-74.775,Peru,South America,2,Ipomoea batatas,70.604,25.807,16.716,0.236,False
+g29759,18.325,-77.175,Jamaica,North and Central America,2,Ipomoea batatas,1427.250,26.855,20.677,0.235,False
+g24285,14.125,-90.575,Guatemala,North and Central America,2,Ipomoea trifida,2347.367,34.284,26.985,0.233,False
+g20791,12.125,-86.275,Nicaragua,North and Central America,1,Ipomoea trifida,1252.885,33.956,24.946,0.232,False
+g8001,-7.525,-78.625,Peru,South America,5,Ipomoea batatas,552.290,25.622,14.067,0.230,False
+g9325,-4.225,-80.175,Ecuador,South America,1,Ipomoea batatas,1000.324,29.812,20.162,0.228,False
+g7789,-8.175,-78.925,Peru,South America,9,Ipomoea batatas,73.147,26.213,21.154,0.227,False
+g5728,-13.775,-75.675,Peru,South America,12,Ipomoea batatas,71.222,24.189,16.940,0.227,False
+g6856,-11.075,-77.125,Peru,South America,1,Ipomoea batatas,130.854,23.323,17.427,0.227,False
+g49060,36.225,140.075,Japan,East Asia,13,Ipomoea batatas,1269.492,18.869,10.622,0.227,False
+g5880,-13.575,-70.925,Peru,South America,4,Ipomoea batatas,1955.400,20.159,10.444,0.227,False
+g7846,-7.975,-78.325,Peru,South America,16,Ipomoea batatas,1438.342,20.666,9.612,0.226,False
+g6660,-11.675,-76.875,Peru,South America,6,Ipomoea batatas,108.061,24.108,18.612,0.225,False
+g17571,10.125,-63.725,Venezuela,South America,2,Ipomoea batatas,987.224,29.171,20.126,0.224,False
+g8414,-6.575,-79.275,Peru,South America,10,Ipomoea batatas,383.824,28.668,20.412,0.223,False
+g8312,-6.825,-77.825,Peru,South America,35,Ipomoea batatas,1109.639,21.296,11.213,0.223,False
+g3879,-17.475,-70.475,Peru,South America,7,Ipomoea batatas,82.587,22.432,13.983,0.222,False
+g11810,0.675,-78.175,Ecuador,South America,1,Ipomoea batatas,591.927,23.905,16.066,0.222,False
+g5040,-15.325,-74.475,Peru,South America,6,Ipomoea batatas,66.274,23.258,15.253,0.220,False
+g4963,-15.475,-74.325,Peru,South America,6,Ipomoea batatas,139.257,22.692,15.197,0.217,False
+g17905,10.325,-67.675,Venezuela,South America,20,Ipomoea trifida,1001.368,29.416,24.260,0.216,False
+g9354,-4.175,-80.325,Ecuador,South America,1,Ipomoea batatas,965.264,29.900,20.145,0.215,False
+g31481,19.575,-102.425,Mexico,North and Central America,2,Ipomoea trifida,1368.320,29.260,17.449,0.215,False
+g20418,11.875,-85.925,Nicaragua,North and Central America,4,Ipomoea trifida,1670.926,33.812,28.174,0.214,False
+g3878,-17.475,-70.525,Peru,South America,7,Ipomoea batatas,84.732,23.005,14.557,0.214,False
+g9355,-4.175,-80.175,Ecuador,South America,1,Ipomoea batatas,1058.811,29.750,20.282,0.213,False
+g7932,-7.725,-78.325,Peru,South America,2,Ipomoea batatas,821.216,21.488,9.549,0.213,False
+g10762,-1.175,-78.425,Ecuador,South America,5,Ipomoea batatas,883.526,16.863,8.375,0.213,False
+g13045,4.925,-75.675,Colombia,South America,2,Ipomoea batatas,3116.202,25.623,17.457,0.212,False
+g4962,-15.475,-74.475,Peru,South America,4,Ipomoea batatas,60.399,24.677,17.739,0.212,False
+g10270,-2.325,-79.175,Ecuador,South America,2,Ipomoea batatas,2012.685,28.223,21.995,0.211,False
+g7149,-10.075,-75.525,Peru,South America,2,Ipomoea batatas,2175.472,28.679,20.776,0.211,False
+g3390,-18.825,-64.825,Bolivia,South America,2,Ipomoea batatas,656.544,25.377,13.007,0.210,False
+g9724,-3.375,-79.075,Ecuador,South America,1,Ipomoea batatas,674.717,21.781,13.437,0.207,False
+g3610,-18.025,-65.875,Bolivia,South America,4,Ipomoea batatas,490.343,23.043,10.286,0.206,False
+g4511,-16.275,-72.325,Peru,South America,4,Ipomoea batatas,83.780,23.254,13.716,0.204,False
+g12694,3.675,-76.475,Colombia,South America,2,Ipomoea batatas,1027.900,26.314,18.632,0.203,False
+g6840,-11.125,-77.375,Peru,South America,1,Ipomoea batatas,36.473,25.385,19.814,0.203,False
+g26782,15.675,-87.375,Honduras,North and Central America,2,Ipomoea trifida,2893.911,31.941,26.472,0.203,False
+g7057,-10.325,-75.075,Peru,South America,1,Ipomoea batatas,3292.842,33.345,24.900,0.202,False
+g10299,-2.225,-79.925,Ecuador,South America,1,Ipomoea batatas,1233.424,32.217,25.846,0.202,False
+g7155,-10.025,-76.475,Peru,South America,2,Ipomoea batatas,498.284,18.162,8.706,0.202,False
+g30366,18.825,-70.725,Dominican Rep.,North and Central America,2,Ipomoea batatas,849.959,25.665,18.191,0.201,False
+g12081,1.275,-77.275,Colombia,South America,4,Ipomoea batatas,1136.906,18.467,10.133,0.201,False
+g25323,14.675,-91.325,Guatemala,North and Central America,1,Ipomoea batatas,3180.434,25.692,17.647,0.201,False
+g7819,-8.075,-78.825,Peru,South America,12,Ipomoea batatas,124.912,26.940,19.194,0.199,False
+g12366,2.325,-76.625,Colombia,South America,2,Ipomoea batatas,2133.259,20.462,12.355,0.198,False
+g46729,34.175,117.175,China,East Asia,4,Ipomoea batatas,980.612,20.885,12.186,0.198,False
+g7985,-7.575,-78.825,Peru,South America,17,Ipomoea batatas,236.733,27.363,17.145,0.198,False
+g11298,-0.175,-76.925,Ecuador,South America,6,Ipomoea batatas,3811.223,30.174,22.544,0.198,False
+g12343,2.275,-76.675,Colombia,South America,2,Ipomoea batatas,2341.552,21.576,13.524,0.198,False
+g8430,-6.575,106.775,Indonesia,Southeast Asia,1,Ipomoea batatas,4586.938,31.443,23.693,0.197,False
+g4548,-16.225,-72.325,Peru,South America,6,Ipomoea batatas,85.065,23.121,13.514,0.196,False
+g18125,10.475,-67.025,Venezuela,South America,1,Ipomoea trifida,937.161,26.958,17.891,0.196,False
+g6565,-11.975,-75.975,Peru,South America,1,Ipomoea batatas,903.113,17.690,8.050,0.195,False
+g6622,-11.825,-75.325,Peru,South America,5,Ipomoea batatas,702.240,17.845,8.726,0.195,False
+g6113,-13.225,-72.325,Peru,South America,24,Ipomoea batatas,1356.744,21.670,12.401,0.195,False
+g4746,-15.875,-73.375,Peru,South America,5,Ipomoea batatas,110.816,23.207,13.445,0.195,False
+g11440,0.075,-78.475,Ecuador,South America,2,Ipomoea batatas,748.908,20.078,12.355,0.195,False
+g8980,-5.125,-73.875,Peru,South America,24,Ipomoea batatas,3089.206,31.880,24.567,0.194,False
+g3783,-17.675,-66.325,Bolivia,South America,14,Ipomoea batatas,479.859,22.359,9.165,0.194,False
+g25499,14.775,-91.975,Guatemala,North and Central America,2,Ipomoea trifida,4456.224,33.010,23.879,0.193,False
+g8000,-7.525,-78.775,Peru,South America,2,Ipomoea batatas,352.714,26.609,15.758,0.192,False
+g7745,-8.325,-77.925,Peru,South America,1,Ipomoea batatas,696.121,20.442,10.124,0.192,False
+g4863,-15.675,-74.175,Peru,South America,5,Ipomoea batatas,129.509,23.833,18.117,0.192,False
+g9282,-4.325,-80.075,Peru,South America,2,Ipomoea batatas,761.253,30.406,21.017,0.192,False
+g3311,-19.075,-65.225,Bolivia,South America,8,Ipomoea batatas,695.136,23.205,10.659,0.191,False
+g11000,-0.675,-77.825,Ecuador,South America,2,Ipomoea batatas,3778.584,25.726,17.993,0.190,False
+g7409,-9.325,-77.925,Peru,South America,1,Ipomoea batatas,324.310,21.258,14.068,0.190,False
+g25045,14.525,-91.425,Guatemala,North and Central America,1,Ipomoea batatas,3004.147,32.999,24.534,0.189,False
+g38283,24.825,113.575,China,East Asia,1,Ipomoea batatas,1910.240,24.610,17.271,0.189,False
+g11350,-0.075,-76.825,Ecuador,South America,2,Ipomoea batatas,3913.498,30.047,22.346,0.188,False
+g17638,10.175,-68.075,Venezuela,South America,3,Ipomoea batatas; Ipomoea trifida,1082.122,30.484,22.470,0.188,False
+g4345,-16.525,-72.975,Peru,South America,5,Ipomoea batatas,53.289,24.010,18.677,0.187,False
+g36260,23.025,-81.475,Cuba,North and Central America,2,Ipomoea trifida,1375.135,31.069,25.632,0.187,False
+g9079,-4.875,-81.125,Peru,South America,1,Ipomoea batatas,110.726,27.914,21.538,0.187,False
+g12082,1.275,-77.225,Colombia,South America,10,Ipomoea batatas,1299.882,17.262,8.901,0.186,False
+g24400,14.175,-90.275,Guatemala,North and Central America,2,Ipomoea trifida,2156.246,27.677,17.301,0.186,False
+g7521,-9.075,-77.175,Peru,South America,11,Ipomoea batatas,770.084,17.994,7.856,0.185,False
+g5284,-14.825,-69.875,Peru,South America,1,Ipomoea batatas,639.936,17.845,3.661,0.185,False
+g899,-29.175,-51.925,Brazil,South America,1,Ipomoea batatas,1867.696,24.717,14.790,0.185,False
+g7088,-10.225,-70.975,Peru,South America,1,Ipomoea batatas,2027.723,33.822,24.772,0.183,False
+g7222,-9.875,-76.025,Peru,South America,1,Ipomoea batatas,486.961,22.499,13.649,0.183,False
+g7350,-9.475,-77.825,Peru,South America,10,Ipomoea batatas,412.205,20.897,13.498,0.183,False
+g7348,-9.475,-78.075,Peru,South America,10,Ipomoea batatas,86.774,27.396,21.900,0.183,False
+g2381,-22.325,-64.575,Argentina,South America,2,Ipomoea batatas,900.615,26.807,16.002,0.183,False
+g26275,15.275,-87.925,Honduras,North and Central America,2,Ipomoea trifida,1110.146,33.820,24.726,0.181,False
+g17564,10.125,-69.325,Venezuela,South America,2,Ipomoea trifida,514.323,29.875,20.041,0.181,False
+g10517,-1.675,-79.075,Ecuador,South America,1,Ipomoea batatas,1336.644,22.367,14.782,0.181,False
+g6989,-10.625,-76.775,Peru,South America,1,Ipomoea batatas,524.564,18.810,8.181,0.181,False
+g9571,-3.675,-77.175,Peru,South America,13,Ipomoea batatas,2957.498,32.667,24.713,0.180,False
+g7820,-8.075,-78.175,Peru,South America,2,Ipomoea batatas,1217.588,21.410,10.774,0.180,False
+g17770,10.275,-85.575,Costa Rica,North and Central America,1,Ipomoea trifida,1810.172,34.037,25.772,0.179,False
+g11719,0.525,-78.175,Ecuador,South America,4,Ipomoea batatas,715.540,23.306,14.493,0.179,False
+g6509,-12.125,-76.475,Peru,South America,2,Ipomoea batatas,150.240,20.952,14.424,0.179,False
+g17368,9.975,-84.325,Costa Rica,North and Central America,3,Ipomoea trifida,1959.653,29.280,22.225,0.179,False
+g16998,9.675,-75.325,Colombia,South America,2,Ipomoea trifida,1816.886,29.568,22.270,0.178,False
+g13091,5.025,-74.825,Colombia,South America,2,Ipomoea batatas,1872.043,32.532,22.300,0.178,False
+g35109,22.025,-79.975,Cuba,North and Central America,1,Ipomoea batatas,2232.182,29.210,19.927,0.178,False
+g22732,13.275,-86.175,Nicaragua,North and Central America,1,Ipomoea batatas,1094.426,28.642,19.970,0.177,False
+g6659,-11.675,-76.925,Peru,South America,10,Ipomoea batatas,80.596,24.604,19.085,0.176,False
+g17314,9.925,-84.225,Costa Rica,North and Central America,1,Ipomoea trifida,2055.269,27.508,20.488,0.176,False
+g1207,-27.475,153.025,Australia,Oceania,1,Ipomoea littoralis,1046.822,26.799,17.488,0.176,False
+g15054,7.925,-81.325,Panama,North and Central America,1,Ipomoea batatas,3287.677,31.494,24.730,0.176,False
+g17626,10.175,-85.475,Costa Rica,North and Central America,1,Ipomoea trifida,2081.624,32.829,24.279,0.175,False
+g8079,-7.325,-77.675,Peru,South America,15,Ipomoea batatas,1036.624,21.079,10.494,0.175,False
+g6736,-11.425,-76.575,Peru,South America,6,Ipomoea batatas,436.534,19.100,10.829,0.175,False
+g7705,-8.475,-77.975,Peru,South America,18,Ipomoea batatas,621.600,21.024,11.235,0.175,False
+g26005,15.075,-89.675,Guatemala,North and Central America,2,Ipomoea trifida,982.380,26.121,16.708,0.174,False
+g7645,-8.625,-77.875,Peru,South America,18,Ipomoea batatas,536.715,21.778,11.795,0.174,False
+g11054,-0.575,-78.475,Ecuador,South America,1,Ipomoea batatas,1303.356,17.302,9.050,0.174,False
+g24768,14.375,-90.825,Guatemala,North and Central America,3,Ipomoea batatas; Ipomoea trifida,3349.872,30.981,21.144,0.174,False
+g5756,-13.725,-76.125,Peru,South America,1,Ipomoea batatas,79.496,27.475,22.053,0.173,False
+g4024,-17.225,-70.925,Peru,South America,4,Ipomoea batatas,89.796,21.278,13.075,0.173,False
+g4748,-15.875,-72.425,Peru,South America,4,Ipomoea batatas,143.221,21.674,11.171,0.173,False
+g5633,-13.975,-75.975,Peru,South America,3,Ipomoea batatas,86.175,26.679,18.664,0.173,False
+g17426,10.025,-67.475,Venezuela,South America,2,Ipomoea trifida,843.886,30.820,20.874,0.173,False
+g11344,-0.075,-78.475,Ecuador,South America,2,Ipomoea batatas,856.230,20.253,12.642,0.173,False
+g28968,17.575,-91.225,Mexico,North and Central America,2,Ipomoea tabascana,1825.032,32.486,22.648,0.172,False
+g25321,14.675,-91.575,Guatemala,North and Central America,1,Ipomoea batatas,4013.108,29.839,22.052,0.172,False
+g10559,-1.575,-78.575,Ecuador,South America,1,Ipomoea batatas,682.081,20.132,10.767,0.172,False
+g8351,-6.725,-79.575,Peru,South America,8,Ipomoea batatas,100.838,29.599,20.647,0.172,False
+g7238,-9.825,-76.325,Peru,South America,6,Ipomoea batatas,451.850,20.427,11.914,0.171,False
+g7239,-9.825,-76.175,Peru,South America,11,Ipomoea batatas,422.573,22.494,14.086,0.170,False
+g29385,18.025,-77.075,Jamaica,North and Central America,3,Ipomoea batatas,1132.307,30.036,24.167,0.170,False
+g24702,14.325,-90.775,Guatemala,North and Central America,6,Ipomoea trifida,2959.767,32.523,22.806,0.169,False
+g5280,-14.825,-75.325,Peru,South America,5,Ipomoea batatas,64.346,26.051,16.513,0.169,False
+g14388,7.125,-73.425,Colombia,South America,1,Ipomoea trifida,3034.754,31.700,24.501,0.169,False
+g8772,-5.775,-77.825,Peru,South America,21,Ipomoea batatas,1090.878,26.191,17.795,0.168,False
+g26350,15.325,-91.075,Guatemala,North and Central America,3,Ipomoea batatas,1137.182,25.188,15.082,0.168,False
+g25497,14.775,-92.075,Guatemala,North and Central America,2,Ipomoea trifida,3573.560,34.398,24.823,0.168,False
+g5133,-15.125,-40.275,Brazil,South America,1,Ipomoea batatas,823.362,28.966,19.590,0.168,False
+g17004,9.675,-67.225,Venezuela,South America,2,Ipomoea trifida,968.657,32.655,22.221,0.168,False
+g9702,-3.425,-79.625,Ecuador,South America,1,Ipomoea batatas,869.410,23.356,15.779,0.168,False
+g8014,-7.475,-79.175,Peru,South America,4,Ipomoea batatas,87.278,26.642,17.943,0.167,False
+g16686,9.425,-67.575,Venezuela,South America,2,Ipomoea batatas,1000.976,33.742,23.667,0.167,False
+g24709,14.325,-90.175,Guatemala,North and Central America,1,Ipomoea batatas,1506.841,26.903,15.834,0.166,False
+g8148,-7.175,-78.825,Peru,South America,6,Ipomoea batatas,326.189,25.077,16.247,0.166,False
+g6709,-11.475,-76.975,Peru,South America,6,Ipomoea batatas,141.132,23.992,18.517,0.166,False
+g24398,14.175,-90.675,Guatemala,North and Central America,2,Ipomoea trifida,2680.852,35.025,27.140,0.166,False
+g2382,-22.325,-64.175,Bolivia,South America,6,Ipomoea batatas,957.045,28.622,16.578,0.166,False
+g9062,-4.975,145.525,Papua New Guinea,Oceania,1,Ipomoea batatas,3169.897,28.592,21.969,0.166,False
+g15863,8.825,-78.475,Panama,North and Central America,1,Ipomoea batatas,2218.321,25.656,19.496,0.165,False
+g712,-31.325,-64.475,Argentina,South America,6,Ipomoea batatas,756.658,24.717,13.252,0.165,False
+g7497,-9.125,-78.225,Peru,South America,6,Ipomoea batatas,88.601,26.919,19.714,0.165,False
+g5642,-13.975,-72.975,Peru,South America,2,Ipomoea batatas,868.013,18.689,7.678,0.165,False
+g7847,-7.975,-78.175,Peru,South America,8,Ipomoea batatas,1318.888,20.307,9.117,0.165,False
+g21280,12.425,-86.775,Nicaragua,North and Central America,2,Ipomoea trifida,1657.421,34.414,25.827,0.165,False
+g8460,-6.475,-79.825,Peru,South America,1,Ipomoea batatas,73.192,29.525,19.962,0.165,False
+g31117,19.375,-102.275,Mexico,North and Central America,4,Ipomoea trifida,1394.740,26.253,14.754,0.164,False
+g6820,-11.175,-77.225,Peru,South America,4,Ipomoea batatas,60.724,24.156,18.985,0.164,False
+g12799,4.175,-74.475,Colombia,South America,2,Ipomoea batatas,1358.693,25.438,18.445,0.164,False
+g9132,-4.725,-80.525,Peru,South America,3,Ipomoea batatas,265.959,31.129,19.576,0.163,False
+g5311,-14.725,-75.225,Peru,South America,3,Ipomoea batatas,73.696,27.137,15.905,0.163,False
+g7536,-9.025,-75.675,Peru,South America,1,Ipomoea batatas,4397.204,31.123,22.210,0.163,False
+g9562,-3.675,-79.825,Ecuador,South America,1,Ipomoea batatas,1619.083,29.293,21.737,0.163,False
+g3912,-17.425,-70.525,Peru,South America,1,Ipomoea batatas,93.477,22.320,13.779,0.162,False
+g24399,14.175,-90.325,Guatemala,North and Central America,4,Ipomoea trifida,2081.032,30.126,20.200,0.161,False
+g20363,11.825,-85.025,Nicaragua,North and Central America,4,Ipomoea trifida,1787.711,33.208,26.756,0.161,False
+g9659,-3.475,-79.925,Ecuador,South America,1,Ipomoea batatas,969.189,31.217,24.613,0.161,False
+g38604,25.125,113.325,China,East Asia,1,Ipomoea batatas,1814.285,23.804,16.426,0.161,False
+g12842,4.325,-75.575,Colombia,South America,2,Ipomoea batatas,1443.791,18.529,9.470,0.161,False
+g12097,1.325,-77.125,Colombia,South America,4,Ipomoea batatas,1404.072,18.662,10.409,0.161,False
+g8278,-6.875,-79.825,Peru,South America,1,Ipomoea batatas,45.821,28.076,22.349,0.160,False
+g12857,4.375,-75.575,Colombia,South America,2,Ipomoea batatas,1419.978,18.294,9.356,0.160,False
+g35624,22.525,-79.475,Cuba,North and Central America,2,Ipomoea trifida,1400.613,30.769,25.573,0.160,False
+g8802,-5.675,-78.825,Peru,South America,2,Ipomoea batatas,1151.785,27.616,18.908,0.160,False
+g7500,-9.125,-77.825,Peru,South America,2,Ipomoea batatas,477.618,21.358,12.730,0.160,False
+g6755,-11.375,-74.775,Peru,South America,1,Ipomoea batatas,1665.138,25.172,17.886,0.159,False
+g3389,-18.825,-64.925,Bolivia,South America,10,Ipomoea batatas,680.277,24.971,12.330,0.158,False
+g5379,-14.525,-75.675,Peru,South America,1,Ipomoea batatas,69.394,26.463,17.636,0.158,False
+g16809,9.525,-75.175,Colombia,South America,2,Ipomoea trifida,1197.749,29.471,21.291,0.158,False
+g12443,2.575,-75.675,Colombia,South America,4,Ipomoea batatas,1730.143,25.587,16.694,0.158,False
+g10925,-0.825,-77.875,Ecuador,South America,1,Ipomoea batatas,3989.434,25.993,18.557,0.157,False
+g6787,-11.275,-76.825,Peru,South America,13,Ipomoea batatas,258.258,22.127,15.617,0.157,False
+g6327,-12.725,-72.525,Peru,South America,2,Ipomoea batatas,1516.414,28.370,19.301,0.157,False
+g27644,16.525,-93.175,Mexico,North and Central America,2,Ipomoea trifida,1218.402,30.898,20.685,0.157,False
+g7720,-8.425,-77.925,Peru,South America,17,Ipomoea batatas,744.695,20.418,10.362,0.156,False
+g8424,-6.575,-77.625,Peru,South America,2,Ipomoea batatas,1384.369,24.271,14.233,0.156,False
+g7425,-9.275,-78.325,Peru,South America,3,Ipomoea batatas,65.638,26.935,21.687,0.156,False
+g11348,-0.075,-77.475,Ecuador,South America,2,Ipomoea batatas,3292.592,27.269,19.035,0.156,False
+g26825,15.725,-89.175,Guatemala,North and Central America,4,Ipomoea trifida,3159.711,30.384,23.228,0.156,False
+g8761,-5.825,-78.725,Peru,South America,2,Ipomoea batatas,828.012,28.855,20.192,0.155,False
+g6571,-11.975,-72.975,Peru,South America,3,Ipomoea batatas,3941.660,34.018,25.425,0.155,False
+g6339,-12.675,-75.225,Peru,South America,3,Ipomoea batatas,787.292,16.939,6.942,0.155,False
+g8955,-5.175,-80.325,Peru,South America,8,Ipomoea batatas,254.849,30.340,19.250,0.155,False
+g24766,14.375,-90.925,Guatemala,North and Central America,2,Ipomoea trifida,4773.407,30.738,20.984,0.155,False
+g16164,9.075,-67.175,Venezuela,South America,2,Ipomoea trifida,1001.907,33.587,23.610,0.153,False
+g10320,-2.175,-78.925,Ecuador,South America,3,Ipomoea batatas,568.901,20.003,11.854,0.153,False
+g13144,5.125,-75.475,Colombia,South America,2,Ipomoea batatas,1784.976,23.639,13.968,0.153,False
+g9467,-3.925,-70.775,Peru,South America,1,Ipomoea batatas,3223.680,30.896,23.751,0.153,False
+g20638,12.025,-85.175,Nicaragua,North and Central America,4,Ipomoea trifida,1511.383,32.754,25.722,0.152,False
+g10763,-1.175,-77.925,Ecuador,South America,2,Ipomoea batatas,4830.587,29.763,21.796,0.152,False
+g21035,12.275,-86.675,Nicaragua,North and Central America,2,Ipomoea trifida,1713.518,34.805,26.698,0.152,False
+g27954,16.775,-92.975,Mexico,North and Central America,2,Ipomoea trifida,1237.549,29.791,19.438,0.152,False
+g26073,15.125,-89.325,Guatemala,North and Central America,2,Ipomoea trifida,1594.161,33.149,24.752,0.152,False
+g20001,11.575,-84.825,Nicaragua,North and Central America,3,Ipomoea batatas; Ipomoea trifida,1922.766,33.029,27.384,0.152,False
+g7126,-10.125,-77.175,Peru,South America,1,Ipomoea batatas,640.240,19.496,9.567,0.151,False
+g24773,14.375,-90.275,Guatemala,North and Central America,1,Ipomoea batatas,1598.010,29.212,18.247,0.151,False
+g25597,14.825,-92.125,Guatemala,North and Central America,1,Ipomoea batatas,3178.420,34.207,24.511,0.151,False
+g7890,-7.825,-78.675,Peru,South America,6,Ipomoea batatas,483.468,22.187,11.971,0.151,False
+g24703,14.325,-90.725,Guatemala,North and Central America,1,Ipomoea batatas,2660.971,32.386,22.663,0.150,False
+g3570,-18.175,-63.875,Bolivia,South America,4,Ipomoea batatas,641.057,26.188,17.157,0.149,False
+g9281,-4.325,-80.175,Peru,South America,4,Ipomoea batatas,804.096,30.910,21.174,0.149,False
+g15983,8.925,-67.325,Venezuela,South America,2,Ipomoea trifida,1258.898,33.791,24.012,0.149,False
+g21726,12.675,-85.775,Nicaragua,North and Central America,6,Ipomoea trifida,1285.440,31.030,22.755,0.149,False
+g21189,12.375,-86.675,Nicaragua,North and Central America,2,Ipomoea trifida,1713.369,34.510,25.803,0.149,False
+g24464,14.225,-90.325,Guatemala,North and Central America,2,Ipomoea trifida,2000.533,31.146,20.825,0.149,False
+g6245,-12.975,-72.975,Peru,South America,9,Ipomoea batatas,1530.842,22.656,13.690,0.149,False
+g17184,9.825,-74.275,Colombia,South America,4,Ipomoea trifida,1340.362,31.254,21.017,0.148,False
+g12843,4.325,-75.475,Colombia,South America,2,Ipomoea batatas,1343.045,19.785,10.600,0.148,False
+g18056,10.425,-73.725,Colombia,South America,2,Ipomoea batatas,1856.906,28.586,20.387,0.148,False
+g9892,-3.125,-70.525,Peru,South America,4,Ipomoea batatas,2891.090,30.806,23.047,0.148,False
+g25318,14.675,-92.025,Guatemala,North and Central America,1,Ipomoea trifida,2669.602,34.634,25.530,0.147,False
+g15250,8.175,-78.025,Panama,North and Central America,1,Ipomoea batatas,2097.737,29.605,23.047,0.147,False
+g7983,-7.575,-78.925,Peru,South America,1,Ipomoea batatas,169.810,27.092,17.557,0.147,False
+g17563,10.125,-73.925,Colombia,South America,6,Ipomoea trifida,1334.969,31.074,21.044,0.147,False
+g26940,15.825,-89.275,Guatemala,North and Central America,1,Ipomoea batatas,3642.245,31.771,23.981,0.147,False
+g6190,-13.075,-74.375,Peru,South America,2,Ipomoea batatas,683.850,19.165,9.185,0.146,False
+g18753,10.825,-74.125,Colombia,South America,6,Ipomoea trifida,1485.171,32.849,26.795,0.146,False
+g8937,-5.225,-77.575,Peru,South America,1,Ipomoea batatas,2943.911,29.986,20.928,0.145,False
+g9136,-4.725,-79.525,Peru,South America,2,Ipomoea batatas,1102.474,22.946,14.011,0.145,False
+g12816,4.225,-73.475,Colombia,South America,1,Ipomoea batatas,3623.849,30.700,22.213,0.145,False
+g4389,-16.475,-67.475,Bolivia,South America,6,Ipomoea batatas,1254.286,22.112,13.503,0.144,False
+g17646,10.175,-63.475,Venezuela,South America,2,Ipomoea batatas,1112.895,27.847,20.088,0.144,False
+g9158,-4.675,-80.525,Peru,South America,7,Ipomoea batatas,266.397,31.177,19.726,0.144,False
+g4276,-16.675,-68.175,Bolivia,South America,2,Ipomoea batatas,587.751,16.842,4.093,0.144,False
+g15058,7.925,-80.375,Panama,North and Central America,1,Ipomoea batatas,999.637,31.721,25.334,0.144,False
+g20414,11.875,-86.375,Nicaragua,North and Central America,2,Ipomoea trifida,1349.130,32.706,24.530,0.144,False
+g17052,9.725,-67.275,Venezuela,South America,2,Ipomoea trifida,989.157,32.602,22.150,0.144,False
+g7955,-7.675,-79.275,Peru,South America,7,Ipomoea batatas,47.242,27.406,20.454,0.143,False
+g29218,17.825,-91.075,Mexico,North and Central America,4,Ipomoea tabascana,1658.548,32.483,22.173,0.143,False
+g7471,-9.175,-77.825,Peru,South America,13,Ipomoea batatas,460.042,20.557,12.092,0.143,False
+g5673,-13.925,-75.925,Peru,South America,2,Ipomoea batatas,93.537,26.889,18.885,0.143,False
+g7301,-9.675,-76.225,Peru,South America,4,Ipomoea batatas,654.097,21.856,13.892,0.143,False
+g25898,15.025,-89.675,Guatemala,North and Central America,2,Ipomoea trifida,834.823,32.372,22.829,0.142,False
+g11720,0.525,-78.075,Ecuador,South America,4,Ipomoea batatas,619.437,22.191,13.429,0.142,False
+g8310,-6.825,-78.025,Peru,South America,10,Ipomoea batatas,1107.484,25.398,15.694,0.142,False
+g24710,14.325,-89.875,Guatemala,North and Central America,4,Ipomoea trifida,1345.004,29.306,18.044,0.141,False
+g20636,12.025,-85.275,Nicaragua,North and Central America,1,Ipomoea trifida,1584.200,33.002,26.240,0.141,False
+g18392,10.625,-75.175,Colombia,South America,6,Ipomoea trifida,1214.184,31.671,25.597,0.140,False
+g8305,-6.825,-79.675,Peru,South America,9,Ipomoea batatas,59.543,28.837,20.707,0.140,False
+g15602,8.575,-71.175,Venezuela,South America,2,Ipomoea batatas,1281.189,26.733,19.425,0.140,False
+g29386,18.025,-76.975,Jamaica,North and Central America,27,Ipomoea batatas,820.446,31.108,26.028,0.140,False
+g25599,14.825,-91.925,Guatemala,North and Central America,2,Ipomoea trifida,4940.692,30.613,21.758,0.140,False
+g12913,4.525,-74.475,Colombia,South America,2,Ipomoea batatas,1387.530,27.211,20.422,0.140,False
+g29822,18.375,-77.475,Jamaica,North and Central America,1,Ipomoea batatas,1539.425,28.187,22.289,0.140,False
+g13706,6.275,-75.225,Colombia,South America,1,Ipomoea batatas,3309.621,23.833,14.505,0.139,False
+g11346,-0.075,-78.325,Ecuador,South America,1,Ipomoea batatas,655.418,22.105,13.918,0.139,False
+g18491,10.675,-85.475,Costa Rica,North and Central America,1,Ipomoea trifida,1844.529,33.455,25.540,0.139,False
+g15244,8.175,-81.625,Panama,North and Central America,1,Ipomoea batatas,3627.603,29.959,23.748,0.138,False
+g18044,10.425,-85.275,Costa Rica,North and Central America,1,Ipomoea trifida,1723.053,33.878,25.782,0.138,False
+g2253,-22.825,-59.825,Paraguay,South America,2,Ipomoea batatas,856.224,30.969,20.506,0.137,False
+g6326,-12.725,-72.675,Peru,South America,2,Ipomoea batatas,1481.690,28.336,19.121,0.137,False
+g9439,-3.975,-78.125,Peru,South America,5,Ipomoea batatas,3710.412,29.407,20.646,0.137,False
+g26002,15.075,-90.225,Guatemala,North and Central America,3,Ipomoea batatas,957.676,27.204,16.363,0.136,False
+g10996,-0.675,-80.075,Ecuador,South America,2,Ipomoea batatas,1300.315,31.321,24.388,0.136,False
+g24570,14.275,-90.225,Guatemala,North and Central America,1,Ipomoea batatas,1808.554,29.823,18.799,0.136,False
+g39443,26.025,-97.975,Mexico,North and Central America,2,Ipomoea trifida,695.491,30.365,20.238,0.136,False
+g20415,11.875,-86.075,Nicaragua,North and Central America,2,Ipomoea trifida,1866.741,32.301,25.219,0.136,False
+g6198,-13.075,-71.225,Peru,South America,2,Ipomoea batatas,2974.708,28.702,20.505,0.136,False
+g25501,14.775,-91.825,Guatemala,North and Central America,2,Ipomoea batatas,4053.732,30.189,21.983,0.136,False
+g12096,1.325,-77.175,Colombia,South America,6,Ipomoea batatas,1432.672,20.229,11.937,0.135,False
+g18062,10.425,-66.325,Venezuela,South America,2,Ipomoea batatas,1753.440,31.463,24.936,0.135,False
+g20364,11.825,-84.975,Nicaragua,North and Central America,2,Ipomoea trifida,1838.598,33.170,26.550,0.135,False
+g8627,-6.125,-79.675,Peru,South America,1,Ipomoea batatas,195.524,29.925,20.024,0.135,False
+g7818,-8.075,-78.925,Peru,South America,1,Ipomoea batatas,67.078,27.055,20.139,0.134,False
+g26207,15.225,-90.225,Guatemala,North and Central America,1,Ipomoea batatas,2037.176,24.577,15.094,0.134,False
+g12056,1.225,-77.425,Colombia,South America,2,Ipomoea batatas,1032.389,18.636,10.574,0.134,False
+g15381,8.325,-71.475,Venezuela,South America,2,Ipomoea batatas,894.456,24.419,16.532,0.134,False
+g8043,-7.425,-78.075,Peru,South America,10,Ipomoea batatas,858.804,22.462,11.584,0.134,False
+g15378,8.325,-73.525,Colombia,South America,2,Ipomoea batatas,1109.768,28.694,21.003,0.134,False
+g11164,-0.375,-79.475,Ecuador,South America,1,Ipomoea batatas,3056.546,30.123,23.422,0.134,False
+g8151,-7.175,-78.325,Peru,South America,20,Ipomoea batatas,890.225,22.237,12.512,0.133,False
+g9162,-4.675,-79.625,Peru,South America,5,Ipomoea batatas,1299.343,24.580,15.552,0.133,False
+g15599,8.575,-79.875,Panama,North and Central America,1,Ipomoea batatas,1508.952,31.042,25.771,0.133,False
+g26157,15.175,-89.225,Guatemala,North and Central America,1,Ipomoea batatas,1988.868,32.714,24.684,0.133,False
+g12098,1.325,-77.075,Colombia,South America,4,Ipomoea batatas,1491.210,18.274,10.060,0.132,False
+g8076,-7.325,-78.425,Peru,South America,3,Ipomoea batatas,996.156,22.308,11.790,0.132,False
+g18110,10.475,-85.125,Costa Rica,North and Central America,1,Ipomoea trifida,1488.408,33.557,26.206,0.132,False
+g27403,16.325,-93.075,Mexico,North and Central America,3,Ipomoea trifida,1464.554,31.177,20.380,0.132,False
+g17630,10.175,-75.375,Colombia,South America,1,Ipomoea batatas,1296.952,31.045,24.621,0.131,False
+g7830,-8.025,-78.675,Peru,South America,2,Ipomoea batatas,416.550,23.282,14.012,0.131,False
+g13708,6.275,-61.425,Venezuela,South America,1,Ipomoea trifida,2811.276,30.513,22.080,0.131,False
+g8307,-6.825,-78.975,Peru,South America,3,Ipomoea batatas,1407.577,22.907,15.004,0.131,False
+g15249,8.175,-80.475,Panama,North and Central America,1,Ipomoea batatas,1265.752,31.937,25.704,0.131,False
+g8559,-6.275,-76.725,Peru,South America,2,Ipomoea batatas,1359.529,30.504,21.006,0.131,False
+g4730,-15.925,-72.425,Peru,South America,4,Ipomoea batatas,131.973,21.708,11.433,0.131,False
+g6512,-12.125,-76.075,Peru,South America,2,Ipomoea batatas,671.514,18.192,9.337,0.131,False
+g24566,14.275,-90.675,Guatemala,North and Central America,4,Ipomoea trifida,2654.250,32.310,22.777,0.130,False
+g1369,-26.825,-64.975,Argentina,South America,22,Ipomoea batatas,982.920,28.263,16.791,0.130,False
+g11716,0.525,-79.475,Ecuador,South America,2,Ipomoea batatas,2555.468,28.720,21.785,0.130,False
+g9496,-3.825,-78.825,Ecuador,South America,1,Ipomoea batatas,2141.005,26.079,18.004,0.130,False
+g8932,-5.225,-79.975,Peru,South America,1,Ipomoea batatas,501.351,30.828,21.299,0.130,False
+g17792,10.275,-63.825,Venezuela,South America,2,Ipomoea batatas,1209.838,28.617,19.507,0.130,False
+g3225,-19.325,-65.175,Bolivia,South America,2,Ipomoea batatas,557.450,23.052,10.631,0.130,False
+g7893,-7.825,-78.175,Peru,South America,5,Ipomoea batatas,1096.112,21.305,9.761,0.130,False
+g27198,16.125,-93.125,Mexico,North and Central America,3,Ipomoea trifida,1394.559,32.624,21.757,0.130,False
+g8998,-5.075,-80.125,Peru,South America,2,Ipomoea batatas,613.002,30.495,20.579,0.129,False
+g12949,4.675,-75.825,Colombia,South America,2,Ipomoea batatas,2012.490,28.368,20.464,0.129,False
+g6641,-11.725,-76.925,Peru,South America,4,Ipomoea batatas,72.169,24.005,18.501,0.129,False
+g29453,18.075,-77.175,Jamaica,North and Central America,5,Ipomoea batatas,1296.854,27.017,20.181,0.129,False
+g6300,-12.825,-72.525,Peru,South America,2,Ipomoea batatas,1488.868,25.717,16.705,0.129,False
+g18114,10.475,-84.625,Costa Rica,North and Central America,1,Ipomoea trifida,3768.871,31.790,25.325,0.129,False
+g21981,12.825,-85.775,Nicaragua,North and Central America,2,Ipomoea trifida,1484.387,30.887,22.635,0.129,False
+g17321,9.925,-75.325,Colombia,South America,2,Ipomoea batatas,1911.698,31.033,23.960,0.128,False
+g8760,-5.825,-79.825,Peru,South America,10,Ipomoea batatas,207.586,30.563,19.486,0.128,False
+g9202,-4.575,-79.675,Peru,South America,3,Ipomoea batatas,1328.458,24.550,15.361,0.128,False
+g11295,-0.175,-78.325,Ecuador,South America,8,Ipomoea batatas,877.640,21.379,13.326,0.127,False
+g18331,10.575,-67.075,Venezuela,South America,2,Ipomoea trifida,716.394,30.900,24.076,0.127,False
+g17793,10.275,-63.775,Venezuela,South America,2,Ipomoea batatas,1152.438,28.455,19.301,0.127,False
+g24287,14.125,-90.425,Guatemala,North and Central America,2,Ipomoea trifida,2226.890,29.411,20.971,0.127,False
+g12248,1.925,-75.975,Colombia,South America,2,Ipomoea batatas,1565.226,25.808,16.777,0.127,False
+g10852,-0.975,-77.925,Ecuador,South America,1,Ipomoea batatas,4315.802,28.159,20.810,0.127,False
+g11724,0.525,-77.825,Ecuador,South America,2,Ipomoea batatas,908.394,19.445,10.930,0.126,False
+g24704,14.325,-90.675,Guatemala,North and Central America,1,Ipomoea batatas,2462.484,30.808,21.041,0.126,False
+g14502,7.275,-75.375,Colombia,South America,1,Ipomoea batatas,4371.564,28.821,20.664,0.126,False
+g16034,8.975,-67.275,Venezuela,South America,2,Ipomoea trifida,1226.210,33.734,23.905,0.126,False
+g15185,8.075,-73.025,Colombia,South America,6,Ipomoea batatas,1203.305,22.303,12.800,0.125,False
+g6714,-11.475,-76.475,Peru,South America,9,Ipomoea batatas,582.398,17.867,8.773,0.125,False
+g8973,-5.125,-79.675,Peru,South America,1,Ipomoea batatas,759.532,23.633,14.591,0.125,False
+g9036,-4.975,-80.625,Peru,South America,7,Ipomoea batatas,192.055,31.377,20.120,0.125,False
+g15500,8.475,-81.225,Panama,North and Central America,1,Ipomoea batatas,2504.424,26.797,20.818,0.125,False
+g8813,-5.625,-78.975,Peru,South America,1,Ipomoea batatas,1421.483,24.879,16.626,0.124,False
+g6044,-13.325,-75.725,Peru,South America,11,Ipomoea batatas,207.798,22.283,15.785,0.124,False
+g924,-28.975,-57.975,Argentina,South America,4,Ipomoea batatas,1576.168,26.922,16.479,0.124,False
+g34844,21.775,-79.725,Cuba,North and Central America,2,Ipomoea trifida,1117.592,30.742,22.367,0.124,False
+g29735,18.325,-102.275,Mexico,North and Central America,2,Ipomoea trifida,882.242,31.633,21.324,0.124,False
+g17248,9.875,-63.175,Venezuela,South America,2,Ipomoea batatas,1425.402,32.049,23.977,0.123,False
+g12156,1.525,-77.275,Colombia,South America,4,Ipomoea batatas,1621.216,23.663,15.502,0.123,False
+g8791,-5.725,-78.175,Peru,South America,5,Ipomoea batatas,897.238,25.266,17.098,0.123,False
+g15980,8.925,-78.575,Panama,North and Central America,1,Ipomoea batatas,2483.729,26.406,20.708,0.122,False
+g25753,14.925,-90.825,Guatemala,North and Central America,2,Ipomoea trifida,1136.958,27.671,16.677,0.122,False
+g8658,-6.075,-76.875,Peru,South America,2,Ipomoea batatas,1719.741,30.222,20.390,0.122,False
+g24226,14.075,-90.075,Guatemala,North and Central America,1,Ipomoea batatas,1893.209,30.232,19.918,0.122,False
+g6752,-11.375,-76.525,Peru,South America,1,Ipomoea batatas,556.807,18.386,9.388,0.122,False
+g11202,-0.325,-79.175,Ecuador,South America,1,Ipomoea batatas,3577.870,28.776,22.730,0.122,False
+g12893,4.475,-75.475,Colombia,South America,2,Ipomoea batatas,1654.188,19.986,11.225,0.122,False
+g12914,4.525,-74.325,Colombia,South America,4,Ipomoea batatas,1047.116,19.787,11.990,0.121,False
+g17778,10.275,-72.225,Venezuela,South America,3,Ipomoea batatas,1181.055,32.759,23.563,0.121,False
+g9701,-3.425,-79.925,Ecuador,South America,1,Ipomoea batatas,801.110,31.361,25.326,0.121,False
+g7687,-8.525,-77.575,Peru,South America,3,Ipomoea batatas,932.466,19.446,9.185,0.121,False
+g8349,-6.725,-79.675,Peru,South America,2,Ipomoea batatas,74.862,29.279,20.180,0.120,False
+g12611,3.325,-76.575,Colombia,South America,2,Ipomoea batatas,2177.846,25.682,17.604,0.120,False
+g16883,9.575,-68.175,Venezuela,South America,2,Ipomoea trifida,1263.498,33.603,23.719,0.120,False
+g28440,17.125,-89.125,Belize,North and Central America,1,Ipomoea batatas,1316.383,31.044,21.209,0.120,False
+g24770,14.375,-90.575,Guatemala,North and Central America,1,Ipomoea batatas,1335.345,26.586,16.451,0.120,False
+g6495,-12.175,-76.525,Peru,South America,2,Ipomoea batatas,135.561,20.317,14.269,0.119,False
+g36258,23.025,-81.725,Cuba,North and Central America,2,Ipomoea trifida,1485.033,30.897,25.699,0.119,False
+g9173,-4.625,-80.225,Peru,South America,8,Ipomoea batatas,281.237,30.002,19.969,0.119,False
+g9000,-5.075,-78.975,Peru,South America,2,Ipomoea batatas,1677.683,28.142,19.593,0.118,False
+g26078,15.125,-87.925,Honduras,North and Central America,2,Ipomoea trifida,1481.044,33.847,24.733,0.117,False
+g9878,-3.175,-60.375,Brazil,South America,6,Ipomoea batatas,2201.944,32.183,26.707,0.117,False
+g5248,-14.875,-74.925,Peru,South America,13,Ipomoea batatas,61.570,26.318,16.512,0.117,False
+g15178,8.075,-81.275,Panama,North and Central America,1,Ipomoea batatas,3170.426,31.471,23.766,0.117,False
+g20747,12.075,-85.325,Nicaragua,North and Central America,2,Ipomoea trifida,1306.339,33.239,26.738,0.117,False
+g7085,-10.225,-76.225,Peru,South America,9,Ipomoea batatas,587.245,19.350,10.134,0.116,False
+g27238,16.175,-93.225,Mexico,North and Central America,2,Ipomoea trifida,1319.548,32.479,21.899,0.116,False
+g20417,11.875,-85.975,Nicaragua,North and Central America,2,Ipomoea trifida,2002.350,32.843,26.547,0.116,False
+g17908,10.325,-66.275,Venezuela,South America,2,Ipomoea batatas,1902.867,32.416,24.612,0.115,False
+g7746,-8.325,-77.425,Peru,South America,2,Ipomoea batatas,714.201,21.697,11.464,0.115,False
+g26717,15.625,-89.675,Guatemala,North and Central America,1,Ipomoea batatas,3322.640,30.148,21.384,0.115,False
+g1130,-27.775,-56.225,Argentina,South America,6,Ipomoea batatas,1958.559,27.650,17.957,0.115,False
+g24713,14.325,-89.675,Guatemala,North and Central America,2,Ipomoea batatas,1370.730,32.696,21.527,0.115,False
+g9131,-4.725,-80.625,Peru,South America,4,Ipomoea batatas,276.936,31.031,19.760,0.115,False
+g15601,8.575,-71.725,Venezuela,South America,1,Ipomoea batatas,1699.098,32.906,25.557,0.115,False
+g35622,22.525,-81.475,Cuba,North and Central America,2,Ipomoea trifida,1591.481,31.668,21.927,0.114,False
+g12346,2.275,-75.725,Colombia,South America,2,Ipomoea batatas,1173.512,27.322,18.441,0.114,False
+g6136,-13.175,-76.175,Peru,South America,10,Ipomoea batatas,55.808,25.386,19.878,0.114,False
+g4703,-15.975,-72.425,Peru,South America,4,Ipomoea batatas,124.071,22.935,12.890,0.114,False
+g12874,4.425,-75.475,Colombia,South America,2,Ipomoea batatas,1580.295,21.712,12.809,0.114,False
+g8869,-5.425,-78.475,Peru,South America,6,Ipomoea batatas,1484.320,28.718,19.616,0.114,False
+g11970,1.025,-77.575,Colombia,South America,1,Ipomoea batatas,1099.661,17.699,9.510,0.114,False
+g7159,-10.025,-75.025,Peru,South America,1,Ipomoea batatas,2460.752,35.026,26.508,0.114,False
+g18054,10.425,-75.325,Colombia,South America,6,Ipomoea trifida,1311.648,31.108,24.451,0.114,False
+g18126,10.475,-66.775,Venezuela,South America,2,Ipomoea batatas,998.949,28.160,19.695,0.113,False
+g26542,15.475,-88.675,Guatemala,North and Central America,1,Ipomoea batatas,1825.547,32.727,24.975,0.112,False
+g11293,-0.175,-78.425,Ecuador,South America,1,Ipomoea batatas,1112.034,22.445,14.675,0.112,False
+g31690,19.675,-70.825,Dominican Rep.,North and Central America,3,Ipomoea batatas,1573.277,30.552,23.128,0.112,False
+g26720,15.625,-88.075,Honduras,North and Central America,1,Ipomoea batatas,1914.541,29.542,23.217,0.112,False
+g17111,9.775,-75.425,Colombia,South America,4,Ipomoea batatas,1602.628,30.615,24.729,0.112,False
+g7498,-9.125,-78.175,Peru,South America,11,Ipomoea batatas,101.242,26.936,19.563,0.112,False
+g24288,14.125,-90.325,Guatemala,North and Central America,2,Ipomoea trifida,2172.624,30.726,21.195,0.111,False
+g10044,-2.825,-78.675,Ecuador,South America,2,Ipomoea batatas,993.543,21.531,13.870,0.111,False
+g12613,3.325,-76.475,Colombia,South America,2,Ipomoea batatas,1692.751,28.831,20.424,0.110,False
+g7473,-9.175,-77.675,Peru,South America,12,Ipomoea batatas,599.561,20.120,10.936,0.110,False
+g35229,22.125,-80.225,Cuba,North and Central America,1,Ipomoea trifida,1438.539,31.149,22.555,0.110,False
+g26480,15.425,-90.275,Guatemala,North and Central America,1,Ipomoea batatas,2410.672,24.933,16.294,0.109,False
+g8537,-6.325,-76.525,Peru,South America,2,Ipomoea batatas,1802.665,30.673,20.847,0.109,False
+g6582,-11.925,-76.675,Peru,South America,6,Ipomoea batatas,64.341,23.454,17.664,0.108,False
+g9616,-3.575,-78.675,Ecuador,South America,1,Ipomoea batatas,2232.557,26.197,18.028,0.108,False
+g7690,-8.525,-76.475,Peru,South America,1,Ipomoea batatas,3038.460,27.500,18.446,0.108,False
+g6890,-10.975,-62.975,Brazil,South America,1,Ipomoea batatas,1836.980,30.829,21.644,0.107,False
+g10685,-1.325,-78.475,Ecuador,South America,4,Ipomoea batatas,772.625,19.860,11.056,0.107,False
+g20050,11.625,-84.825,Nicaragua,North and Central America,2,Ipomoea trifida,2142.775,32.902,26.925,0.106,False
+g16814,9.525,-68.175,Venezuela,South America,4,Ipomoea trifida,1232.992,33.564,23.682,0.106,False
+g26881,15.775,-90.275,Guatemala,North and Central America,1,Ipomoea batatas,4795.216,29.801,20.970,0.106,False
+g8304,-6.825,-79.825,Peru,South America,8,Ipomoea batatas,46.532,28.471,21.863,0.105,False
+g4212,-16.825,-72.175,Peru,South America,11,Ipomoea batatas,96.217,22.816,17.157,0.105,False
+g11722,0.525,-77.975,Ecuador,South America,1,Ipomoea batatas,673.514,19.365,10.672,0.105,False
+g12155,1.525,-77.325,Colombia,South America,16,Ipomoea batatas,1494.278,25.418,17.485,0.104,False
+g17115,9.775,-69.675,Venezuela,South America,7,Ipomoea batatas,715.397,27.532,18.297,0.104,False
+g7141,-10.075,-77.325,Peru,South America,3,Ipomoea batatas,655.651,19.191,10.172,0.104,False
+g34845,21.775,-79.475,Cuba,North and Central America,5,Ipomoea batatas; Ipomoea trifida,1259.196,30.909,22.499,0.104,False
+g7907,-7.775,-77.575,Peru,South America,1,Ipomoea batatas,862.436,20.292,9.855,0.103,False
+g6973,-10.675,-75.675,Peru,South America,7,Ipomoea batatas,1367.582,21.802,13.896,0.103,False
+g8762,-5.825,-78.675,Peru,South America,2,Ipomoea batatas,799.638,27.757,19.119,0.103,False
+g5321,-14.725,-64.825,Bolivia,South America,1,Ipomoea batatas,1924.008,32.180,23.454,0.103,False
+g5797,-13.675,-75.825,Peru,South America,6,Ipomoea batatas,105.709,25.571,18.709,0.102,False
+g4755,-15.875,-67.875,Bolivia,South America,2,Ipomoea batatas,1864.988,24.978,17.088,0.102,False
+g13614,6.125,-72.025,Colombia,South America,1,Ipomoea trifida,2964.768,29.065,21.811,0.102,False
+g24463,14.225,-90.375,Guatemala,North and Central America,2,Ipomoea trifida,2053.283,29.599,19.632,0.101,False
+g18497,10.675,-74.975,Colombia,South America,5,Ipomoea trifida,1283.632,32.017,25.221,0.101,False
+g31584,19.625,-70.825,Dominican Rep.,North and Central America,1,Ipomoea batatas,1343.014,30.028,21.979,0.101,False
+g10927,-0.825,-77.475,Ecuador,South America,1,Ipomoea batatas,4473.186,29.723,22.059,0.101,False
+g8855,-5.475,-77.175,Peru,South America,5,Ipomoea batatas,2709.795,30.832,21.368,0.100,False
+g15372,8.325,-81.075,Panama,North and Central America,1,Ipomoea batatas,2504.156,29.914,22.931,0.100,False
+g30488,18.925,-70.675,Dominican Rep.,North and Central America,1,Ipomoea batatas,1097.297,27.017,19.492,0.100,False
+g28184,16.925,-92.175,Mexico,North and Central America,1,Ipomoea batatas,1431.946,27.184,17.067,0.100,False
+g7517,-9.075,-77.725,Peru,South America,5,Ipomoea batatas,540.977,20.054,10.970,0.100,False
+g5895,-13.525,-73.675,Peru,South America,1,Ipomoea batatas,879.367,20.731,10.426,0.100,False
+g25393,14.725,-91.575,Guatemala,North and Central America,1,Ipomoea batatas,3662.628,26.837,19.285,0.099,False
+g12844,4.325,-75.275,Colombia,South America,2,Ipomoea batatas,2075.049,24.391,15.167,0.099,False
+g30844,19.175,-70.475,Dominican Rep.,North and Central America,3,Ipomoea batatas,1383.860,31.787,22.869,0.099,False
+g22134,12.925,-85.875,Nicaragua,North and Central America,2,Ipomoea trifida,1650.882,29.230,20.960,0.099,False
+g8817,-5.625,-78.625,Peru,South America,1,Ipomoea batatas,836.626,28.642,19.664,0.099,False
+g9069,-4.925,-80.225,Peru,South America,2,Ipomoea batatas,410.710,30.739,20.356,0.099,False
+g8464,-6.475,-78.825,Peru,South America,8,Ipomoea batatas,880.112,23.465,15.260,0.098,False
+g25324,14.675,-91.275,Guatemala,North and Central America,1,Ipomoea batatas,2358.181,25.530,17.391,0.098,False
+g12673,3.575,-69.725,Colombia,South America,3,Ipomoea batatas,2871.858,32.225,25.420,0.098,False
+g3698,-17.825,-70.475,Peru,South America,2,Ipomoea batatas,44.448,23.446,15.400,0.098,False
+g9037,-4.975,-80.475,Peru,South America,26,Ipomoea batatas,520.184,30.807,19.123,0.097,False
+g4878,-15.675,-48.175,Brazil,South America,8,Ipomoea batatas,1569.219,28.619,18.240,0.097,False
+g11292,-0.175,-78.475,Ecuador,South America,1,Ipomoea batatas,1169.919,20.576,12.946,0.097,False
+g24286,14.125,-90.475,Guatemala,North and Central America,2,Ipomoea trifida,2204.347,30.924,23.028,0.097,False
+g8611,-6.175,-73.475,Peru,South America,1,Ipomoea batatas,2205.110,32.407,23.619,0.096,False
+g17323,9.925,-67.325,Venezuela,South America,2,Ipomoea trifida,1087.982,31.386,21.302,0.096,False
+g4617,-16.125,-67.825,Bolivia,South America,2,Ipomoea batatas,1549.422,21.965,13.839,0.096,False
+g1457,-26.475,-54.825,Paraguay,South America,1,Ipomoea batatas,2022.319,27.190,17.153,0.096,False
+g9174,-4.625,-80.175,Peru,South America,11,Ipomoea batatas,327.456,28.975,19.209,0.096,False
+g11297,-0.175,-77.675,Ecuador,South America,2,Ipomoea batatas,2657.933,25.478,17.441,0.096,False
+g7450,-9.225,-77.725,Peru,South America,10,Ipomoea batatas,603.127,20.804,11.897,0.096,False
+g17001,9.675,-68.675,Venezuela,South America,8,Ipomoea batatas; Ipomoea trifida,1472.458,32.680,23.294,0.095,False
+g9159,-4.675,-80.125,Peru,South America,1,Ipomoea batatas,348.606,28.876,19.392,0.095,False
+g7056,-10.325,-75.825,Peru,South America,19,Ipomoea batatas,1485.263,21.490,13.284,0.095,False
+g17910,10.325,-63.925,Venezuela,South America,2,Ipomoea batatas,1319.314,29.408,20.883,0.095,False
+g12784,4.125,-76.125,Colombia,South America,2,Ipomoea batatas,1657.620,27.848,19.795,0.095,False
+g9873,-3.175,-79.175,Ecuador,South America,5,Ipomoea batatas,891.100,22.826,13.870,0.095,False
+g6227,-13.025,-71.075,Peru,South America,2,Ipomoea batatas,3615.134,29.391,21.153,0.095,False
+g18325,10.575,-85.275,Costa Rica,North and Central America,1,Ipomoea trifida,1833.099,33.379,25.828,0.095,False
+g11163,-0.375,-79.675,Ecuador,South America,2,Ipomoea batatas,2640.746,30.105,23.222,0.095,False
+g9587,-3.625,-79.725,Ecuador,South America,1,Ipomoea batatas,1492.113,25.577,18.046,0.095,False
+g1892,-24.425,-55.625,Paraguay,South America,23,Ipomoea batatas,1696.760,28.862,18.230,0.094,False
+g8934,-5.225,-79.675,Peru,South America,1,Ipomoea batatas,721.931,27.507,18.322,0.094,False
+g8267,-6.925,-76.425,Peru,South America,1,Ipomoea batatas,969.891,33.050,23.539,0.094,False
+g21977,12.825,-86.125,Nicaragua,North and Central America,2,Ipomoea trifida,941.139,31.602,22.675,0.094,False
+g8600,-6.225,144.825,Papua New Guinea,Oceania,2,Ipomoea batatas,2542.847,25.903,17.608,0.094,False
+g10155,-2.575,-79.475,Ecuador,South America,1,Ipomoea batatas,1644.852,31.305,25.810,0.094,False
+g15421,8.375,-81.175,Panama,North and Central America,2,Ipomoea batatas,2446.784,28.811,22.117,0.093,False
+g8588,-6.225,-76.675,Peru,South America,5,Ipomoea batatas,1611.395,30.748,21.147,0.093,False
+g9538,-3.725,-73.225,Peru,South America,3,Ipomoea batatas,2597.219,31.072,24.440,0.093,False
+g6294,-12.825,-76.075,Peru,South America,4,Ipomoea batatas,74.342,22.613,16.620,0.093,False
+g15371,8.325,-81.375,Panama,North and Central America,2,Ipomoea batatas,2887.924,30.003,22.941,0.093,False
+g14970,7.825,-73.675,Colombia,South America,1,Ipomoea batatas,2295.789,32.454,24.667,0.093,False
+g35044,21.975,-79.425,Cuba,North and Central America,1,Ipomoea trifida,1649.098,31.093,22.171,0.092,False
+g29321,17.975,-77.275,Jamaica,North and Central America,1,Ipomoea batatas,1037.856,31.236,24.096,0.092,False
+g21433,12.525,-85.775,Nicaragua,North and Central America,2,Ipomoea trifida,1204.608,32.152,23.976,0.092,False
+g8488,-6.425,-78.625,Peru,South America,9,Ipomoea batatas,1004.539,23.522,15.432,0.092,False
+g8153,-7.175,-78.075,Peru,South America,7,Ipomoea batatas,939.385,21.302,11.128,0.092,False
+g6719,-11.475,-75.475,Peru,South America,1,Ipomoea batatas,674.416,18.583,10.457,0.092,False
+g6929,-10.825,-75.275,Peru,South America,1,Ipomoea batatas,1495.355,27.848,19.859,0.092,False
+g26609,15.525,-88.775,Guatemala,North and Central America,1,Ipomoea batatas,2340.442,32.428,24.932,0.092,False
+g9020,-5.025,-79.925,Peru,South America,4,Ipomoea batatas,957.556,25.812,16.899,0.092,False
+g17777,10.275,-73.575,Colombia,South America,4,Ipomoea batatas,1597.863,29.957,20.271,0.091,False
+g9063,-4.925,-81.075,Peru,South America,1,Ipomoea batatas,104.923,28.223,21.175,0.091,False
+g3362,-18.925,-63.175,Bolivia,South America,6,Ipomoea batatas,771.756,30.657,19.497,0.091,False
+g31520,19.575,-70.525,Dominican Rep.,North and Central America,3,Ipomoea batatas,1333.352,30.293,23.216,0.091,False
+g21982,12.825,-85.725,Nicaragua,North and Central America,2,Ipomoea trifida,1544.750,31.161,22.976,0.091,False
+g14650,7.425,-72.475,Colombia,South America,2,Ipomoea batatas,1562.577,21.956,14.461,0.091,False
+g35015,21.925,-79.425,Cuba,North and Central America,1,Ipomoea batatas,1622.018,31.110,22.317,0.091,False
+g4256,-16.725,-68.225,Bolivia,South America,2,Ipomoea batatas,571.789,16.923,3.742,0.091,False
+g7933,-7.725,-78.175,Peru,South America,19,Ipomoea batatas,932.507,21.441,9.777,0.091,False
+g9509,-3.775,-78.625,Ecuador,South America,1,Ipomoea batatas,2589.218,27.506,19.050,0.091,False
+g8019,-7.475,-78.425,Peru,South America,8,Ipomoea batatas,863.138,23.713,12.093,0.091,False
+g25171,14.575,-90.575,Guatemala,North and Central America,4,Ipomoea trifida,1172.218,27.510,16.271,0.090,False
+g17322,9.925,-73.975,Colombia,South America,6,Ipomoea trifida,1311.874,32.138,22.365,0.090,False
+g18111,10.475,-85.025,Costa Rica,North and Central America,1,Ipomoea trifida,1670.150,31.529,24.540,0.090,False
+g17639,10.175,-67.675,Venezuela,South America,2,Ipomoea trifida,933.522,30.481,22.910,0.090,False
+g4591,-16.175,-67.825,Bolivia,South America,6,Ipomoea batatas,1462.118,21.915,13.692,0.090,False
+g2252,-22.825,-64.425,Argentina,South America,2,Ipomoea batatas,741.527,29.484,17.978,0.090,False
+g3280,-19.175,-65.175,Bolivia,South America,4,Ipomoea batatas,577.994,23.134,10.738,0.090,False
+g2608,-21.525,-64.725,Bolivia,South America,1,Ipomoea batatas,708.528,24.470,12.461,0.090,False
+g9774,-3.325,-73.325,Peru,South America,6,Ipomoea batatas,2317.482,31.000,23.684,0.090,False
+g17783,10.275,-68.425,Venezuela,South America,2,Ipomoea trifida,1279.117,30.496,22.044,0.090,False
+g15380,8.325,-71.825,Venezuela,South America,6,Ipomoea batatas,1145.433,24.308,16.502,0.090,False
+g17371,9.975,-73.925,Colombia,South America,6,Ipomoea trifida,1316.752,31.943,21.978,0.089,False
+g9280,-4.325,-80.475,Peru,South America,4,Ipomoea batatas,593.566,30.706,20.270,0.089,False
+g9181,-4.625,-73.875,Peru,South America,6,Ipomoea batatas,2283.310,31.644,24.341,0.089,False
+g27835,16.675,-93.075,Mexico,North and Central America,2,Ipomoea trifida,1106.709,31.045,20.819,0.089,False
+g15255,8.175,-71.225,Venezuela,South America,2,Ipomoea batatas,1116.616,24.660,16.881,0.089,False
+g20558,11.975,-84.775,Nicaragua,North and Central America,1,Ipomoea batatas,2181.062,31.805,24.974,0.089,False
+g21976,12.825,-86.575,Nicaragua,North and Central America,2,Ipomoea trifida,2018.224,33.412,23.033,0.089,False
+g12922,4.575,-75.675,Colombia,South America,2,Ipomoea batatas,2638.648,25.952,17.568,0.089,False
+g6262,-12.925,-76.225,Peru,South America,7,Ipomoea batatas,58.936,23.948,18.569,0.088,False
+g6756,-11.375,-74.575,Peru,South America,2,Ipomoea batatas,1645.915,28.615,20.451,0.088,False
+g10733,-1.225,-77.975,Ecuador,South America,1,Ipomoea batatas,4779.052,27.884,19.737,0.088,False
+g24881,14.425,-90.425,Guatemala,North and Central America,3,Ipomoea batatas,1345.657,27.262,16.555,0.088,False
+g7449,-9.225,-77.825,Peru,South America,8,Ipomoea batatas,491.302,19.873,11.571,0.087,False
+g24568,14.275,-90.325,Guatemala,North and Central America,2,Ipomoea trifida,1921.203,29.662,19.085,0.087,False
+g9085,-4.875,-80.575,Peru,South America,1,Ipomoea batatas,346.026,31.256,19.790,0.087,False
+g16464,9.275,-74.675,Colombia,South America,1,Ipomoea batatas,1568.263,31.447,24.057,0.087,False
+g20641,12.025,-84.675,Nicaragua,North and Central America,2,Ipomoea trifida,2290.103,32.136,25.410,0.086,False
+g24106,14.025,-86.825,Honduras,North and Central America,1,Ipomoea batatas,1009.821,30.684,20.552,0.086,False
+g21036,12.275,-85.925,Nicaragua,North and Central America,1,Ipomoea trifida,1628.618,34.027,25.272,0.086,False
+g9171,-4.625,-80.425,Peru,South America,7,Ipomoea batatas,287.196,30.596,19.564,0.086,False
+g10847,-0.975,-79.575,Ecuador,South America,1,Ipomoea batatas,2390.743,31.383,25.311,0.085,False
+g8285,-6.875,-76.875,Peru,South America,2,Ipomoea batatas,1506.324,31.407,21.610,0.085,False
+g747,-30.825,-60.425,Argentina,South America,4,Ipomoea batatas,1173.916,26.092,15.193,0.085,False
+g11201,-0.325,-79.225,Ecuador,South America,1,Ipomoea batatas,3592.630,29.331,23.126,0.085,False
+g9229,-4.475,-76.975,Peru,South America,5,Ipomoea batatas,2898.502,33.504,25.566,0.085,False
+g6313,-12.775,-72.475,Peru,South America,2,Ipomoea batatas,1580.414,26.384,17.397,0.085,False
+g29565,18.175,-77.675,Jamaica,North and Central America,2,Ipomoea batatas,1885.927,29.787,22.707,0.085,False
+g1510,-26.225,-54.675,Paraguay,South America,4,Ipomoea batatas,1883.880,27.500,18.045,0.085,False
+g1751,-25.125,-54.825,Paraguay,South America,1,Ipomoea batatas,1891.944,27.758,19.089,0.084,False
+g9569,-3.675,-78.675,Ecuador,South America,2,Ipomoea batatas,2220.714,25.062,16.739,0.084,False
+g8490,-6.425,-78.475,Peru,South America,1,Ipomoea batatas,1040.149,23.239,15.038,0.084,False
+g8002,-7.525,-78.125,Peru,South America,11,Ipomoea batatas,895.288,22.503,11.329,0.084,False
+g24575,14.275,-89.825,Guatemala,North and Central America,1,Ipomoea batatas,1453.679,29.947,18.527,0.084,False
+g10764,-1.175,-77.825,Ecuador,South America,1,Ipomoea batatas,4921.785,28.876,20.917,0.083,False
+g10731,-1.225,-78.575,Ecuador,South America,2,Ipomoea batatas,579.461,21.624,12.375,0.083,False
+g7516,-9.075,-77.775,Peru,South America,20,Ipomoea batatas,540.007,21.226,12.313,0.083,False
+g15180,8.075,-81.025,Panama,North and Central America,1,Ipomoea batatas,2594.394,31.585,23.817,0.083,False
+g26673,15.575,-88.875,Guatemala,North and Central America,2,Ipomoea batatas,2214.536,32.229,25.021,0.083,False
+g8834,-5.575,-78.775,Peru,South America,1,Ipomoea batatas,1053.135,28.219,19.293,0.083,False
+g8228,-6.975,-78.975,Peru,South America,4,Ipomoea batatas,1124.676,22.200,14.473,0.083,False
+g7383,-9.375,-77.625,Peru,South America,1,Ipomoea batatas,633.792,19.711,10.588,0.083,False
+g8655,-6.075,-77.075,Peru,South America,2,Ipomoea batatas,1847.210,28.626,18.835,0.082,False
+g8510,-6.375,-77.425,Peru,South America,12,Ipomoea batatas,1425.159,25.277,15.982,0.082,False
+g6373,-12.575,-72.675,Peru,South America,2,Ipomoea batatas,1845.638,27.646,18.327,0.082,False
+g26980,15.875,-90.225,Guatemala,North and Central America,2,Ipomoea batatas,5210.264,30.574,21.420,0.082,False
+g12386,2.425,-75.825,Colombia,South America,4,Ipomoea batatas,1725.986,26.629,17.787,0.081,False
+g9476,-3.875,-80.075,Ecuador,South America,1,Ipomoea batatas,1531.706,29.910,21.663,0.081,False
+g6374,-12.575,-72.475,Peru,South America,2,Ipomoea batatas,1815.805,27.154,18.059,0.081,False
+g25183,14.575,-87.625,Honduras,North and Central America,2,Ipomoea trifida,1458.798,31.356,21.818,0.081,False
+g27867,16.725,-93.925,Mexico,North and Central America,1,Ipomoea batatas,927.666,31.512,22.685,0.081,False
+g8506,-6.375,-78.875,Peru,South America,4,Ipomoea batatas,927.918,23.417,14.949,0.080,False
+g18047,10.425,-85.075,Costa Rica,North and Central America,1,Ipomoea trifida,1570.383,33.000,25.580,0.080,False
+g8394,-6.625,-78.875,Peru,South America,3,Ipomoea batatas,1047.404,24.068,15.888,0.080,False
+g17776,10.275,-74.075,Colombia,South America,6,Ipomoea trifida,1382.246,32.200,22.320,0.080,False
+g25513,14.775,-90.225,Guatemala,North and Central America,2,Ipomoea batatas,761.949,30.114,17.830,0.080,False
+g12521,2.975,-73.175,Colombia,South America,1,Ipomoea batatas,2963.618,30.121,22.253,0.080,False
+g11200,-0.325,-79.475,Ecuador,South America,1,Ipomoea batatas,3135.919,29.770,22.993,0.080,False
+g8978,-5.125,-78.875,Peru,South America,2,Ipomoea batatas,1760.343,27.053,18.568,0.080,False
+g10076,-2.725,-78.675,Ecuador,South America,4,Ipomoea batatas,1126.695,21.687,14.046,0.079,False
+g11347,-0.075,-78.175,Ecuador,South America,5,Ipomoea batatas,741.935,19.002,10.571,0.079,False
+g8735,-5.875,-78.675,Peru,South America,2,Ipomoea batatas,786.753,28.067,19.511,0.079,False
+g17782,10.275,-68.475,Venezuela,South America,2,Ipomoea trifida,1234.835,30.391,21.781,0.079,False
+g7624,-8.725,-64.175,Brazil,South America,2,Ipomoea batatas,1809.442,31.674,23.794,0.078,False
+g8904,-5.325,-80.675,Peru,South America,8,Ipomoea batatas,104.196,30.774,21.142,0.078,False
+g14968,7.825,-80.675,Panama,North and Central America,4,Ipomoea batatas,1821.954,30.915,23.106,0.078,False
+g8416,-6.575,-78.875,Peru,South America,15,Ipomoea batatas,896.775,24.578,16.342,0.078,False
+g4898,-15.625,-67.425,Bolivia,South America,2,Ipomoea batatas,1859.741,28.556,19.868,0.077,False
+g3705,-17.825,-63.125,Bolivia,South America,2,Ipomoea batatas,1443.636,30.189,21.258,0.077,False
+g8262,-6.925,-79.475,Peru,South America,2,Ipomoea batatas,86.264,29.120,20.466,0.077,False
+g30595,19.025,-97.075,Mexico,North and Central America,1,Ipomoea trifida,2386.531,25.834,16.315,0.077,False
+g17191,9.825,-63.175,Venezuela,South America,4,Ipomoea batatas,1317.370,32.063,23.933,0.077,False
+g6616,-11.825,-76.475,Peru,South America,10,Ipomoea batatas,300.765,19.089,11.561,0.076,False
+g8805,-5.675,-78.625,Peru,South America,8,Ipomoea batatas,802.819,28.136,19.251,0.076,False
+g12812,4.225,-75.925,Colombia,South America,4,Ipomoea batatas,2360.234,25.611,17.356,0.076,False
+g7203,-9.925,-75.025,Peru,South America,1,Ipomoea batatas,1991.008,35.232,26.529,0.076,False
+g12859,4.375,-75.425,Colombia,South America,4,Ipomoea batatas,1663.810,21.307,12.257,0.076,False
+g9879,-3.175,-60.325,Brazil,South America,2,Ipomoea batatas,2154.933,32.170,26.546,0.075,False
+g26153,15.175,-90.825,Guatemala,North and Central America,1,Ipomoea batatas,1596.271,27.311,17.163,0.075,False
+g5989,-13.425,-73.825,Peru,South America,18,Ipomoea batatas,879.931,22.258,11.960,0.075,False
+g5852,-13.625,-62.525,Bolivia,South America,1,Ipomoea batatas,1694.130,31.192,22.078,0.075,False
+g8693,-5.975,-78.925,Peru,South America,9,Ipomoea batatas,782.714,25.978,17.298,0.075,False
+g5360,-14.575,-75.175,Peru,South America,10,Ipomoea batatas,108.811,27.303,16.915,0.075,False
+g6591,-11.925,-62.575,Brazil,South America,8,Ipomoea batatas,1997.798,30.984,21.823,0.075,False
+g7355,-9.475,-75.825,Peru,South America,10,Ipomoea batatas,2076.178,27.276,18.468,0.074,False
+g17183,9.825,-74.825,Colombia,South America,6,Ipomoea trifida,1127.916,31.308,22.763,0.074,False
+g4870,-15.675,-67.575,Bolivia,South America,4,Ipomoea batatas,1883.961,27.801,19.097,0.074,False
+g15297,8.225,-76.075,Colombia,South America,1,Ipomoea batatas,1668.246,30.751,22.493,0.074,False
+g12894,4.475,-75.275,Colombia,South America,4,Ipomoea batatas,2179.987,24.668,15.919,0.074,False
+g5949,-13.475,-72.525,Peru,South America,5,Ipomoea batatas,1369.547,20.586,10.488,0.074,False
+g8601,-6.225,144.875,Papua New Guinea,Oceania,5,Ipomoea batatas,2381.809,25.593,17.275,0.074,False
+g5950,-13.475,-72.475,Peru,South America,3,Ipomoea batatas,1287.768,20.526,10.419,0.073,False
+g1532,-26.175,-54.675,Paraguay,South America,2,Ipomoea batatas,1865.082,27.564,17.939,0.073,False
+g25222,14.625,-91.725,Guatemala,North and Central America,4,Ipomoea batatas; Ipomoea trifida,3905.382,32.101,23.944,0.073,False
+g30596,19.025,-97.025,Mexico,North and Central America,2,Ipomoea trifida,2150.724,26.823,17.556,0.073,False
+g9172,-4.625,-80.275,Peru,South America,2,Ipomoea batatas,265.457,30.342,20.052,0.073,False
+g14675,7.475,-72.675,Colombia,South America,2,Ipomoea batatas,1397.567,23.040,15.416,0.073,False
+g9660,-3.475,-79.825,Ecuador,South America,2,Ipomoea batatas,1259.291,29.002,22.230,0.072,False
+g12774,4.075,-76.175,Colombia,South America,2,Ipomoea batatas,1823.665,28.085,19.976,0.072,False
+g16466,9.275,-70.325,Venezuela,South America,4,Ipomoea batatas,935.224,24.210,15.892,0.072,False
+g17000,9.675,-69.175,Venezuela,South America,2,Ipomoea trifida,1396.033,32.023,22.743,0.072,False
+g13070,4.975,-71.775,Colombia,South America,1,Ipomoea trifida,2103.733,32.030,24.334,0.071,False
+g8835,-5.575,-78.375,Peru,South America,7,Ipomoea batatas,926.938,25.627,16.963,0.071,False
+g22133,12.925,-85.925,Nicaragua,North and Central America,12,Ipomoea trifida,1506.018,29.728,21.402,0.071,False
+g17911,10.325,-63.875,Venezuela,South America,2,Ipomoea batatas,1322.902,29.462,20.795,0.071,False
+g5674,-13.925,-75.825,Peru,South America,14,Ipomoea batatas,97.547,26.899,18.606,0.071,False
+g8198,-7.075,-76.475,Peru,South America,1,Ipomoea batatas,1037.521,32.876,23.393,0.071,False
+g7059,-10.325,-74.875,Peru,South America,2,Ipomoea batatas,3284.886,34.080,25.282,0.070,False
+g8447,-6.525,-76.375,Peru,South America,1,Ipomoea batatas,1101.578,32.892,23.390,0.070,False
+g22191,12.975,-85.625,Nicaragua,North and Central America,2,Ipomoea trifida,1907.156,29.536,21.598,0.070,False
+g8538,-6.325,-76.475,Peru,South America,2,Ipomoea batatas,1953.788,31.263,21.419,0.070,False
+g8698,-5.975,-77.125,Peru,South America,3,Ipomoea batatas,1725.566,28.558,18.638,0.070,False
+g1565,-26.025,-54.725,Paraguay,South America,2,Ipomoea batatas,1857.225,27.659,17.482,0.069,False
+g9357,-4.175,-79.925,Ecuador,South America,1,Ipomoea batatas,1308.003,27.770,18.817,0.069,False
+g12221,1.825,-76.075,Colombia,South America,4,Ipomoea batatas,1396.760,24.610,15.592,0.069,False
+g12232,1.875,-76.075,Colombia,South America,2,Ipomoea batatas,1343.581,25.556,16.627,0.069,False
+g7477,-9.175,-75.975,Peru,South America,1,Ipomoea batatas,2993.292,28.838,19.628,0.069,False
+g28040,16.825,-91.975,Mexico,North and Central America,2,Ipomoea trifida,1649.849,28.560,18.436,0.069,False
+g9923,-3.075,-59.975,Brazil,South America,2,Ipomoea batatas,2137.468,32.126,25.326,0.068,False
+g741,-30.925,-57.975,Argentina,South America,4,Ipomoea batatas,1500.187,25.763,15.711,0.068,False
+g24565,14.275,-90.725,Guatemala,North and Central America,2,Ipomoea trifida,2784.380,33.614,24.103,0.068,False
+g5951,-13.475,-72.425,Peru,South America,1,Ipomoea batatas,1179.039,20.007,9.865,0.068,False
+g9566,-3.675,-79.575,Ecuador,South America,1,Ipomoea batatas,1602.013,25.897,17.837,0.068,False
+g1962,-23.975,-55.025,Brazil,South America,2,Ipomoea batatas,1825.132,28.593,18.382,0.067,False
+g9514,-3.775,-71.675,Peru,South America,4,Ipomoea batatas,2609.034,30.915,23.781,0.067,False
+g7894,-7.825,-78.075,Peru,South America,23,Ipomoea batatas,1089.459,20.833,9.472,0.067,False
+g15604,8.575,-71.075,Venezuela,South America,4,Ipomoea batatas,1431.554,21.097,14.074,0.067,False
+g8913,-5.275,-79.475,Peru,South America,7,Ipomoea batatas,520.213,23.801,14.688,0.067,False
+g26607,15.525,-89.325,Guatemala,North and Central America,1,Ipomoea batatas,2743.492,32.824,25.524,0.066,False
+g35379,22.275,-79.975,Cuba,North and Central America,1,Ipomoea batatas,1603.926,30.623,21.781,0.066,False
+g25049,14.525,-90.775,Guatemala,North and Central America,1,Ipomoea batatas,1250.840,26.919,16.581,0.066,False
+g25229,14.625,-91.175,Guatemala,North and Central America,1,Ipomoea batatas,1308.854,24.849,16.270,0.066,False
+g8583,-6.225,-77.825,Peru,South America,8,Ipomoea batatas,961.350,24.536,15.424,0.066,False
+g16540,9.325,-75.325,Colombia,South America,4,Ipomoea batatas,1190.253,29.798,21.932,0.066,False
+g2576,-21.675,-63.625,Bolivia,South America,2,Ipomoea batatas,946.779,28.745,17.595,0.065,False
+g20748,12.075,-85.175,Nicaragua,North and Central America,1,Ipomoea trifida,1510.562,31.950,24.926,0.065,False
+g9831,-3.225,-73.325,Peru,South America,4,Ipomoea batatas,2437.786,30.929,23.522,0.065,False
+g9612,-3.575,-79.725,Ecuador,South America,1,Ipomoea batatas,1398.240,24.887,17.497,0.065,False
+g12838,4.325,-75.925,Colombia,South America,2,Ipomoea batatas,1995.573,25.328,17.194,0.065,False
+g9498,-3.825,-59.925,Brazil,South America,2,Ipomoea batatas,2216.982,32.505,24.854,0.065,False
+g6642,-11.725,-76.875,Peru,South America,4,Ipomoea batatas,93.077,23.668,18.221,0.065,False
+g21876,12.775,-85.375,Nicaragua,North and Central America,2,Ipomoea trifida,1645.428,31.687,24.036,0.065,False
+g8719,-5.925,-77.575,Peru,South America,3,Ipomoea batatas,1425.466,23.628,14.823,0.065,False
+g9070,-4.925,-76.475,Peru,South America,11,Ipomoea batatas,2568.369,33.663,25.910,0.065,False
+g8097,-7.275,-76.475,Peru,South America,1,Ipomoea batatas,1279.635,32.370,23.102,0.064,False
+g7478,-9.175,-75.925,Peru,South America,5,Ipomoea batatas,3074.457,28.860,19.729,0.064,False
+g20526,11.925,-84.775,Nicaragua,North and Central America,2,Ipomoea trifida,2191.045,32.244,25.391,0.064,False
+g7020,-10.475,-77.175,Peru,South America,21,Ipomoea batatas,402.780,20.645,11.998,0.064,False
+g1941,-24.075,-55.525,Paraguay,South America,10,Ipomoea batatas,1859.993,28.967,18.462,0.064,False
+g8078,-7.325,-78.125,Peru,South America,18,Ipomoea batatas,768.808,22.178,11.649,0.064,False
+g25317,14.675,-92.125,Guatemala,North and Central America,1,Ipomoea batatas,1568.391,34.974,26.215,0.063,False
+g6515,-12.125,-75.175,Peru,South America,7,Ipomoea batatas,706.900,18.450,9.253,0.063,False
+g9403,-4.075,-78.925,Ecuador,South America,3,Ipomoea batatas,2445.482,26.722,18.942,0.063,False
+g7555,-8.975,-76.075,Peru,South America,2,Ipomoea batatas,2896.490,28.745,19.583,0.062,False
+g6930,-10.825,-75.225,Peru,South America,4,Ipomoea batatas,1427.980,27.962,19.906,0.062,False
+g7770,-8.225,-76.125,Peru,South America,12,Ipomoea batatas,2982.327,30.173,21.291,0.062,False
+g8081,-7.325,-63.175,Brazil,South America,8,Ipomoea batatas,1865.044,31.848,23.716,0.062,False
+g11402,0.025,-63.325,Brazil,South America,1,Ipomoea batatas,2641.221,32.480,24.585,0.062,False
+g22908,13.375,-86.375,Nicaragua,North and Central America,2,Ipomoea trifida,874.024,30.971,21.695,0.062,False
+g8910,-5.275,-80.725,Peru,South America,4,Ipomoea batatas,106.705,30.402,21.056,0.062,False
+g26209,15.225,-89.175,Guatemala,North and Central America,3,Ipomoea batatas; Ipomoea trifida,2205.381,32.883,25.010,0.062,False
+g9875,-3.175,-79.075,Ecuador,South America,3,Ipomoea batatas,687.929,20.157,11.654,0.062,False
+g1270,-27.175,-54.925,Argentina,South America,12,Ipomoea batatas,2261.452,25.633,15.955,0.061,False
+g24941,14.475,-91.425,Guatemala,North and Central America,2,Ipomoea batatas,3164.248,33.895,25.282,0.061,False
+g1489,-26.325,-53.825,Argentina,South America,2,Ipomoea batatas,2304.274,25.668,16.339,0.060,False
+g12313,2.175,-76.925,Colombia,South America,2,Ipomoea batatas,2462.801,26.662,18.438,0.060,False
+g8119,-7.225,-76.675,Peru,South America,3,Ipomoea batatas,1545.701,32.246,22.973,0.060,False
+g13047,4.925,-74.575,Colombia,South America,2,Ipomoea batatas,1559.223,24.236,16.194,0.060,False
+g2450,-22.175,-63.475,Argentina,South America,1,Ipomoea batatas,1128.251,29.456,17.891,0.059,False
+g27334,16.275,-89.375,Guatemala,North and Central America,1,Ipomoea batatas,1965.403,28.411,19.365,0.059,False
+g1730,-25.175,-58.925,Argentina,South America,2,Ipomoea batatas,1218.571,29.460,18.947,0.059,False
+g1453,-26.525,153.025,Australia,Oceania,1,Ipomoea littoralis,1527.992,25.792,17.957,0.059,False
+g20639,12.025,-85.125,Nicaragua,North and Central America,2,Ipomoea trifida,1529.186,32.238,25.194,0.059,False
+g8118,-7.225,-78.175,Peru,South America,2,Ipomoea batatas,865.343,21.731,11.622,0.059,False
+g17367,9.975,-85.275,Costa Rica,North and Central America,1,Ipomoea trifida,2107.752,31.574,24.855,0.058,False
+g17510,10.075,-66.575,Venezuela,South America,2,Ipomoea batatas,1907.700,29.735,19.821,0.058,False
+g7277,-9.725,-76.225,Peru,South America,3,Ipomoea batatas,543.121,21.887,13.890,0.058,False
+g7114,-10.175,-74.975,Peru,South America,1,Ipomoea batatas,3099.219,34.818,26.065,0.058,False
+g3640,-17.975,-63.275,Bolivia,South America,4,Ipomoea batatas,1462.255,29.235,20.476,0.058,False
+g3686,-17.875,-63.175,Bolivia,South America,2,Ipomoea batatas,1490.446,29.921,21.031,0.058,False
+g10886,-0.925,-79.175,Ecuador,South America,1,Ipomoea batatas,2907.992,26.199,20.285,0.057,False
+g3538,-18.225,-70.525,Peru,South America,10,Ipomoea batatas,32.380,22.927,17.495,0.057,False
+g24877,14.425,-90.675,Guatemala,North and Central America,2,Ipomoea batatas,1774.052,27.940,17.705,0.056,False
+g12158,1.525,-77.175,Colombia,South America,10,Ipomoea batatas,1768.212,20.189,11.823,0.056,False
+g8960,-5.175,-78.875,Peru,South America,3,Ipomoea batatas,1721.425,28.531,20.088,0.055,False
+g28314,17.025,-89.925,Guatemala,North and Central America,2,Ipomoea batatas,1712.108,31.048,20.317,0.055,False
+g24772,14.375,-90.325,Guatemala,North and Central America,2,Ipomoea trifida,1849.825,29.364,18.560,0.055,False
+g11247,-0.225,-79.575,Ecuador,South America,1,Ipomoea batatas,3051.032,29.612,22.615,0.055,False
+g9570,-3.675,-78.475,Ecuador,South America,1,Ipomoea batatas,2952.172,27.737,19.126,0.055,False
+g7514,-9.075,-77.925,Peru,South America,3,Ipomoea batatas,362.455,20.515,11.971,0.055,False
+g12249,1.925,-67.075,Venezuela,South America,4,Ipomoea batatas,3179.712,32.473,25.754,0.054,False
+g16463,9.275,-75.325,Colombia,South America,2,Ipomoea trifida,1240.289,29.733,21.781,0.054,False
+g1557,-26.075,-54.725,Paraguay,South America,5,Ipomoea batatas,1851.324,27.592,17.574,0.054,False
+g3556,-18.175,-70.225,Peru,South America,11,Ipomoea batatas,37.302,23.155,16.572,0.054,False
+g9177,-4.625,-79.675,Peru,South America,8,Ipomoea batatas,1464.261,24.621,15.501,0.054,False
+g17634,10.175,-73.125,Colombia,South America,1,Ipomoea batatas,1674.754,26.661,18.932,0.054,False
+g3641,-17.975,-63.225,Bolivia,South America,2,Ipomoea batatas,1423.175,29.479,20.610,0.054,False
+g15379,8.325,-73.425,Colombia,South America,2,Ipomoea batatas,1074.894,25.238,17.294,0.054,False
+g6974,-10.675,-75.475,Peru,South America,3,Ipomoea batatas,1304.621,23.028,15.470,0.054,False
+g16322,9.175,-70.175,Venezuela,South America,9,Ipomoea batatas,1651.973,26.651,18.765,0.053,False
+g8372,-6.675,-78.825,Peru,South America,17,Ipomoea batatas,1474.430,23.405,15.309,0.053,False
+g25223,14.625,-91.675,Guatemala,North and Central America,1,Ipomoea batatas,3894.943,32.171,24.061,0.053,False
+g8673,-6.025,-77.125,Peru,South America,2,Ipomoea batatas,1729.246,28.459,18.650,0.053,False
+g7515,-9.075,-77.825,Peru,South America,30,Ipomoea batatas,513.035,21.799,13.010,0.053,False
+g25820,14.975,-90.975,Guatemala,North and Central America,3,Ipomoea batatas,1270.485,26.108,15.520,0.052,False
+g1325,-26.975,-55.125,Argentina,South America,6,Ipomoea batatas,1940.760,27.008,17.036,0.052,False
+g8581,-6.225,-77.975,Peru,South America,1,Ipomoea batatas,921.455,23.638,14.467,0.052,False
+g13409,5.675,-73.575,Colombia,South America,2,Ipomoea batatas,1109.973,22.710,12.847,0.051,False
+g12823,4.275,-75.875,Colombia,South America,2,Ipomoea batatas,2102.427,24.225,15.845,0.051,False
+g17182,9.825,-75.425,Colombia,South America,2,Ipomoea batatas,1523.138,30.741,24.892,0.050,False
+g1824,-24.825,-54.625,Paraguay,South America,2,Ipomoea batatas,1901.230,28.222,19.262,0.050,False
+g9832,-3.225,-73.075,Peru,South America,2,Ipomoea batatas,2655.800,30.896,23.690,0.049,False
+g7484,-9.175,-61.875,Brazil,South America,4,Ipomoea batatas,2261.656,31.804,23.300,0.049,False
+g1458,-26.475,-54.475,Argentina,South America,2,Ipomoea batatas,1957.772,27.215,17.635,0.049,False
+g24576,14.275,-89.725,Guatemala,North and Central America,2,Ipomoea batatas,1433.191,32.284,20.864,0.049,False
+g15865,8.825,-75.675,Colombia,South America,4,Ipomoea batatas,1531.348,30.424,22.308,0.049,False
+g16317,9.175,-75.475,Colombia,South America,2,Ipomoea batatas,1339.201,30.220,22.847,0.049,False
+g8631,-6.125,-77.925,Peru,South America,2,Ipomoea batatas,921.472,25.021,16.132,0.049,False
+g8652,-6.075,-77.225,Peru,South America,2,Ipomoea batatas,1727.954,27.644,18.140,0.048,False
+g1150,-27.675,-55.675,Argentina,South America,10,Ipomoea batatas,2144.853,26.514,16.609,0.048,False
+g12890,4.475,-75.775,Colombia,South America,2,Ipomoea batatas,2352.860,27.325,18.873,0.048,False
+g17325,9.925,-63.675,Venezuela,South America,2,Ipomoea trifida,784.298,31.005,22.052,0.048,False
+g1124,-27.825,-57.575,Argentina,South America,21,Ipomoea batatas,1672.723,27.864,17.537,0.047,False
+g31585,19.625,-70.475,Dominican Rep.,North and Central America,2,Ipomoea batatas,1610.801,31.337,25.576,0.047,False
+g9665,-3.475,-78.575,Ecuador,South America,2,Ipomoea batatas,2334.800,27.306,18.823,0.047,False
+g4974,-15.475,-54.075,Brazil,South America,6,Ipomoea batatas,1608.015,31.088,20.414,0.046,False
+g15802,8.775,-75.675,Colombia,South America,6,Ipomoea batatas,1611.523,30.279,22.090,0.046,False
+g1709,-25.225,-58.925,Argentina,South America,2,Ipomoea batatas,1217.793,29.415,18.903,0.045,False
+g27840,16.675,-90.275,Guatemala,North and Central America,3,Ipomoea batatas,2019.706,31.359,21.364,0.045,False
+g18493,10.675,-85.225,Costa Rica,North and Central America,1,Ipomoea trifida,2253.505,31.244,24.141,0.044,False
+g8670,-6.025,-77.775,Peru,South America,1,Ipomoea batatas,992.449,24.646,16.023,0.044,False
+g1226,-27.325,-58.825,Argentina,South America,4,Ipomoea batatas,1508.603,28.132,18.280,0.043,False
+g8849,-5.475,-80.725,Peru,South America,11,Ipomoea batatas,88.214,30.066,21.489,0.043,False
+g18755,10.825,-72.825,Colombia,South America,4,Ipomoea batatas,997.275,31.758,23.183,0.043,False
+g6060,-13.325,-61.175,Brazil,South America,6,Ipomoea batatas,1993.050,31.553,21.880,0.043,False
+g7479,-9.175,-75.875,Peru,South America,1,Ipomoea batatas,3132.091,28.781,19.726,0.042,False
+g17243,9.875,-74.775,Colombia,South America,2,Ipomoea trifida,1116.376,31.069,22.400,0.042,False
+g1327,-26.975,-54.975,Argentina,South America,2,Ipomoea batatas,2124.841,26.487,16.666,0.042,False
+g15864,8.825,-75.725,Colombia,South America,2,Ipomoea batatas,1441.544,30.361,22.294,0.042,False
+g1712,-25.225,-57.525,Paraguay,South America,6,Ipomoea batatas,1543.789,28.579,18.652,0.041,False
+g24563,14.275,-90.875,Guatemala,North and Central America,4,Ipomoea trifida,3004.726,33.951,24.175,0.041,False
+g18646,10.775,-72.925,Colombia,South America,8,Ipomoea batatas; Ipomoea trifida,1036.709,31.731,23.377,0.041,False
+g15709,8.675,-79.875,Panama,North and Central America,1,Ipomoea batatas,1915.281,30.238,24.761,0.040,False
+g8770,-5.825,144.625,Papua New Guinea,Oceania,2,Ipomoea batatas,2151.026,26.339,18.334,0.040,False
+g1893,-24.425,-54.825,Paraguay,South America,2,Ipomoea batatas,1854.671,28.241,18.078,0.040,False
+g1919,-24.225,-54.825,Paraguay,South America,4,Ipomoea batatas,1829.141,28.261,18.000,0.039,False
+g24707,14.325,-90.375,Guatemala,North and Central America,2,Ipomoea trifida,1808.464,28.457,17.987,0.039,False
+g7485,-9.175,-61.825,Brazil,South America,2,Ipomoea batatas,2264.363,31.820,23.419,0.039,False
+g11589,0.325,-79.475,Ecuador,South America,1,Ipomoea batatas,2768.905,29.412,22.351,0.039,False
+g6415,-12.425,-39.275,Brazil,South America,1,Ipomoea batatas,744.411,28.067,19.436,0.039,False
+g1733,-25.175,-55.375,Paraguay,South America,2,Ipomoea batatas,1760.799,28.022,18.707,0.039,False
+g9563,-3.675,-79.725,Ecuador,South America,2,Ipomoea batatas,1574.522,26.411,18.739,0.038,False
+g9940,-3.025,-60.075,Brazil,South America,2,Ipomoea batatas,2174.940,32.093,25.501,0.038,False
+g8023,-7.475,-76.625,Peru,South America,2,Ipomoea batatas,1933.371,31.690,21.936,0.038,False
+g13393,5.625,-71.925,Colombia,South America,2,Ipomoea trifida,2019.454,31.924,23.797,0.038,False
+g1474,-26.375,-58.925,Argentina,South America,2,Ipomoea batatas,1343.560,28.908,18.505,0.037,False
+g26411,15.375,-89.725,Guatemala,North and Central America,1,Ipomoea batatas,3594.908,31.879,22.953,0.037,False
+g2172,-23.125,-50.175,Brazil,South America,1,Ipomoea batatas,1407.062,28.894,18.302,0.037,False
+g4491,-16.325,-57.325,Brazil,South America,4,Ipomoea batatas,1272.266,33.103,23.324,0.037,False
+g7414,-9.325,-63.975,Brazil,South America,2,Ipomoea batatas,1787.334,31.683,23.136,0.037,False
+g1129,-27.775,-57.625,Argentina,South America,1,Ipomoea batatas,1663.233,27.888,17.596,0.037,False
+g15248,8.175,-80.625,Panama,North and Central America,1,Ipomoea batatas,1531.486,31.907,24.688,0.036,False
+g8999,-5.075,-79.025,Peru,South America,2,Ipomoea batatas,1560.853,26.470,17.973,0.036,False
+g913,-29.025,-59.225,Argentina,South America,2,Ipomoea batatas,1288.585,27.347,17.276,0.035,False
+g6774,-11.325,-74.475,Peru,South America,4,Ipomoea batatas,1577.161,30.171,21.420,0.035,False
+g3539,-18.225,-70.325,Peru,South America,8,Ipomoea batatas,35.640,23.013,16.866,0.034,False
+g35377,22.275,-81.225,Cuba,North and Central America,2,Ipomoea trifida,1294.991,31.504,23.932,0.034,False
+g25040,14.525,-91.825,Guatemala,North and Central America,1,Ipomoea batatas,2834.988,34.765,26.042,0.034,False
+g27414,16.325,-90.175,Guatemala,North and Central America,3,Ipomoea batatas,2629.994,31.128,21.230,0.033,False
+g7452,-9.225,-63.925,Brazil,South America,2,Ipomoea batatas,1846.434,31.683,23.205,0.033,False
+g24706,14.325,-90.425,Guatemala,North and Central America,6,Ipomoea trifida,1937.022,29.490,19.240,0.033,False
+g12824,4.275,-75.825,Colombia,South America,2,Ipomoea batatas,1992.795,24.190,15.621,0.032,False
+g2630,-21.475,-63.475,Bolivia,South America,1,Ipomoea batatas,1010.667,29.012,17.365,0.032,False
+g7483,-9.175,-61.925,Brazil,South America,2,Ipomoea batatas,2267.974,31.745,23.135,0.032,False
+g1193,-27.475,-58.825,Argentina,South America,6,Ipomoea batatas,1558.155,28.009,18.227,0.032,False
+g985,-28.525,-56.025,Argentina,South America,1,Ipomoea batatas,1767.664,26.750,16.777,0.032,False
+g7579,-8.875,-77.375,Peru,South America,1,Ipomoea batatas,827.839,19.395,9.382,0.031,False
+g10006,-2.925,-59.825,Brazil,South America,2,Ipomoea batatas,2192.158,32.103,24.704,0.030,False
+g1766,-25.075,-58.275,Argentina,South America,2,Ipomoea batatas,1183.013,29.254,18.882,0.030,False
+g8816,-5.625,-78.725,Peru,South America,3,Ipomoea batatas,930.834,28.446,19.488,0.029,False
+g16324,9.175,-69.975,Venezuela,South America,2,Ipomoea batatas,2307.778,29.985,22.372,0.029,False
+g28316,17.025,-89.425,Guatemala,North and Central America,1,Ipomoea batatas,1469.999,30.473,19.527,0.029,False
+g10562,-1.575,-77.875,Ecuador,South America,1,Ipomoea batatas,5083.820,27.334,18.943,0.028,False
+g1268,-27.175,-57.825,Paraguay,South America,2,Ipomoea batatas,1546.443,28.020,18.034,0.028,False
+g5776,-13.725,-61.225,Bolivia,South America,1,Ipomoea batatas,1863.788,31.806,22.308,0.028,False
+g1083,-28.025,-55.575,Argentina,South America,2,Ipomoea batatas,2056.782,26.535,16.602,0.027,False
+g5221,-14.925,-74.925,Peru,South America,10,Ipomoea batatas,63.610,26.727,16.904,0.027,False
+g7151,-10.075,-65.175,Brazil,South America,2,Ipomoea batatas,1686.940,31.650,22.724,0.026,False
+g15252,8.175,-75.675,Colombia,South America,2,Ipomoea batatas,1849.839,29.964,21.471,0.026,False
+g10321,-2.175,-78.825,Ecuador,South America,1,Ipomoea batatas,595.560,19.715,10.662,0.026,False
+g984,-28.525,-56.125,Argentina,South America,2,Ipomoea batatas,1785.215,26.704,16.714,0.026,False
+g5111,-15.175,-59.075,Brazil,South America,2,Ipomoea batatas,1413.124,31.687,21.687,0.025,False
+g4422,-16.425,-67.475,Bolivia,South America,2,Ipomoea batatas,1311.357,22.641,14.040,0.025,False
+g7538,-9.025,-75.475,Peru,South America,1,Ipomoea batatas,4024.081,31.903,22.824,0.025,False
+g9038,-4.975,-80.325,Peru,South America,20,Ipomoea batatas,345.211,30.853,19.869,0.024,False
+g1194,-27.475,-58.575,Argentina,South America,8,Ipomoea batatas,1601.906,27.946,18.024,0.024,False
+g1125,-27.825,-55.725,Argentina,South America,2,Ipomoea batatas,2159.511,26.242,16.262,0.024,False
+g903,-29.125,-59.225,Argentina,South America,2,Ipomoea batatas,1278.151,27.238,17.034,0.024,False
+g1321,-26.975,-56.975,Paraguay,South America,1,Ipomoea batatas,1772.243,27.464,17.645,0.024,False
+g5190,-14.975,-74.975,Peru,South America,8,Ipomoea batatas,65.760,27.258,17.172,0.024,False
+g24946,14.475,-90.675,Guatemala,North and Central America,2,Ipomoea trifida,1095.138,26.094,15.624,0.024,False
+g22735,13.275,-85.475,Nicaragua,North and Central America,2,Ipomoea trifida,2286.732,30.833,23.357,0.023,False
+g1852,-24.675,-60.675,Argentina,South America,2,Ipomoea batatas,964.924,30.663,19.630,0.022,False
+g7487,-9.175,-61.675,Brazil,South America,4,Ipomoea batatas,2237.972,31.689,23.523,0.022,False
+g1252,-27.225,-55.475,Argentina,South America,2,Ipomoea batatas,2159.425,26.834,16.858,0.021,False
+g6853,-11.075,-77.575,Peru,South America,5,Ipomoea batatas,25.704,26.720,21.231,0.021,False
+g1444,-26.575,153.075,Australia,Oceania,1,Ipomoea littoralis,1505.753,25.742,18.983,0.021,False
+g27651,16.525,-90.275,Guatemala,North and Central America,5,Ipomoea batatas,2007.185,31.577,21.723,0.021,False
+g16323,9.175,-70.075,Venezuela,South America,1,Ipomoea batatas,2436.143,29.429,21.789,0.021,False
+g1199,-27.475,-54.825,Argentina,South America,1,Ipomoea batatas,2113.858,26.400,16.495,0.020,False
+g1765,-25.075,-58.325,Argentina,South America,2,Ipomoea batatas,1196.067,29.262,18.888,0.020,False
+g1081,-28.025,-57.675,Argentina,South America,6,Ipomoea batatas,1651.359,27.698,17.320,0.020,False
+g7201,-9.925,-76.175,Peru,South America,4,Ipomoea batatas,405.086,21.699,12.945,0.020,False
+g1075,-28.075,-55.625,Argentina,South America,2,Ipomoea batatas,2036.885,26.667,16.731,0.019,False
+g1439,-26.575,-59.375,Argentina,South America,4,Ipomoea batatas,1306.161,28.996,18.552,0.017,False
+g1227,-27.325,-58.325,Argentina,South America,4,Ipomoea batatas,1626.086,28.066,18.050,0.016,False
+g1282,-27.125,-60.625,Argentina,South America,2,Ipomoea batatas,1105.448,28.710,17.510,0.016,False
+g1939,-24.075,-59.175,Paraguay,South America,2,Ipomoea batatas,1155.976,30.485,19.842,0.015,False
+g1082,-28.025,-55.675,Argentina,South America,2,Ipomoea batatas,2046.548,26.649,16.706,0.014,False
+g996,-28.475,-59.075,Argentina,South America,4,Ipomoea batatas,1366.231,27.736,17.714,0.014,False
+g1654,-25.475,-55.475,Paraguay,South America,4,Ipomoea batatas,1755.376,27.883,17.987,0.014,False
+g1373,-26.825,-56.925,Paraguay,South America,2,Ipomoea batatas,1804.590,27.320,17.435,0.013,False
+g10008,-2.925,-59.625,Brazil,South America,2,Ipomoea batatas,2237.859,32.104,24.740,0.013,False
+g1048,-28.175,-58.825,Argentina,South America,8,Ipomoea batatas,1479.857,27.850,17.615,0.011,False
+g1428,-26.625,-58.725,Argentina,South America,2,Ipomoea batatas,1431.952,28.822,18.487,0.011,False
+g6804,-11.225,-74.575,Peru,South America,1,Ipomoea batatas,1852.600,30.310,21.633,0.010,False
+g1111,-27.875,-55.225,Argentina,South America,2,Ipomoea batatas,1952.898,26.613,16.721,0.010,False
+g35014,21.925,-80.075,Cuba,North and Central America,1,Ipomoea trifida,1898.906,28.264,19.819,0.010,False
+g1488,-26.325,-59.375,Argentina,South America,2,Ipomoea batatas,1296.661,29.037,18.562,0.008,False
+g1007,-28.425,-58.325,Argentina,South America,2,Ipomoea batatas,1533.510,27.567,17.128,0.007,False
+g1479,-26.375,-53.825,Argentina,South America,12,Ipomoea batatas,2312.272,25.528,16.152,0.006,False
+g1523,-26.175,-59.625,Argentina,South America,2,Ipomoea batatas,1254.436,29.100,18.518,0.006,False
+g1060,-28.125,-55.675,Argentina,South America,2,Ipomoea batatas,2008.872,26.611,16.676,0.006,False
+g6975,-10.675,-65.175,Brazil,South America,4,Ipomoea batatas,1673.824,31.430,22.323,0.005,False
+g1050,-28.175,-55.575,Brazil,South America,2,Ipomoea batatas,2016.214,26.598,16.662,0.005,False
+g6668,-11.675,-61.825,Brazil,South America,2,Ipomoea batatas,1892.186,31.482,22.197,0.003,False
+g15021,7.875,-81.275,Panama,North and Central America,1,Ipomoea batatas,3191.170,32.124,25.428,0.000,False
+g8376,-6.675,-76.375,Peru,South America,2,Ipomoea batatas,1067.126,33.034,23.613,0.000,False
+g8374,-6.675,-78.525,Peru,South America,5,Ipomoea batatas,832.091,22.791,14.340,0.000,False
+g21136,12.325,-84.325,Nicaragua,North and Central America,1,Ipomoea batatas,3617.147,32.682,25.843,0.000,False
+g8487,-6.425,-78.675,Peru,South America,2,Ipomoea batatas,963.769,23.268,15.209,0.000,False
+g8468,-6.475,-77.825,Peru,South America,4,Ipomoea batatas,1188.066,24.025,14.098,0.000,False
+g8465,-6.475,-78.625,Peru,South America,4,Ipomoea batatas,1016.086,22.813,14.722,0.000,False
+g30681,19.075,-96.975,Mexico,North and Central America,1,Ipomoea batatas,2099.001,26.571,17.451,0.000,False
+g30841,19.175,-96.175,Mexico,North and Central America,5,Ipomoea batatas,1474.172,31.066,24.433,0.000,False
+g31256,19.425,-96.425,Mexico,North and Central America,4,Ipomoea batatas,906.557,30.218,22.681,0.000,False
+g8371,-6.675,-78.875,Peru,South America,3,Ipomoea batatas,1361.080,23.599,15.478,0.000,False
+g8350,-6.725,-79.625,Peru,South America,1,Ipomoea batatas,83.847,29.384,20.358,0.000,False
+g8346,-6.725,-79.925,Peru,South America,9,Ipomoea batatas,49.659,28.701,22.125,0.000,False
+g8425,-6.575,-76.475,Peru,South America,2,Ipomoea batatas,1199.307,32.601,22.830,0.000,False
+g31399,19.525,-96.925,Mexico,North and Central America,1,Ipomoea batatas,1586.731,26.097,17.595,0.000,False
+g8398,-6.625,-77.975,Peru,South America,1,Ipomoea batatas,937.154,22.967,13.287,0.000,False
+g29484,18.125,-96.125,Mexico,North and Central America,1,Ipomoea batatas,2029.099,32.297,23.813,0.000,False
+g8675,-6.025,-76.975,Peru,South America,7,Ipomoea batatas,1428.936,29.566,19.526,0.000,False
+g29671,18.275,-77.675,Jamaica,North and Central America,2,Ipomoea batatas,1837.792,26.819,19.553,0.000,False
+g8672,-6.025,-77.175,Peru,South America,3,Ipomoea batatas,1733.740,28.257,18.552,0.000,False
+g30359,18.825,-97.025,Mexico,North and Central America,3,Ipomoea batatas,2344.682,27.772,18.241,0.000,False
+g9770,-3.325,-79.425,Ecuador,South America,1,Ipomoea batatas,584.870,25.426,16.663,0.000,False
+g8268,-6.925,-76.325,Peru,South America,2,Ipomoea batatas,929.025,33.365,24.164,0.000,False
+g3895,-17.475,-63.325,Bolivia,South America,2,Ipomoea batatas,1515.552,30.546,21.917,0.000,False
+g12839,4.325,-75.825,Colombia,South America,2,Ipomoea batatas,1995.922,25.743,17.244,0.000,False
+g12872,4.425,-75.725,Colombia,South America,2,Ipomoea batatas,2373.618,26.913,18.270,0.000,False
+g8903,-5.325,-80.725,Peru,South America,5,Ipomoea batatas,101.088,30.338,21.181,0.000,False
+g8879,-5.375,-80.725,Peru,South America,5,Ipomoea batatas,93.685,30.253,21.291,0.000,False
+g8868,-5.425,-78.525,Peru,South America,1,Ipomoea batatas,1311.658,27.369,18.207,0.000,False
+g27540,16.425,-89.275,Guatemala,North and Central America,3,Ipomoea batatas,2136.137,28.096,19.225,0.000,False
+g27652,16.525,-90.175,Guatemala,North and Central America,3,Ipomoea batatas,2279.880,31.521,21.539,0.000,False
+g8509,-6.375,-77.475,Peru,South America,2,Ipomoea batatas,1426.151,25.024,15.765,0.000,False
+g8508,-6.375,-78.575,Peru,South America,4,Ipomoea batatas,1150.998,23.703,15.602,0.000,False
+g9584,-3.625,-80.175,Ecuador,South America,1,Ipomoea batatas,898.606,30.849,23.200,0.000,False
+g14967,7.825,-80.725,Panama,North and Central America,1,Ipomoea batatas,1996.769,30.602,22.778,0.000,False
+g8282,-6.875,-78.075,Peru,South America,8,Ipomoea batatas,1110.666,23.878,14.285,0.000,False
+g24699,14.325,-91.425,Guatemala,North and Central America,1,Ipomoea batatas,2665.847,35.054,26.152,0.000,False
+g24700,14.325,-91.025,Guatemala,North and Central America,1,Ipomoea batatas,3906.967,33.116,23.267,0.000,False
+g24701,14.325,-90.975,Guatemala,North and Central America,3,Ipomoea batatas; Ipomoea trifida,4429.806,32.654,22.800,0.000,False
+g25604,14.825,-90.875,Guatemala,North and Central America,2,Ipomoea batatas,1077.674,25.927,15.539,0.000,False
+g8905,-5.325,-79.475,Peru,South America,10,Ipomoea batatas,491.810,23.451,14.342,0.000,False
+g25740,14.925,-92.075,Guatemala,North and Central America,1,Ipomoea batatas,4339.920,32.506,23.144,0.000,False
+g25757,14.925,-89.875,Guatemala,North and Central America,1,Ipomoea batatas,2169.907,33.205,22.978,0.000,False
+g14719,7.525,-72.575,Colombia,South America,2,Ipomoea batatas,1451.934,23.278,15.480,0.000,False
+g29383,18.025,-77.475,Jamaica,North and Central America,8,Ipomoea batatas,1373.279,27.357,19.847,0.000,False
+g3789,-17.675,-63.075,Bolivia,South America,2,Ipomoea batatas,1303.280,30.449,21.536,0.000,False
+g37984,24.575,-98.925,Mexico,North and Central America,1,Ipomoea batatas,722.003,30.790,19.923,0.000,False
+g14563,7.325,-72.575,Colombia,South America,8,Ipomoea batatas,1011.245,19.934,12.464,0.000,False
+g14911,7.775,-80.725,Panama,North and Central America,1,Ipomoea batatas,2135.177,29.901,22.219,0.000,False
+g8017,-7.475,-78.525,Peru,South America,4,Ipomoea batatas,730.224,23.469,11.700,0.000,False
+g8016,-7.475,-78.575,Peru,South America,2,Ipomoea batatas,682.303,24.404,12.805,0.000,False
+g24567,14.275,-90.375,Guatemala,North and Central America,6,Ipomoea batatas; Ipomoea trifida,1954.438,28.690,18.391,0.000,False
+g7987,-7.575,-78.675,Peru,South America,5,Ipomoea batatas,446.922,26.769,15.619,0.000,False
+g9564,-3.675,-79.675,Ecuador,South America,1,Ipomoea batatas,1610.866,26.407,18.605,0.000,False
+g8093,-7.275,-78.575,Peru,South America,14,Ipomoea batatas,819.186,23.915,13.903,0.000,False
+g8446,-6.525,-76.525,Peru,South America,1,Ipomoea batatas,1259.758,32.389,22.581,0.000,False
+g7986,-7.575,-78.725,Peru,South America,6,Ipomoea batatas,378.005,27.139,16.270,0.000,False
+g7971,-7.625,-78.025,Peru,South America,5,Ipomoea batatas,966.385,20.829,9.577,0.000,False
+g7935,-7.725,-78.075,Peru,South America,1,Ipomoea batatas,1030.916,21.729,10.246,0.000,False
+g7934,-7.725,-78.125,Peru,South America,1,Ipomoea batatas,996.200,21.582,10.007,0.000,False
+g12841,4.325,-75.625,Colombia,South America,2,Ipomoea batatas,1703.975,18.497,9.520,0.000,False
+g7923,-7.725,-79.325,Peru,South America,2,Ipomoea batatas,45.113,27.363,21.568,0.000,False
+g802,-30.175,-57.725,Argentina,South America,2,Ipomoea batatas,1538.353,26.000,15.591,0.000,False
+g24569,14.275,-90.275,Guatemala,North and Central America,2,Ipomoea trifida,1850.870,30.125,19.270,0.000,False
+g7909,-7.775,-63.575,Brazil,South America,2,Ipomoea batatas,2185.028,31.777,22.988,0.000,False
+g7908,-7.775,-77.475,Peru,South America,7,Ipomoea batatas,898.151,19.920,9.900,0.000,False
+g7898,-7.825,-76.725,Peru,South America,2,Ipomoea batatas,1863.629,29.529,19.777,0.000,False
+g7897,-7.825,-76.775,Peru,South America,1,Ipomoea batatas,1809.174,29.210,19.641,0.000,False
+g24574,14.275,-89.875,Guatemala,North and Central America,4,Ipomoea batatas,1420.750,30.233,18.848,0.000,False
+g36257,23.025,-82.475,Cuba,North and Central America,3,Ipomoea batatas; Ipomoea trifida,1504.173,30.927,24.940,0.000,False
+g7569,-8.925,-77.825,Peru,South America,3,Ipomoea batatas,546.147,21.883,12.571,0.000,False
+g20637,12.025,-85.225,Nicaragua,North and Central America,1,Ipomoea batatas,1623.396,32.252,25.234,0.000,False
+g11594,0.325,-78.075,Ecuador,South America,4,Ipomoea batatas,794.234,18.998,9.905,0.000,False
+g25050,14.525,-90.725,Guatemala,North and Central America,1,Ipomoea batatas,1118.959,26.136,15.601,0.000,False
+g8657,-6.075,-76.925,Peru,South America,10,Ipomoea batatas,1673.996,29.832,19.958,0.000,False
+g24947,14.475,-90.625,Guatemala,North and Central America,2,Ipomoea trifida,1246.186,28.172,17.589,0.000,False
+g24948,14.475,-90.575,Guatemala,North and Central America,3,Ipomoea batatas; Ipomoea trifida,1306.158,28.292,17.596,0.000,False
+g25047,14.525,-91.225,Guatemala,North and Central America,1,Ipomoea batatas,2410.876,29.768,21.159,0.000,False
+g8610,-6.175,-76.825,Peru,South America,1,Ipomoea batatas,1608.940,30.473,20.883,0.000,False
+g861,-29.475,-59.725,Argentina,South America,2,Ipomoea batatas,1321.270,26.971,16.741,0.000,False
+g25048,14.525,-91.175,Guatemala,North and Central America,1,Ipomoea batatas,2692.350,28.919,20.172,0.000,False
+g22289,13.025,-85.825,Nicaragua,North and Central America,3,Ipomoea batatas; Ipomoea trifida,1807.723,29.314,21.210,0.000,False
+g9771,-3.325,-79.325,Ecuador,South America,2,Ipomoea batatas,575.623,25.959,16.756,0.000,False
+g22406,13.075,-85.925,Nicaragua,North and Central America,1,Ipomoea batatas,1559.973,27.692,19.525,0.000,False
+g2275,-22.725,-64.225,Argentina,South America,1,Ipomoea batatas,715.595,29.932,17.728,0.000,False
+g35623,22.525,-80.725,Cuba,North and Central America,1,Ipomoea batatas,1538.869,31.889,22.728,0.000,False
+g8018,-7.475,-78.475,Peru,South America,6,Ipomoea batatas,798.515,23.908,12.133,0.000,False
+g15212,8.125,-81.025,Panama,North and Central America,1,Ipomoea batatas,2666.794,31.325,23.635,0.000,False
+g15374,8.325,-80.525,Panama,North and Central America,1,Ipomoea batatas,1616.212,31.686,25.428,0.000,False
+g3426,-18.675,-64.825,Bolivia,South America,6,Ipomoea batatas,620.050,26.097,13.379,0.000,False
+g12215,1.825,-77.425,Colombia,South America,4,Ipomoea batatas,1597.762,23.626,16.025,0.000,False
+g12219,1.825,-76.275,Colombia,South America,8,Ipomoea batatas,1820.951,23.475,14.816,0.000,False
+g1673,-25.375,-57.525,Paraguay,South America,2,Ipomoea batatas,699.370,28.228,18.303,0.000,False
+g1655,-25.475,-54.675,Paraguay,South America,2,Ipomoea batatas,1829.411,28.028,18.661,0.000,False
+g16541,9.325,-75.225,Colombia,South America,4,Ipomoea batatas,1182.158,29.992,21.658,0.000,False
+g12220,1.825,-76.225,Colombia,South America,2,Ipomoea batatas,1839.443,24.297,15.562,0.000,False
+g3668,-17.925,-63.225,Bolivia,South America,2,Ipomoea batatas,1463.442,29.600,20.761,0.000,False
+g3685,-17.875,-63.225,Bolivia,South America,2,Ipomoea batatas,1515.769,29.729,20.921,0.000,False
+g9103,-4.825,-80.475,Peru,South America,2,Ipomoea batatas,417.860,30.809,19.218,0.000,False
+g15215,8.125,-78.025,Panama,North and Central America,2,Ipomoea batatas,2158.279,30.402,23.604,0.000,False
+g8979,-5.125,-77.925,Peru,South America,4,Ipomoea batatas,2889.858,30.369,21.384,0.000,False
+g26541,15.475,-88.825,Guatemala,North and Central America,4,Ipomoea batatas,2392.339,33.027,25.606,0.000,False
+g26155,15.175,-90.225,Guatemala,North and Central America,1,Ipomoea batatas,1753.968,24.217,14.280,0.000,False
+g25999,15.075,-90.625,Guatemala,North and Central America,1,Ipomoea batatas,1082.350,28.264,17.181,0.000,False
+g26013,15.075,-88.075,Honduras,North and Central America,1,Ipomoea batatas,1942.654,30.586,21.349,0.000,False
+g1042,-28.225,-55.775,Argentina,South America,4,Ipomoea batatas,1951.278,26.650,16.732,0.000,False
+g26610,15.525,-88.725,Guatemala,North and Central America,4,Ipomoea batatas,2191.454,32.649,25.079,0.000,False
+g26611,15.525,-88.675,Guatemala,North and Central America,1,Ipomoea batatas,1893.966,32.945,25.365,0.000,False
+g26677,15.575,-88.525,Guatemala,North and Central America,1,Ipomoea batatas,2097.724,33.123,26.208,0.000,False
+g26358,15.325,-89.875,Guatemala,North and Central America,1,Ipomoea batatas,2694.072,32.230,23.326,0.000,False
+g26414,15.375,-88.975,Guatemala,North and Central America,1,Ipomoea batatas,2477.911,33.063,25.727,0.000,False
+g8584,-6.225,-77.775,Peru,South America,6,Ipomoea batatas,1012.109,24.399,15.305,0.000,False
+g10637,-1.425,-78.575,Ecuador,South America,1,Ipomoea batatas,743.929,18.712,9.349,0.000,False
+g1371,-26.825,-59.125,Argentina,South America,4,Ipomoea batatas,1400.795,28.801,18.422,0.000,False
+g25051,14.525,-90.625,Guatemala,North and Central America,3,Ipomoea batatas; Ipomoea trifida,1225.029,27.217,16.392,0.000,False
+g10687,-1.325,-77.875,Ecuador,South America,4,Ipomoea batatas,5132.774,27.783,19.503,0.000,False
+g25052,14.525,-90.575,Guatemala,North and Central America,1,Ipomoea batatas,1264.206,27.946,16.975,0.000,False
+g25167,14.575,-91.075,Guatemala,North and Central America,1,Ipomoea batatas,3077.772,27.778,18.792,0.000,False
+g24785,14.375,-87.675,Honduras,North and Central America,1,Ipomoea batatas,1186.935,31.229,21.405,0.000,False
+g9707,-3.425,-72.025,Peru,South America,2,Ipomoea batatas,2119.371,30.916,23.640,0.000,False
+g9704,-3.425,-78.725,Ecuador,South America,1,Ipomoea batatas,1721.209,24.526,16.587,0.000,False
+g24879,14.425,-90.525,Guatemala,North and Central America,2,Ipomoea batatas,1231.878,27.323,16.816,0.000,False
+g25401,14.725,-90.125,Guatemala,North and Central America,2,Ipomoea batatas,880.684,28.856,17.144,0.000,False
+g25325,14.675,-91.175,Guatemala,North and Central America,1,Ipomoea batatas,1316.941,26.803,18.310,0.000,False
+g26481,15.425,-89.725,Guatemala,North and Central America,1,Ipomoea batatas,3626.412,29.982,21.102,0.000,False
+g9658,-3.475,-80.225,Ecuador,South America,17,Ipomoea batatas,659.090,31.118,24.426,0.000,False
+g10009,-2.925,-59.325,Brazil,South America,6,Ipomoea batatas,2453.027,32.062,24.777,0.000,False
+g9068,-4.925,-80.325,Peru,South America,2,Ipomoea batatas,349.269,30.883,19.956,0.000,False
+g9065,-4.925,-80.675,Peru,South America,3,Ipomoea batatas,184.453,30.960,19.894,0.000,False
+g9035,-4.975,-80.975,Peru,South America,42,Ipomoea batatas,111.217,28.386,19.677,0.000,False
+g10885,-0.925,-79.425,Ecuador,South America,1,Ipomoea batatas,2760.524,31.279,25.419,0.000,False
+g10884,-0.925,-79.675,Ecuador,South America,1,Ipomoea batatas,2236.567,31.603,25.306,0.000,False
+g10922,-0.825,-79.725,Ecuador,South America,1,Ipomoea batatas,2176.353,31.460,25.025,0.000,False
+g10897,-0.875,-79.175,Ecuador,South America,1,Ipomoea batatas,2908.380,26.011,20.149,0.000,False
+g8929,-5.225,-80.725,Peru,South America,8,Ipomoea batatas,113.627,30.414,20.835,0.000,False
+g8954,-5.175,-80.625,Peru,South America,8,Ipomoea batatas,139.349,31.382,20.761,0.000,False
+g1040,-28.225,-57.975,Argentina,South America,6,Ipomoea batatas,1631.396,27.621,17.288,0.000,False
+g26539,15.475,-89.825,Guatemala,North and Central America,2,Ipomoea batatas,3594.495,27.025,18.245,0.000,False
+g11105,-0.475,-79.475,Ecuador,South America,1,Ipomoea batatas,2901.818,30.815,24.266,0.000,False
+g11053,-0.575,-79.475,Ecuador,South America,1,Ipomoea batatas,2788.981,31.224,24.861,0.000,False
+g1006,-28.425,-58.475,Argentina,South America,2,Ipomoea batatas,1520.965,27.543,17.061,0.000,False
+g1487,-26.325,-60.425,Argentina,South America,2,Ipomoea batatas,1159.869,29.319,18.062,0.000,False
+g15186,8.075,-72.975,Colombia,South America,2,Ipomoea batatas,1138.667,22.692,13.038,0.000,False
+g15184,8.075,-73.175,Colombia,South America,2,Ipomoea batatas,1334.328,25.073,16.153,0.000,False
+g12619,3.375,-76.475,Colombia,South America,2,Ipomoea batatas,1333.294,28.918,20.631,0.000,False
+g12631,3.425,-76.575,Colombia,South America,2,Ipomoea batatas,1876.143,25.597,17.828,0.000,False
+g10999,-0.675,-78.175,Ecuador,South America,1,Ipomoea batatas,1922.876,18.982,11.337,0.000,False
+g10926,-0.825,-77.825,Ecuador,South America,3,Ipomoea batatas,4326.346,28.565,21.123,0.000,False
+g1041,-28.225,-55.825,Argentina,South America,2,Ipomoea batatas,1936.524,26.668,16.749,0.000,False
+g9017,-5.025,-80.675,Peru,South America,1,Ipomoea batatas,153.468,31.086,20.173,0.000,False
+g11106,-0.475,-79.425,Ecuador,South America,1,Ipomoea batatas,3010.744,30.781,24.327,0.000,False
+g26784,15.675,-86.825,Honduras,North and Central America,2,Ipomoea batatas,3019.512,28.804,23.256,0.000,False
+g1556,-26.075,-59.825,Argentina,South America,2,Ipomoea batatas,1202.961,29.152,18.486,0.000,False
+g8738,-5.875,-77.125,Peru,South America,1,Ipomoea batatas,1745.639,28.841,18.701,0.000,False
+g26880,15.775,-90.325,Guatemala,North and Central America,3,Ipomoea batatas,4619.601,29.504,20.695,0.000,False
+g26883,15.775,-89.125,Guatemala,North and Central America,1,Ipomoea batatas,3687.494,32.139,24.936,0.000,False
+g8814,-5.625,-78.925,Peru,South America,7,Ipomoea batatas,1606.166,25.942,17.532,0.000,False
+g26939,15.825,-89.725,Guatemala,North and Central America,1,Ipomoea batatas,2969.985,30.719,21.617,0.000,False
+g8787,-5.725,-78.825,Peru,South America,1,Ipomoea batatas,1125.954,26.941,18.246,0.000,False
+g8852,-5.475,-79.475,Peru,South America,26,Ipomoea batatas,875.073,23.605,14.508,0.000,False
+g1266,-27.175,-58.475,Paraguay,South America,2,Ipomoea batatas,1562.028,28.240,18.280,0.000,False
+g26982,15.875,-89.225,Guatemala,North and Central America,1,Ipomoea batatas,3915.600,32.193,24.286,0.000,False
+g1408,-26.725,-54.325,Argentina,South America,6,Ipomoea batatas,2144.114,25.722,16.164,0.000,False
+g27036,15.925,-90.775,Guatemala,North and Central America,2,Ipomoea batatas,3725.784,31.928,22.974,0.000,False
+g24397,14.175,-91.275,Guatemala,North and Central America,1,Ipomoea batatas,2135.779,35.117,26.853,0.000,False
+g22907,13.375,-86.425,Nicaragua,North and Central America,3,Ipomoea batatas; Ipomoea trifida,982.073,31.078,21.690,0.000,False
+g23033,13.425,-84.025,Nicaragua,North and Central America,1,Ipomoea batatas,2610.354,32.652,25.468,0.000,False
+g8766,-5.825,-76.175,Peru,South America,5,Ipomoea batatas,1704.932,33.717,25.065,0.000,False
+g8763,-5.825,-77.975,Peru,South America,2,Ipomoea batatas,933.303,25.701,17.257,0.000,False
+g8507,-6.375,-78.625,Peru,South America,7,Ipomoea batatas,1236.785,24.167,16.083,0.000,False
+g12875,4.425,-75.425,Colombia,South America,8,Ipomoea batatas; Ipomoea trifida,1532.895,23.163,14.259,0.000,False
+g12876,4.425,-75.375,Colombia,South America,2,Ipomoea batatas,1715.146,24.461,15.557,0.000,False
+g27413,16.325,-90.225,Guatemala,North and Central America,2,Ipomoea batatas,2583.263,31.179,21.337,0.000,False
+g8585,-6.225,-77.725,Peru,South America,4,Ipomoea batatas,1053.551,24.322,15.280,0.000,False
+g20419,11.875,-84.625,Nicaragua,North and Central America,1,Ipomoea batatas,2382.191,32.483,25.718,0.000,False
+g26983,15.875,-89.175,Guatemala,North and Central America,2,Ipomoea batatas,4107.122,32.387,24.585,0.000,False
+g1387,-26.775,-57.675,Paraguay,South America,1,Ipomoea batatas,1602.947,27.885,17.630,0.000,False
+g1376,-26.825,-54.875,Argentina,South America,1,Ipomoea batatas,2133.193,26.930,16.954,0.000,False
+g1374,-26.825,-56.875,Paraguay,South America,8,Ipomoea batatas,1811.301,27.288,17.392,0.000,False
+g9611,-3.575,-79.825,Ecuador,South America,2,Ipomoea batatas,1410.393,28.421,21.202,0.000,False
+g10349,-2.075,-80.075,Ecuador,South America,4,Ipomoea batatas,1105.817,31.817,24.593,0.000,False
+g24884,14.425,-90.225,Guatemala,North and Central America,2,Ipomoea batatas,1333.824,28.273,17.212,0.000,False
+g25251,14.625,-87.825,Honduras,North and Central America,1,Ipomoea batatas,1657.695,28.910,19.672,0.000,False
+g25239,14.625,-90.525,Guatemala,North and Central America,1,Ipomoea batatas,1215.031,27.103,15.364,0.000,False
+g25238,14.625,-90.575,Guatemala,North and Central America,7,Ipomoea batatas; Ipomoea trifida,1216.075,26.886,15.379,0.000,False
+g25234,14.625,-90.825,Guatemala,North and Central America,3,Ipomoea batatas,1131.581,25.995,15.739,0.000,False
+g24705,14.325,-90.575,Guatemala,North and Central America,2,Ipomoea batatas,1607.286,28.563,18.709,0.000,False
+g25224,14.625,-91.575,Guatemala,North and Central America,1,Ipomoea batatas,4056.553,31.067,23.043,0.000,False
+g15597,8.575,-79.975,Panama,North and Central America,1,Ipomoea batatas,2451.243,29.843,24.081,0.000,False
+g15549,8.525,-71.425,Venezuela,South America,2,Ipomoea batatas,736.011,26.157,18.508,0.000,False
+g1455,-26.475,-61.175,Argentina,South America,2,Ipomoea batatas,981.476,29.410,17.887,0.000,False
+g28041,16.825,-89.975,Guatemala,North and Central America,3,Ipomoea batatas,1921.906,30.707,19.907,0.000,False
+g28093,16.875,-89.975,Guatemala,North and Central America,1,Ipomoea batatas,1885.250,30.978,20.181,0.000,False
+g28188,16.925,-89.475,Guatemala,North and Central America,2,Ipomoea batatas,1566.850,29.740,18.613,0.000,False
+g28315,17.025,-89.475,Guatemala,North and Central America,1,Ipomoea batatas,1507.018,30.533,19.499,0.000,False
+g1423,-26.675,-58.225,Paraguay,South America,3,Ipomoea batatas,1526.617,28.081,17.949,0.000,False
+g12537,3.025,-76.525,Colombia,South America,2,Ipomoea batatas,2416.841,26.929,18.366,0.000,False
+g26721,15.625,-87.925,Honduras,North and Central America,3,Ipomoea batatas; Ipomoea trifida,1460.210,33.416,26.746,0.000,False
+g8819,-5.625,-77.875,Peru,South America,5,Ipomoea batatas,1250.299,27.060,18.759,0.000,False
+g8818,-5.625,-78.475,Peru,South America,2,Ipomoea batatas,769.745,27.542,18.623,0.000,False
+g26779,15.675,-89.125,Guatemala,North and Central America,1,Ipomoea batatas,2634.890,29.318,22.294,0.000,False
+g1555,-26.075,-60.575,Argentina,South America,4,Ipomoea batatas,1187.305,29.574,18.297,0.000,False
+g5329,-14.675,-75.175,Peru,South America,1,Ipomoea batatas,76.228,27.346,16.551,0.000,False
+g9494,-3.825,-79.825,Ecuador,South America,2,Ipomoea batatas,1781.660,28.970,20.959,0.000,False
+g6949,-10.725,-76.275,Peru,South America,3,Ipomoea batatas,971.811,17.256,6.923,0.000,False
+g17644,10.175,-63.775,Venezuela,South America,6,Ipomoea batatas,986.810,28.412,19.199,0.000,False
+g6901,-10.925,-76.925,Peru,South America,5,Ipomoea batatas,473.683,19.562,11.521,0.000,False
+g6883,-10.975,-77.175,Peru,South America,2,Ipomoea batatas,140.643,22.130,15.895,0.000,False
+g7304,-9.675,-64.875,Brazil,South America,2,Ipomoea batatas,1526.804,31.472,22.747,0.000,False
+g7303,-9.675,-76.075,Peru,South America,9,Ipomoea batatas,807.511,23.491,15.038,0.000,False
+g7278,-9.725,-76.175,Peru,South America,2,Ipomoea batatas,568.658,22.033,13.893,0.000,False
+g17696,10.225,-63.775,Venezuela,South America,4,Ipomoea batatas,1015.195,27.997,18.756,0.000,False
+g6669,-11.675,-61.325,Brazil,South America,8,Ipomoea batatas,1962.735,31.637,22.272,0.000,False
+g11588,0.325,-79.825,Ecuador,South America,1,Ipomoea batatas,2065.492,26.239,20.541,0.000,False
+g6852,-11.075,-77.625,Peru,South America,2,Ipomoea batatas,23.819,26.720,21.625,0.000,False
+g6253,-12.975,-60.575,Brazil,South America,8,Ipomoea batatas,2002.100,30.217,20.866,0.000,False
+g12878,4.425,-75.225,Colombia,South America,2,Ipomoea batatas,2158.179,26.214,17.312,0.000,False
+g12877,4.425,-75.325,Colombia,South America,4,Ipomoea batatas,2194.948,24.937,16.033,0.000,False
+g17190,9.825,-63.275,Venezuela,South America,2,Ipomoea batatas,1254.158,31.902,23.744,0.000,False
+g17186,9.825,-69.175,Venezuela,South America,2,Ipomoea batatas,1377.970,31.448,22.143,0.000,False
+g9497,-3.825,-63.475,Brazil,South America,2,Ipomoea batatas,2102.976,32.072,25.737,0.000,False
+g7316,-9.625,-64.825,Brazil,South America,2,Ipomoea batatas,1510.027,31.508,22.958,0.000,False
+g7305,-9.675,-63.175,Brazil,South America,4,Ipomoea batatas,1912.200,31.589,22.396,0.000,False
+g1367,-26.825,-65.225,Argentina,South America,4,Ipomoea batatas,1066.165,26.856,16.349,0.000,False
+g1355,-26.875,-60.425,Argentina,South America,4,Ipomoea batatas,1111.433,28.925,17.782,0.000,False
+g1345,-26.925,-55.075,Argentina,South America,2,Ipomoea batatas,1993.049,26.890,16.891,0.000,False
+g6240,-12.975,-76.125,Peru,South America,3,Ipomoea batatas,82.977,24.176,18.503,0.000,False
+g7003,-10.575,-75.375,Peru,South America,11,Ipomoea batatas,1427.602,24.862,17.233,0.000,False
+g7116,-10.175,-65.175,Brazil,South America,2,Ipomoea batatas,1670.434,31.624,22.622,0.000,False
+g5381,-14.525,-75.175,Peru,South America,6,Ipomoea batatas,114.235,27.345,17.159,0.000,False
+g7112,-10.175,-75.825,Peru,South America,2,Ipomoea batatas,1166.855,22.460,14.238,0.000,False
+g7111,-10.175,-76.175,Peru,South America,6,Ipomoea batatas,532.098,20.347,11.244,0.000,False
+g7086,-10.225,-76.175,Peru,South America,10,Ipomoea batatas,584.282,19.786,10.657,0.000,False
+g7205,-9.925,-63.175,Brazil,South America,4,Ipomoea batatas,1928.937,31.240,21.878,0.000,False
+g5085,-15.225,-59.325,Brazil,South America,4,Ipomoea batatas,1409.573,32.004,21.727,0.000,False
+g5112,-15.175,-59.025,Brazil,South America,2,Ipomoea batatas,1401.636,31.595,21.661,0.000,False
+g5476,-14.325,-69.425,Peru,South America,1,Ipomoea batatas,1162.021,19.965,10.533,0.000,False
+g7506,-9.125,-75.825,Peru,South America,1,Ipomoea batatas,3308.802,29.020,20.045,0.000,False
+g5282,-14.825,-74.925,Peru,South America,16,Ipomoea batatas,63.615,26.638,16.845,0.000,False
+g5527,-14.225,-69.225,Peru,South America,4,Ipomoea batatas,1499.632,22.943,14.250,0.000,False
+g5573,-14.125,-69.625,Peru,South America,2,Ipomoea batatas,1486.342,20.662,11.599,0.000,False
+g7011,-10.525,-75.425,Peru,South America,1,Ipomoea batatas,1465.980,23.536,16.005,0.000,False
+g6857,-11.075,-77.075,Peru,South America,4,Ipomoea batatas,186.508,22.101,16.048,0.000,False
+g6855,-11.075,-77.175,Peru,South America,2,Ipomoea batatas,89.617,23.854,18.113,0.000,False
+g6997,-10.575,-77.325,Peru,South America,3,Ipomoea batatas,222.301,21.508,14.259,0.000,False
+g6976,-10.675,-65.075,Brazil,South America,4,Ipomoea batatas,1689.467,31.447,22.275,0.000,False
+g5574,-14.125,-69.025,Peru,South America,1,Ipomoea batatas,1719.045,24.590,16.055,0.000,False
+g5593,-14.075,-69.625,Peru,South America,2,Ipomoea batatas,1620.757,21.337,12.562,0.000,False
+g6955,-10.725,-65.075,Brazil,South America,4,Ipomoea batatas,1697.878,31.427,22.269,0.000,False
+g6954,-10.725,-65.125,Brazil,South America,8,Ipomoea batatas,1680.492,31.441,22.321,0.000,False
+g6824,-11.175,-74.675,Peru,South America,1,Ipomoea batatas,1834.835,29.676,21.393,0.000,False
+g7069,-10.275,-75.525,Peru,South America,3,Ipomoea batatas,1973.027,25.625,18.151,0.000,False
+g6377,-12.575,-60.225,Brazil,South America,4,Ipomoea batatas,1866.600,29.955,20.996,0.000,False
+g6625,-11.825,-62.675,Brazil,South America,2,Ipomoea batatas,1935.307,31.369,22.232,0.000,False
+g6661,-11.675,-76.825,Peru,South America,2,Ipomoea batatas,155.343,23.537,18.066,0.000,False
+g1951,-24.025,-59.125,Paraguay,South America,4,Ipomoea batatas,1159.125,30.519,19.895,0.000,False
+g19497,11.275,-73.375,Colombia,South America,2,Ipomoea batatas,1352.709,33.562,28.139,0.000,False
+g6666,-11.675,-61.925,Brazil,South America,4,Ipomoea batatas,1908.049,31.469,22.192,0.000,False
+g1940,-24.075,-57.225,Paraguay,South America,1,Ipomoea batatas,1603.917,29.529,19.377,0.000,False
+g17633,10.175,-73.575,Colombia,South America,6,Ipomoea trifida,1420.800,32.495,22.289,0.000,False
+g17511,10.075,-63.725,Venezuela,South America,2,Ipomoea batatas,952.658,28.521,19.495,0.000,False
+g6667,-11.675,-61.875,Brazil,South America,6,Ipomoea batatas,1891.823,31.472,22.190,0.000,False
+g6200,-13.075,-60.675,Brazil,South America,12,Ipomoea batatas,1959.242,30.546,21.128,0.000,False
+g6269,-12.925,-72.675,Peru,South America,9,Ipomoea batatas,1301.642,26.961,18.033,0.000,False
+g6061,-13.325,-60.975,Brazil,South America,2,Ipomoea batatas,1958.903,31.419,21.689,0.000,False
+g12131,1.475,-77.575,Colombia,South America,8,Ipomoea batatas,1956.186,20.846,14.015,0.000,False
+g18754,10.825,-72.875,Colombia,South America,2,Ipomoea batatas,1018.039,31.862,23.301,0.000,False
+g1978,-23.925,-55.025,Brazil,South America,4,Ipomoea batatas,1788.592,28.787,18.560,0.000,False
+g1976,-23.925,-55.475,Paraguay,South America,10,Ipomoea batatas,1839.056,29.067,18.783,0.000,False
+g19758,11.425,-84.775,Nicaragua,North and Central America,1,Ipomoea batatas,2183.407,32.688,27.307,0.000,False
+g12038,1.175,-77.525,Colombia,South America,4,Ipomoea batatas,1148.095,20.942,13.025,0.000,False
+g12037,1.175,-77.575,Colombia,South America,8,Ipomoea batatas,1164.353,17.602,9.924,0.000,False
+g1200,-27.475,-54.675,Argentina,South America,8,Ipomoea batatas,2062.840,26.606,16.687,0.000,False
+g6003,-13.425,-70.325,Peru,South America,1,Ipomoea batatas,5132.664,28.962,20.620,0.000,False
+g12157,1.525,-77.225,Colombia,South America,6,Ipomoea batatas,1671.867,20.186,11.878,0.000,False
+g5964,-13.475,-61.175,Brazil,South America,2,Ipomoea batatas,2021.838,31.680,21.983,0.000,False
+g6118,-13.225,-69.475,Peru,South America,1,Ipomoea batatas,3573.318,32.627,23.756,0.000,False
+g6293,-12.825,-76.175,Peru,South America,9,Ipomoea batatas,79.462,22.469,16.860,0.000,False
+g6059,-13.325,-70.325,Peru,South America,1,Ipomoea batatas,5540.500,30.280,21.763,0.000,False
+g10007,-2.925,-59.675,Brazil,South America,8,Ipomoea batatas,2260.498,32.097,24.707,0.000,False
+g17779,10.275,-72.175,Venezuela,South America,1,Ipomoea batatas,1148.758,32.913,24.082,0.000,False
+g5682,-13.925,-59.525,Brazil,South America,2,Ipomoea batatas,1926.958,30.277,20.990,0.000,False
+g17901,10.325,-73.275,Colombia,South America,4,Ipomoea batatas,1149.566,32.668,24.953,0.000,False
+g5722,-13.825,-59.675,Brazil,South America,4,Ipomoea batatas,1968.732,30.350,21.018,0.000,False
+g13231,5.325,-73.175,Colombia,South America,2,Ipomoea batatas,1977.202,23.346,15.783,0.000,False
+g5777,-13.725,-59.675,Brazil,South America,2,Ipomoea batatas,1985.490,30.247,21.015,0.000,False
+g1320,-26.975,-58.375,Paraguay,South America,4,Ipomoea batatas,1573.175,27.877,17.824,0.000,False
+g6225,-13.025,-72.425,Peru,South America,6,Ipomoea batatas,1928.752,22.462,13.491,0.000,False
+g1307,-27.025,-55.025,Argentina,South America,12,Ipomoea batatas,2020.878,26.754,16.944,0.000,False
+g5840,-13.625,-72.925,Peru,South America,8,Ipomoea batatas,826.292,20.822,10.101,0.000,False
+g6372,-12.575,-72.725,Peru,South America,2,Ipomoea batatas,1865.502,29.145,19.783,0.000,False
+g11757,0.575,-78.075,Ecuador,South America,6,Ipomoea batatas,652.970,20.063,11.541,0.000,False
+g6564,-11.975,-76.275,Peru,South America,6,Ipomoea batatas,420.118,18.247,9.654,0.000,False
+g654,-31.975,-60.625,Argentina,South America,2,Ipomoea batatas,1110.036,24.830,14.483,0.000,False
+g11885,0.825,-79.725,Ecuador,South America,1,Ipomoea batatas,1435.795,28.213,22.812,0.000,False
+g5819,-13.675,-61.175,Bolivia,South America,1,Ipomoea batatas,1874.001,31.751,22.207,0.000,False
+g5820,-13.675,-59.675,Brazil,South America,4,Ipomoea batatas,1983.259,30.196,20.956,0.000,False
+g6347,-12.675,-60.325,Brazil,South America,2,Ipomoea batatas,1926.917,30.028,20.925,0.000,False
+g6343,-12.675,-72.725,Peru,South America,6,Ipomoea batatas,1616.722,29.201,19.905,0.000,False
+g1049,-28.175,-55.625,Brazil,South America,1,Ipomoea batatas,2007.305,26.626,16.693,0.000,False
+g6494,-12.175,-76.575,Peru,South America,3,Ipomoea batatas,98.500,21.532,15.778,0.000,False
+g6442,-12.325,-74.625,Peru,South America,3,Ipomoea batatas,929.580,21.820,14.096,0.000,False
+g11723,0.525,-77.925,Ecuador,South America,1,Ipomoea batatas,733.043,19.525,10.891,0.000,False
+g15868,8.825,-70.475,Venezuela,South America,2,Ipomoea batatas,2709.686,29.150,21.606,0.000,False
+g4151,-16.975,-71.975,Peru,South America,1,Ipomoea batatas,87.703,23.026,17.206,0.000,False
+g4790,-15.825,-58.175,Brazil,South America,4,Ipomoea batatas,1336.644,32.802,22.815,0.000,False
+g13048,4.925,-74.375,Colombia,South America,6,Ipomoea batatas,1654.292,22.228,14.551,0.000,False
+g12184,1.625,-77.125,Colombia,South America,2,Ipomoea batatas,2034.865,24.276,15.566,0.000,False
+g968,-28.625,-56.025,Brazil,South America,2,Ipomoea batatas,1742.152,26.680,16.680,0.000,False
+g12910,4.525,-75.525,Colombia,South America,2,Ipomoea batatas,2390.724,19.305,10.686,0.000,False
+g12907,4.525,-75.725,Colombia,South America,2,Ipomoea batatas,2473.655,27.130,18.675,0.000,False
+g15801,8.775,-75.725,Colombia,South America,2,Ipomoea batatas,1538.470,30.250,22.082,0.000,False
+g15798,8.775,-78.475,Panama,North and Central America,2,Ipomoea batatas,2207.833,26.897,20.784,0.000,False
+g15757,8.725,-78.425,Panama,North and Central America,1,Ipomoea batatas,2254.189,29.719,23.588,0.000,False
+g7010,-10.525,-77.175,Peru,South America,3,Ipomoea batatas,381.134,20.528,12.077,0.000,False
+g7623,-8.725,-77.875,Peru,South America,6,Ipomoea batatas,525.700,21.272,11.301,0.000,False
+g12195,1.675,-76.975,Colombia,South America,8,Ipomoea batatas,1635.889,20.914,12.051,0.000,False
+g4156,-16.975,-65.675,Bolivia,South America,6,Ipomoea batatas,2546.767,26.831,19.328,0.000,False
+g9561,-3.675,-79.925,Ecuador,South America,1,Ipomoea batatas,1501.007,30.259,22.769,0.000,False
+g1121,-27.825,-63.675,Argentina,South America,2,Ipomoea batatas,778.776,29.540,17.655,0.000,False
+g4260,-16.725,-65.575,Bolivia,South America,2,Ipomoea batatas,3320.444,30.995,22.604,0.000,False
+g7719,-8.425,-78.025,Peru,South America,7,Ipomoea batatas,518.080,22.184,12.551,0.000,False
+g4486,-16.325,-67.475,Bolivia,South America,2,Ipomoea batatas,1457.891,22.943,14.356,0.000,False
+g7552,-8.975,-77.825,Peru,South America,2,Ipomoea batatas,538.712,21.782,12.656,0.000,False
+g7551,-8.975,-77.975,Peru,South America,5,Ipomoea batatas,371.692,20.902,11.818,0.000,False
+g12247,1.925,-76.375,Colombia,South America,4,Ipomoea batatas,1692.374,22.131,13.890,0.000,False
+g7522,-9.075,-63.825,Brazil,South America,1,Ipomoea batatas,1899.264,31.703,23.281,0.000,False
+g12186,1.625,-76.925,Colombia,South America,10,Ipomoea batatas,1611.762,18.701,10.027,0.000,False
+g4791,-15.825,-52.675,Brazil,South America,6,Ipomoea batatas,1395.889,32.416,20.970,0.000,False
+g7851,-7.975,-63.675,Brazil,South America,2,Ipomoea batatas,2212.010,31.745,23.043,0.000,False
+g7843,-7.975,-78.625,Peru,South America,4,Ipomoea batatas,652.218,23.033,13.139,0.000,False
+g7790,-8.175,-78.825,Peru,South America,1,Ipomoea batatas,115.134,26.147,19.890,0.000,False
+g4844,-15.725,-58.225,Brazil,South America,2,Ipomoea batatas,1344.397,32.776,22.788,0.000,False
+g8195,-7.075,-76.725,Peru,South America,1,Ipomoea batatas,1347.793,32.372,22.929,0.000,False
+g8164,-7.125,-79.075,Peru,South America,5,Ipomoea batatas,369.759,25.441,17.474,0.000,False
+g4872,-15.675,-58.325,Brazil,South America,6,Ipomoea batatas,1334.630,32.711,22.662,0.000,False
+g4897,-15.625,-67.575,Bolivia,South America,2,Ipomoea batatas,1880.567,26.666,17.971,0.000,False
+g11441,0.075,-78.425,Ecuador,South America,1,Ipomoea batatas,678.060,23.252,15.288,0.000,False
+g4612,-16.125,-72.475,Peru,South America,2,Ipomoea batatas,95.322,24.331,14.526,0.000,False
+g4117,-17.075,-63.125,Bolivia,South America,2,Ipomoea batatas,1232.721,31.166,22.035,0.000,False
+g1885,-24.475,-61.575,Argentina,South America,6,Ipomoea batatas,760.031,30.728,19.118,0.000,False
+g1526,-26.175,-58.825,Argentina,South America,2,Ipomoea batatas,1324.139,29.031,18.577,0.000,False
+g4032,-17.225,-65.675,Bolivia,South America,2,Ipomoea batatas,1117.460,23.077,15.943,0.000,False
+g15547,8.525,-79.975,Panama,North and Central America,1,Ipomoea batatas,2488.326,30.439,24.827,0.000,False
+g15420,8.375,-81.225,Panama,North and Central America,2,Ipomoea batatas,2541.331,29.077,22.344,0.000,False
+g15419,8.375,-82.525,Panama,North and Central America,1,Ipomoea batatas,2734.261,32.706,26.433,0.000,False
+g4051,-17.175,-70.925,Peru,South America,6,Ipomoea batatas,94.543,21.005,12.429,0.000,False
+g4066,-17.175,-65.475,Bolivia,South America,2,Ipomoea batatas,2283.098,26.295,19.508,0.000,False
+g15712,8.675,-71.725,Venezuela,South America,4,Ipomoea batatas,1722.565,33.444,26.133,0.000,False
+g4080,-17.125,-70.825,Peru,South America,5,Ipomoea batatas,99.507,19.256,10.243,0.000,False
+g4116,-17.075,-65.675,Bolivia,South America,2,Ipomoea batatas,2066.215,26.327,18.991,0.000,False
+g1561,-26.025,-58.025,Argentina,South America,2,Ipomoea batatas,1454.836,28.993,18.823,0.000,False
+g11349,-0.075,-77.325,Ecuador,South America,2,Ipomoea batatas,3809.462,29.646,21.353,0.000,False
+g15862,8.825,-78.525,Panama,North and Central America,1,Ipomoea batatas,2359.106,26.169,20.304,0.000,False
+g1832,-24.775,-60.475,Argentina,South America,2,Ipomoea batatas,1024.419,30.492,19.533,0.000,False
+g4654,-16.075,-57.675,Brazil,South America,4,Ipomoea batatas,1337.878,32.958,23.000,0.000,False
+g1643,-25.525,-55.475,Paraguay,South America,1,Ipomoea batatas,1760.892,27.913,17.941,0.000,False
+g4739,-15.925,-52.725,Brazil,South America,2,Ipomoea batatas,1382.777,32.545,21.065,0.000,False
+g18911,10.925,-74.075,Colombia,South America,2,Ipomoea batatas,1474.598,28.723,22.984,0.000,False
+g9515,-3.775,-60.475,Brazil,South America,2,Ipomoea batatas,2545.356,32.308,24.473,0.000,False
+g11901,0.875,-79.175,Ecuador,South America,1,Ipomoea batatas,3071.035,28.997,22.525,0.000,False
+g1195,-27.475,-55.575,Argentina,South America,4,Ipomoea batatas,2202.750,26.352,16.539,0.000,False
+g1696,-25.275,-57.725,Argentina,South America,2,Ipomoea batatas,1392.925,28.710,18.629,0.000,False
+g16810,9.525,-74.825,Colombia,South America,2,Ipomoea batatas,1063.332,31.351,23.166,0.000,False
+g7703,-8.475,-78.075,Peru,South America,9,Ipomoea batatas,471.003,23.097,14.141,0.000,False
+g5962,-13.475,-70.325,Peru,South America,2,Ipomoea batatas,4826.864,28.180,19.928,0.000,False
+g5963,-13.475,-61.225,Brazil,South America,11,Ipomoea batatas,1990.734,31.714,22.041,0.000,False
+g4899,-15.625,-64.075,Bolivia,South America,2,Ipomoea batatas,1609.716,31.772,23.270,0.000,False
+g4927,-15.575,-54.675,Brazil,South America,6,Ipomoea batatas,1672.036,31.140,20.508,0.000,False
+g4951,-15.525,-67.425,Bolivia,South America,4,Ipomoea batatas,1852.190,30.293,21.671,0.000,False
+g4971,-15.475,-67.475,Bolivia,South America,6,Ipomoea batatas,1850.787,30.337,21.737,0.000,False
+g7172,-9.975,-77.975,Peru,South America,3,Ipomoea batatas,69.795,26.479,20.245,0.000,False
+g4972,-15.475,-67.425,Bolivia,South America,6,Ipomoea batatas,1841.218,30.085,21.482,0.000,False
+g4975,-15.475,-53.075,Brazil,South America,3,Ipomoea batatas,1568.164,31.822,20.399,0.000,False
+g11886,0.825,-79.675,Ecuador,South America,1,Ipomoea batatas,1743.499,27.424,21.791,0.000,False
+g17326,9.925,-63.625,Venezuela,South America,2,Ipomoea batatas,768.835,30.834,22.037,0.000,False
+g5380,-14.525,-75.225,Peru,South America,3,Ipomoea batatas,89.160,27.378,16.750,0.000,False
+g1198,-27.475,-54.875,Argentina,South America,2,Ipomoea batatas,2126.388,26.167,16.273,0.000,False
+g7701,-8.475,-78.475,Peru,South America,15,Ipomoea batatas,179.249,25.348,18.815,0.000,False
+g7684,-8.525,-78.075,Peru,South America,17,Ipomoea batatas,445.863,23.394,14.484,0.000,False
+g12175,1.575,-77.275,Colombia,South America,8,Ipomoea batatas,1674.893,24.425,16.110,0.000,False
+g7486,-9.175,-61.725,Brazil,South America,6,Ipomoea batatas,2270.154,31.671,23.453,0.000,False
+g12176,1.575,-77.225,Colombia,South America,2,Ipomoea batatas,1777.371,22.081,13.610,0.000,False
+g12179,1.575,-76.925,Colombia,South America,2,Ipomoea batatas,1599.130,17.862,9.273,0.000,False
+g1231,-27.325,-55.475,Argentina,South America,6,Ipomoea batatas,2195.288,26.984,17.066,0.000,False
+g7480,-9.175,-75.825,Peru,South America,2,Ipomoea batatas,3130.884,28.629,19.651,0.000,False
+g12385,2.425,-75.875,Colombia,South America,4,Ipomoea batatas,1674.599,25.970,17.207,0.000,False
+g12418,2.525,-76.625,Colombia,South America,4,Ipomoea batatas,2559.188,23.309,15.053,0.000,False
+g5396,-14.475,-75.175,Peru,South America,4,Ipomoea batatas,138.079,26.677,16.810,0.000,False
+g7356,-9.475,-64.175,Brazil,South America,2,Ipomoea batatas,1712.029,31.735,23.090,0.000,False
+g9560,-3.675,-80.175,Ecuador,South America,3,Ipomoea batatas,956.724,30.913,23.068,0.000,False
+g12474,2.675,-75.525,Colombia,South America,2,Ipomoea batatas,1685.162,29.750,20.536,0.000,False
+g7470,-9.175,-78.275,Peru,South America,16,Ipomoea batatas,75.018,26.969,20.468,0.000,False
+g12490,2.775,-75.475,Colombia,South America,4,Ipomoea batatas,1574.858,26.940,17.438,0.000,False
+g7469,-9.175,-78.325,Peru,South America,4,Ipomoea batatas,68.088,27.393,21.270,0.000,False
+g12491,2.775,-75.425,Colombia,South America,2,Ipomoea batatas,1558.373,29.120,19.694,0.000,False
+g12505,2.825,-75.425,Colombia,South America,1,Ipomoea batatas,1656.057,27.725,18.200,0.000,False
+g11289,-0.175,-79.325,Ecuador,South America,5,Ipomoea batatas,3633.583,29.430,22.781,0.000,False
+g11288,-0.175,-79.475,Ecuador,South America,3,Ipomoea batatas,3214.498,29.666,22.687,0.000,False
+g11287,-0.175,-79.675,Ecuador,South America,1,Ipomoea batatas,2756.036,29.481,22.498,0.000,False
+g10318,-2.175,-79.675,Ecuador,South America,1,Ipomoea batatas,1379.896,31.746,25.325,0.000,False
+g7432,-9.275,-76.025,Peru,South America,1,Ipomoea batatas,2931.088,28.109,18.962,0.000,False
+g4587,-16.175,-72.475,Peru,South America,2,Ipomoea batatas,77.030,24.388,14.636,0.000,False
+g4747,-15.875,-72.575,Peru,South America,4,Ipomoea batatas,140.341,22.002,11.815,0.000,False

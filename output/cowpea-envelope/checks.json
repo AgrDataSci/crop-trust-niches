@@ -1,0 +1,20 @@
+{
+  "second_request": {
+    "cells": 60,
+    "max_abs_difference": {
+      "rain_mm_year": 4.9986308795269e-05,
+      "tmax_c": 5.000000000165983e-05,
+      "tmin_c": 4.9999999998107114e-05
+    }
+  },
+  "tables": "consistent",
+  "neighbours": {
+    "cells_compared": 4278,
+    "sd_of_difference": {
+      "tmax_c": 0.5,
+      "tmin_c": 0.58
+    },
+    "cells_unlike_neighbours": 8,
+    "all_unlike_cells_confirmed_by_second_request": false
+  }
+}

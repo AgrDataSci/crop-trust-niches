@@ -1,0 +1,51 @@
+order,database_id,source_db,lat,lon,country,region,role,rain_mm_year,tmax_c,tmin_c,tmean_c,season_rain_mm,mahalanobis,others_in_cell,cell_id
+1,GNS_15157,genesys,35.98,67.71,Afghanistan,South Asia,faces a gap (13 production cells),390.23,13.99,2.74,8.37,296.96,2.26,19,g48674
+2,ICC_7385,icrisat,33.37,48.60,Iran,South Asia,faces a gap (11 production cells),597.33,25.19,11.63,18.41,406.19,1.96,0,g46109
+3,WWS_101319,WIEWS,31.88,71.08,Pakistan,South Asia,faces a gap (11 production cells),418.32,31.95,20.63,26.29,255.47,1.34,3,g44901
+4,GNS_7684,genesys,34.62,46.73,Iran,South Asia,faces a gap (9 production cells),564.23,23.93,9.68,16.80,353.80,2.51,8,g47186
+5,GNS_28418,genesys,32.52,75.11,India,South Asia,faces a gap (7 production cells),1598.82,29.11,17.85,23.48,1162.04,1.84,1,g45462
+6,ICC_5376,icrisat,14.50,78.82,India,South Asia,faces a gap (5 production cells),817.61,36.36,26.26,31.31,505.87,1.99,2,g25152
+7,GNS_24710,genesys,14.41,79.11,India,South Asia,faces a gap (4 production cells),940.07,35.98,26.46,31.22,531.29,2.11,1,g24932
+8,GNS_15058,genesys,18.81,82.71,India,South Asia,faces a gap (2 production cells),1892.16,29.38,20.09,24.73,1522.30,1.90,3,g30378
+9,GNS_28051,genesys,11.71,37.45,Ethiopia,East Africa,faces a gap (2 production cells),2326.07,27.48,18.83,23.16,2007.10,2.26,1,g20244
+10,GNS_30048,genesys,24.86,73.38,India,South Asia,faces a gap (1 production cells),819.37,28.75,18.12,23.44,774.42,0.61,1,g38303
+11,GNS_9859,genesys,35.37,36.40,Syria,West Asia,centre of the envelope,632.76,25.91,14.77,20.34,471.49,0.15,3,g48057
+12,WWS_103328,WIEWS,40.03,20.27,Albania,Europe,edge of the envelope,2008.14,18.12,7.53,12.82,1146.40,2.75,3,g53508
+13,GNS_24092,genesys,18.60,94.25,Myanmar,Southeast Asia,edge of the envelope,4907.32,31.76,24.36,28.06,4300.82,3.62,4,g30175
+14,WWS_128635,WIEWS,40.14,15.83,Italy,Europe,edge of the envelope,1049.97,12.13,3.34,7.74,493.30,2.86,3,g53632
+15,GNS_11728,genesys,38.77,48.78,Azerbaijan,West Asia,edge of the envelope,1357.11,20.64,15.46,18.05,804.10,3.92,13,g52247
+16,GNS_11268,genesys,37.92,71.30,Afghanistan,South Asia,edge of the envelope,263.37,18.11,9.47,13.79,159.19,2.98,6,g51350
+17,GNS_15201,genesys,34.37,70.34,Afghanistan,South Asia,inside the envelope,255.65,25.63,15.56,20.59,160.00,2.10,4,g46938
+18,GNS_29556,genesys,20.61,72.92,India,South Asia,edge of the envelope,2177.15,33.51,27.47,30.49,2099.64,3.71,5,g33299
+19,WWS_118792,WIEWS,40.69,15.50,Italy,Europe,inside the envelope,786.30,17.24,8.22,12.73,347.89,1.95,3,g54238
+20,GNS_13559,genesys,27.02,67.67,Pakistan,South Asia,edge of the envelope,253.36,35.59,22.89,29.24,199.44,2.41,4,g40403
+21,ICC_3021,icrisat,31.71,76.94,India,South Asia,edge of the envelope,2059.92,24.35,12.38,18.37,1614.41,2.77,8,g44798
+22,WWS_25057,WIEWS,39.33,-9.17,Portugal,Europe,edge of the envelope,673.83,19.45,13.79,16.62,356.65,3.93,1,g52721
+23,GNS_29668,genesys,25.80,82.03,India,South Asia,inside the envelope,1107.74,32.60,21.81,27.20,967.48,1.41,0,g39245
+24,GNS_17019,genesys,17.92,73.66,India,South Asia,edge of the envelope,4318.74,27.28,17.53,22.40,3989.47,3.28,5,g29296
+25,ICC_7918,icrisat,34.83,33.40,Cyprus,West Asia,edge of the envelope,488.85,25.39,20.12,22.76,343.26,4.55,4,g47401
+26,WWS_125065,WIEWS,9.97,38.98,Ethiopia,East Africa,inside the envelope,1153.78,26.48,13.76,20.12,883.27,2.11,3,g17402
+27,GNS_10110,genesys,39.78,30.52,Turkey,West Asia,inside the envelope,453.52,19.20,6.67,12.93,200.02,1.74,25,g53198
+28,GNS_8478,genesys,34.33,62.55,Afghanistan,South Asia,inside the envelope,275.56,24.12,10.11,17.12,214.63,2.15,4,g46864
+29,GNS_29806,genesys,34.37,64.49,Afghanistan,South Asia,edge of the envelope,260.03,17.85,3.97,10.91,184.13,2.62,6,g46923
+30,WWS_125409,WIEWS,12.07,39.07,Ethiopia,East Africa,inside the envelope,977.88,22.27,10.35,16.31,708.07,1.65,3,g20778
+31,GNS_36163,genesys,45.23,13.91,Croatia,Europe,edge of the envelope,1324.31,17.08,10.90,13.99,556.66,3.43,3,g56949
+32,ICC_7865,icrisat,35.47,44.43,Iraq,West Asia,inside the envelope,397.94,28.90,16.45,22.67,255.47,1.14,4,g48148
+33,GNS_28012,genesys,12.22,37.22,Ethiopia,East Africa,edge of the envelope,1184.03,27.79,22.74,25.26,959.45,4.13,8,g21013
+34,GNS_12710,genesys,35.18,35.96,Syria,West Asia,edge of the envelope,981.48,24.30,18.07,21.18,713.58,3.25,11,g47846
+35,WWS_100570,WIEWS,17.35,95.12,Myanmar,Southeast Asia,edge of the envelope,2531.35,32.43,23.04,27.73,2013.25,2.46,3,g28769
+36,WWS_101081,WIEWS,28.97,69.20,Pakistan,South Asia,inside the envelope,255.38,31.26,19.55,25.40,173.80,1.90,3,g42179
+37,GNS_30342,genesys,15.13,76.38,India,South Asia,inside the envelope,656.54,32.56,22.80,27.68,378.42,1.59,9,g26124
+38,GNS_9793,genesys,35.27,-6.10,Morocco,North Africa,edge of the envelope,412.99,23.33,15.14,19.23,230.50,2.53,8,g47932
+39,GNS_11830,genesys,39.73,45.48,Armenia,West Asia,inside the envelope,579.05,15.68,4.93,10.31,307.30,1.89,4,g53144
+40,WWS_100623,WIEWS,28.02,85.66,Nepal,South Asia,edge of the envelope,2965.30,19.22,9.95,14.58,2600.79,3.02,7,g41394
+41,GNS_24706,genesys,14.85,77.86,India,South Asia,inside the envelope,528.83,35.45,25.36,30.41,343.00,2.07,2,g25722
+42,WWS_103326,WIEWS,39.67,20.58,Greece,Europe,edge of the envelope,1594.42,20.95,9.75,15.35,960.07,2.24,3,g53081
+43,WWS_123039,WIEWS,11.10,79.66,India,South Asia,edge of the envelope,1462.53,34.41,29.21,31.81,971.24,4.36,3,g19314
+44,GNS_11878,genesys,40.68,46.33,Azerbaijan,West Asia,inside the envelope,488.74,19.52,10.87,15.19,243.45,2.14,4,g54257
+45,GNS_25191,genesys,21.42,69.83,India,South Asia,edge of the envelope,901.06,31.88,26.17,29.03,867.76,4.04,1,g34500
+46,GNS_33141,genesys,36.25,-5.97,Spain,Europe,edge of the envelope,606.83,22.56,17.14,19.85,350.28,4.17,1,g49063
+47,GNS_10462,genesys,34.20,67.17,Afghanistan,South Asia,edge of the envelope,257.06,14.23,1.36,7.80,184.99,2.70,1,g46750
+48,GNS_30655,genesys,21.47,83.98,India,South Asia,inside the envelope,1659.32,33.39,23.83,28.61,1441.22,2.00,11,g34551
+49,GNS_38490,genesys,41.81,20.43,Albania,Europe,inside the envelope,1198.78,16.83,6.92,11.88,572.29,2.10,0,g55424
+50,GNS_11826,genesys,38.47,71.57,Tajikistan,Central Asia,edge of the envelope,375.68,15.55,6.46,11.01,207.76,2.52,4,g51933

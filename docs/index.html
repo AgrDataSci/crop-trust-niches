@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crop collection climate envelopes</title>
+<meta name="claude:search" content="Overview page of climate envelope and collection gap analyses for eleven crops held in genebanks. It shows a table comparing the crops, a chart of gap shares, methods, checks and limits, with links to one page per crop. A plain scientific results site with a green accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<nav class="crops" aria-label="Crops"><a class="home here" href="index.html">All crops</a><a href="african-rice.html">African rice</a><a href="chickpea.html">Chickpea</a><a href="common-bean.html">Common bean</a><a href="cowpea.html">Cowpea</a><a href="maize.html">Maize</a><a href="pigeonpea.html">Pigeonpea</a><a href="potato.html">Potato</a><a href="rice.html">Rice</a><a href="sorghum.html">Sorghum</a><a href="sweet-potato.html">Sweet potato</a><a href="wheat.html">Wheat</a></nav>
+<header><section>
+  <div class="kicker">Collection gap analysis, December 2026</div>
+  <h1>Do genebank collections cover the climates where crops are grown?</h1>
+  <p class="lede">For 3 of 10 crops fewer than 5% of production cells lack a close climate match among landrace collection sites. The share runs from 1.8% for pigeonpea to 44.3% for potato.</p>
+  <p class="byline">Prepared by Kauê de Sousa with Claude, on the data of the 2024 study for the Global Crop Diversity Trust by Julian Ramirez-Villegas, Kauê de Sousa and Hannes Gaisberger. The approach follows the blog post by Guarino (2026), <a href="https://agro.biodiver.se/2026/12/probing-the-climatic-envelope-of-cowpea/">Probing the climatic envelope of cowpea</a>, and extends it to production areas, wild relatives and 11 crops. Climate values read on 2026-12-17.</p>
+</section></header>
+<section aria-label="Summary"><div class="tiles">
+  <div class="tile"><b>11</b><span>crops, 10 of them with production areas in MapSPAM</span></div>
+  <div class="tile"><b>123,505</b><span>landrace accessions with usable coordinates and climate</span></div>
+  <div class="tile"><b>58,007</b><span>grid cells of about 5 km with ten years of daily rainfall and temperature</span></div>
+  <div class="tile alert"><b>44%</b><span>of potato production cells are climate gaps, the highest share</span></div>
+</div></section>
+<section>
+  <h2>The crops side by side</h2>
+  <p>A production cell is a gap when no landrace collection site has nearly the same yearly rainfall, day temperature and night temperature. Each crop has its own page with maps, the gap countries and a shortlist of 50 accessions.</p>
+  <div class="tablewrap"><table><thead><tr><th>Crop</th><th class=num>Landrace accessions</th><th class=num>Landrace cells</th><th class=num>Gap cells</th><th>Gap share</th><th class=num>Rainy season</th><th>Most gaps in</th><th class=num>Match within 100 km</th><th class=num>Wild cells beyond landraces</th></tr></thead><tbody><tr><td><a href="pigeonpea.html">Pigeonpea</a></td><td class=num>2,560</td><td class=num>1,216</td><td class=num>35 of 1,978</td><td><span class=bar style="width:3px"></span>1.8%</td><td class=num>3.0%</td><td>India</td><td class=num>70%</td><td class=num>38%</td></tr><tr><td><a href="cowpea.html">Cowpea</a></td><td class=num>7,515</td><td class=num>3,122</td><td class=num>37 of 1,998</td><td><span class=bar style="width:3px"></span>1.9%</td><td class=num>5.5%</td><td>Niger</td><td class=num>83%</td><td class=num>22%</td></tr><tr><td><a href="chickpea.html">Chickpea</a></td><td class=num>21,367</td><td class=num>3,806</td><td class=num>65 of 2,000</td><td><span class=bar style="width:5px"></span>3.2%</td><td class=num>2.9%</td><td>India</td><td class=num>82%</td><td class=num>8%</td></tr><tr><td><a href="wheat.html">Wheat</a></td><td class=num>27,683</td><td class=num>9,538</td><td class=num>179 of 1,979</td><td><span class=bar style="width:14px"></span>9.0%</td><td class=num>13.9%</td><td>United States of America</td><td class=num>41%</td><td class=num>4%</td></tr><tr><td><a href="sorghum.html">Sorghum</a></td><td class=num>13,908</td><td class=num>4,992</td><td class=num>252 of 1,992</td><td><span class=bar style="width:20px"></span>12.7%</td><td class=num>10.8%</td><td>United States of America</td><td class=num>62%</td><td class=num>24%</td></tr><tr><td><a href="sweet-potato.html">Sweet potato</a></td><td class=num>2,610</td><td class=num>988</td><td class=num>270 of 1,912</td><td><span class=bar style="width:23px"></span>14.1%</td><td class=num>3.8%</td><td>China</td><td class=num>0%</td><td class=num>6%</td></tr><tr><td><a href="maize.html">Maize</a></td><td class=num>17,487</td><td class=num>6,878</td><td class=num>311 of 1,963</td><td><span class=bar style="width:25px"></span>15.8%</td><td class=num>6.1%</td><td>China</td><td class=num>27%</td><td class=num>1%</td></tr><tr><td><a href="rice.html">Rice</a></td><td class=num>17,057</td><td class=num>3,289</td><td class=num>331 of 1,906</td><td><span class=bar style="width:28px"></span>17.4%</td><td class=num>9.9%</td><td>China</td><td class=num>35%</td><td class=num>19%</td></tr><tr><td><a href="common-bean.html">Common bean</a></td><td class=num>8,704</td><td class=num>2,834</td><td class=num>426 of 1,966</td><td><span class=bar style="width:35px"></span>21.7%</td><td class=num>26.4%</td><td>India</td><td class=num>7%</td><td class=num>7%</td></tr><tr><td><a href="potato.html">Potato</a></td><td class=num>3,318</td><td class=num>1,096</td><td class=num>878 of 1,981</td><td><span class=bar style="width:71px"></span>44.3%</td><td class=num>43.4%</td><td>China</td><td class=num>6%</td><td class=num>15%</td></tr><tr><td><a href="african-rice.html">African rice</a></td><td class=num>1,296</td><td class=num>426</td><td colspan=5>no production layer in MapSPAM</td><td class=num>17%</td></tr></tbody></table></div>
+  <figure><img src="figures/overview-gaps.png" alt="Dot plot of the share of production cells that are climate gaps for each crop, ordered from the lowest to the highest, with 95 percent bootstrap intervals for yearly climate and open diamonds for rainy-season climate." loading="lazy"><figcaption>Figure 1. Share of production cells without a close climate match among landrace sites. Dots use yearly climate, with 95% bootstrap intervals. Open diamonds use the climate of the wettest four months.</figcaption></figure>
+  <p>The share is low where production still sits close to the places where landraces were collected, and high where much of today's production lies far from them. Most gaps are in India for pigeonpea, chickpea and common bean, Niger for cowpea, United States of America for wheat and sorghum, China for sweet potato, maize, rice and potato.</p>
+  <p>The shares are comparable in method, not in meaning. The threshold is the spacing inside each collection, so a dense collection sets a stricter bar than a sparse one. A low share says the production climates are well sampled. It says nothing about traits, and climate similarity is a screen that trials must confirm.</p>
+</section>
+<section>
+  <h2>How it was done</h2>
+  <ol>
+    <li>Landrace records come from the compilation of Ramirez-Villegas et al. (2022) and wild relative records from Castañeda-Álvarez et al. (2016), as stored in the repository of the 2024 study. Coordinates shared by 10 or more landrace accessions were dropped as place centroids, the rule used by Guarino (2026).</li>
+    <li>Wild relatives are the closest genepool level the file holds for the crop, the primary genepool for nine crops and the secondary for pigeonpea and sweet potato. Cultivated <i>Oryza glaberrima</i> was left out of the wild sets of both rice crops.</li>
+    <li>Production cells are the 2,000 MapSPAM 2010 pixels per crop with 500 ha or more, all production systems. MapSPAM has no layer for African rice.</li>
+    <li>Every record was assigned to a cell of 0.05°. Each cell takes its 2014 to 2023 mean of daily CHIRPS v3 rainfall and CHIRTS-ERA5 maximum and minimum temperature, the window and sources of Guarino (2026). The data were read with the environment data layer of <a href="https://github.com/AgrDataSci/maniva">maniva</a>.</li>
+    <li>Rainfall (log scale), day temperature and night temperature were standardised with the landrace cells of each crop. A production cell is a gap when its nearest landrace cell is farther than the 95th percentile of nearest-neighbour distances among the landrace cells.</li>
+    <li>The rainy season is the wettest window of 4 consecutive months in the monthly means of each cell. The gap analysis was repeated with rainfall and temperature of that window.</li>
+    <li>The shortlist takes the collection sites nearest to the gaps, then the centre of the envelope, then adds the site farthest in climate from those already chosen until 50 are reached.</li>
+  </ol>
+</section>
+<section>
+  <h2>How far to trust it</h2>
+  <ul>
+    <li>59,514 cells were read from the stores. 58,007 are usable. 1,433 were set aside as water or coast (day-night range under 5 °C) and 74 lack values, most of them north of 60°N, where CHIRPS ends.</li>
+    <li>Two routes gave one answer. 4,944 cowpea cells were fetched earlier through the environment-data server of maniva and again here straight from the stores. The largest difference is 0.037% of yearly rainfall and 0.0005 °C.</li>
+    <li>Counts on every page are read from the result tables, and the tables were checked against each other.</li>
+  </ul>
+  <h3>Limits</h3>
+  <ul>
+    <li>The rainy season is a rainfall window, not a crop calendar. It misses irrigated crops and crops grown on stored moisture or in the cool season, such as chickpea and much of the wheat and potato area. Crop calendars are the next step.</li>
+    <li>CHIRTS-ERA5 is an experimental product and may run warm at some highland sites. CHIRPS ends at 60° of latitude.</li>
+    <li>The window 2014 to 2023 is the recent climate. It is not the climate at collection and not a projection.</li>
+    <li>MapSPAM describes the year 2010 and 2,000 pixels per crop. Small production areas can be missing from the sample.</li>
+    <li>Coordinates in the source compilations carry errors. Isolated accessions are listed per crop for a check and were kept out of the shortlists.</li>
+    <li>Shortlist identifiers come from the source compilation and are not accession numbers.</li>
+  </ul>
+</section>
+<section>
+  <h2>A note on the 2024 production sample</h2>
+  <p>The production sample stored with the 2024 study (<code>data/spam-production-areas-sampled-points.csv</code>) fits the rainfed high-input layer of MapSPAM, not all production systems. For cowpea it holds almost no pixel in Nigeria (Mozambique 305, Niger 218, Burkina Faso 212 of the 992 cells drawn). This analysis uses the all-systems pixels in <code>data/spam-crop-presence.csv</code> for every crop. The envelopes of production areas in the 2024 study would benefit from a rerun with the all-systems layer.</p>
+</section>
+<section>
+  <h2>Data and code</h2>
+  <p>Everything is in <a href="https://github.com/AgrDataSci/crop-trust-niches">AgrDataSci/crop-trust-niches</a>. The result tables are in <code>output/crop-envelopes</code>, the scripts in <code>script/crop-envelopes</code> and the climate of every cell in <code>data/environment/all-crops</code>. The pages are rebuilt from the result tables by <code>06-build-site.py</code>.</p>
+  <p>Generated with AI through <a href="https://doi.org/10.5281/zenodo.24011051">maniva</a>, an open commons for agricultural research, and its <a href="https://doi.org/10.5281/zenodo.25092615">environment data layer</a>. Rainfall from CHIRPS v3 (Funk et al. 2026, <a href="https://doi.org/10.15780/G2JQ0P">doi 10.15780/G2JQ0P</a>). Temperature from <a href="https://huggingface.co/datasets/CGIAR-CDH/chirts-era5-daily">CHIRTS-ERA5</a>. Guarino L (2026), <a href="https://agro.biodiver.se/2026/12/probing-the-climatic-envelope-of-cowpea/">Probing the climatic envelope of cowpea</a>, Agricultural Biodiversity Weblog. Landraces from Ramirez-Villegas et al. (2022, <a href="https://doi.org/10.1038/s41477-022-01144-8">Nature Plants</a>). Wild relatives from Castañeda-Álvarez et al. (2016, Nature Plants). Production areas from MapSPAM 2010 v2.0 (<a href="https://doi.org/10.7910/DVN/PRFF8V">IFPRI 2019</a>).</p>
+</section>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,1217 @@
+id,lat,lon,country,region,n_wild,taxa,rain_mm_year,tmax_c,tmin_c,d_landrace,beyond_landraces
+g43130,30.025,35.625,Jordan,West Asia,6,Triticum turgidum subsp. dicoccoides; Triticum urartu,92.786,23.078,11.570,0.497,True
+g57647,47.275,9.925,Austria,Europe,14,Triticum monococcum,1961.159,8.466,-0.404,0.354,True
+g11994,1.025,38.025,Kenya,East Africa,2,Triticum monococcum,512.530,34.727,23.914,0.284,True
+g57545,47.025,11.025,Austria,Europe,1,Triticum monococcum,963.093,4.444,-4.219,0.267,True
+g43647,30.525,50.025,Iran,South Asia,3,Triticum monococcum subsp. aegilopoides,291.941,33.856,19.725,0.262,True
+g45875,33.025,35.125,Israel,West Asia,3,Triticum turgidum subsp. dicoccoides,677.557,26.482,20.397,0.233,True
+g41985,28.725,60.975,Iran,South Asia,2,Triticum timopheevii subsp. armeniacum,107.649,26.317,14.032,0.232,True
+g929,-28.975,26.025,South Africa,Southern Africa,1,Triticum monococcum,536.723,26.123,9.956,0.232,True
+g59420,57.525,18.525,Sweden,Europe,5,Triticum monococcum,541.920,11.857,5.438,0.228,True
+g48152,35.475,45.775,Iraq,West Asia,17,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,1088.389,24.910,10.941,0.218,True
+g45798,32.925,35.175,Israel,West Asia,10,Triticum turgidum subsp. dicoccoides,660.231,26.471,18.708,0.208,True
+g47351,34.775,46.925,Iran,South Asia,5,Triticum turgidum subsp. dicoccoides; Triticum urartu,608.973,23.520,9.069,0.206,True
+g45384,32.475,52.175,Iran,South Asia,1,Triticum monococcum subsp. aegilopoides,114.500,27.182,12.463,0.204,True
+g44703,31.625,34.675,Israel,West Asia,152,Triticum turgidum subsp. dicoccoides,476.417,26.722,19.533,0.189,True
+g56909,45.025,35.275,Russia,Europe,1,Triticum monococcum subsp. aegilopoides,571.618,16.640,11.169,0.189,True
+g45718,32.825,35.025,Israel,West Asia,10,Triticum turgidum subsp. dicoccoides,614.139,26.732,21.482,0.188,True
+g56768,44.525,33.575,Russia,Europe,2,Triticum monococcum subsp. aegilopoides,598.614,16.317,11.177,0.188,True
+g45438,32.525,48.875,Iran,South Asia,43,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum urartu,608.431,30.458,16.739,0.183,True
+g43822,30.675,51.525,Iran,South Asia,4,Triticum monococcum subsp. aegilopoides,790.365,25.273,10.569,0.182,True
+g58730,51.525,-3.175,United Kingdom,Europe,1,Triticum monococcum,1161.856,18.485,12.825,0.177,True
+g45660,32.775,35.075,Israel,West Asia,7,Triticum turgidum subsp. dicoccoides,599.872,26.871,20.398,0.165,True
+g45518,32.625,35.025,Israel,West Asia,3,Triticum turgidum subsp. dicoccoides,648.897,25.871,18.154,0.163,True
+g45522,32.625,35.575,Jordan,West Asia,6,Triticum turgidum subsp. dicoccoides,405.937,31.222,19.472,0.160,True
+g44147,31.025,-5.425,Morocco,North Africa,2,Triticum monococcum,264.918,29.253,17.943,0.157,True
+g42361,29.175,-10.125,Morocco,North Africa,1,Triticum monococcum,102.370,27.435,18.856,0.156,True
+g45486,32.575,34.925,Israel,West Asia,6,Triticum turgidum subsp. dicoccoides,613.806,26.471,19.244,0.156,True
+g44670,31.575,34.725,Israel,West Asia,4,Triticum turgidum subsp. dicoccoides,433.150,26.849,18.944,0.155,True
+g59429,57.975,38.375,Russia,Europe,1,Triticum monococcum,812.239,8.962,1.925,0.153,True
+g49984,36.925,43.175,Iraq,West Asia,2,Triticum timopheevii subsp. armeniacum,859.234,23.826,11.030,0.151,True
+g45664,32.775,35.625,Israel,West Asia,6,Triticum turgidum subsp. dicoccoides,462.638,31.035,19.179,0.151,True
+g48373,35.675,45.625,Iraq,West Asia,4,Triticum monococcum subsp. aegilopoides,998.064,24.192,10.667,0.150,True
+g50267,37.125,43.475,Iraq,West Asia,7,Triticum monococcum; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,1021.122,20.550,7.598,0.150,True
+g49983,36.925,43.125,Iraq,West Asia,1,Triticum timopheevii,826.354,23.875,11.125,0.149,True
+g48216,35.525,46.175,Iran,South Asia,1,Triticum monococcum subsp. aegilopoides,937.013,22.623,8.766,0.148,True
+g48372,35.675,45.525,Iraq,West Asia,8,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,956.154,24.543,11.071,0.146,True
+g48215,35.525,46.125,Iran,South Asia,5,Triticum monococcum subsp. aegilopoides; Triticum urartu,996.884,22.881,8.904,0.144,True
+g45610,32.725,35.125,Israel,West Asia,11,Triticum turgidum subsp. dicoccoides,579.084,26.271,18.392,0.142,True
+g48316,35.625,45.625,Iraq,West Asia,13,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,985.921,24.276,10.668,0.141,True
+g43643,30.525,34.925,Israel,West Asia,1,Triticum turgidum subsp. dicoccoides,108.089,27.561,16.195,0.140,True
+g45926,33.075,35.225,Israel,West Asia,107,Triticum turgidum subsp. dicoccoides,834.780,24.296,17.257,0.140,True
+g44080,30.975,49.925,Iran,South Asia,6,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum,372.260,31.711,18.959,0.139,True
+g45759,32.875,35.625,Israel,West Asia,62,Triticum turgidum subsp. dicoccoides,508.911,30.885,19.122,0.139,True
+g48217,35.525,46.275,Iran,South Asia,1,Triticum monococcum subsp. aegilopoides,785.355,22.251,8.637,0.138,True
+g45179,32.225,34.975,Israel,West Asia,4,Triticum turgidum subsp. dicoccoides,637.858,27.042,17.597,0.138,True
+g45757,32.875,35.525,Israel,West Asia,49,Triticum turgidum subsp. dicoccoides,560.730,29.075,17.553,0.138,True
+g48315,35.625,45.575,Iraq,West Asia,6,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,963.301,24.604,11.024,0.137,True
+g484,-33.325,-70.675,Chile,South America,1,Triticum monococcum,201.487,22.392,10.772,0.136,True
+g50038,36.975,43.175,Iraq,West Asia,190,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,903.197,23.301,10.489,0.135,True
+g50268,37.125,43.625,Iraq,West Asia,5,Triticum monococcum; Triticum timopheevii; Triticum turgidum subsp. dicoccoides,988.324,21.269,8.379,0.134,True
+g44779,31.725,35.075,Israel,West Asia,2,Triticum turgidum subsp. dicoccoides,558.290,25.546,15.501,0.133,True
+g50011,36.975,28.275,Turkey,West Asia,1,Triticum monococcum,1184.892,24.968,17.162,0.133,True
+g45609,32.725,35.025,Israel,West Asia,17,Triticum turgidum subsp. dicoccoides,620.559,24.248,18.233,0.132,False
+g50265,37.125,43.275,Iraq,West Asia,5,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum,981.801,20.921,7.936,0.130,False
+g45487,32.575,35.025,Israel,West Asia,36,Triticum turgidum subsp. dicoccoides,672.209,26.221,17.651,0.128,False
+g50266,37.125,43.375,Iraq,West Asia,1,Triticum timopheevii,982.811,20.924,7.957,0.127,False
+g44457,31.325,54.825,Iran,South Asia,8,Triticum monococcum subsp. aegilopoides,104.749,28.402,14.621,0.126,False
+g56110,43.025,20.025,Montenegro,Europe,8,Triticum monococcum,1417.392,15.223,4.755,0.125,False
+g45488,32.575,35.075,Israel,West Asia,5,Triticum turgidum subsp. dicoccoides,673.220,25.975,16.866,0.124,False
+g45661,32.775,35.325,Israel,West Asia,8,Triticum turgidum subsp. dicoccoides,607.541,26.122,15.702,0.124,False
+g53549,40.025,45.025,Armenia,West Asia,35,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum urartu,490.784,14.480,5.237,0.124,False
+g47519,34.925,47.825,Iran,South Asia,1,Triticum monococcum subsp. aegilopoides,518.064,22.461,8.979,0.123,False
+g46300,33.625,37.525,Syria,West Asia,2,Triticum urartu,127.235,25.803,12.974,0.123,False
+g49738,36.775,-119.425,United States of America,North and Central America,1,Triticum monococcum,430.468,27.048,13.246,0.123,False
+g50039,36.975,43.225,Iraq,West Asia,61,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,976.711,23.010,10.163,0.123,False
+g47410,34.825,47.175,Iran,South Asia,12,Triticum monococcum subsp. aegilopoides,617.643,23.040,9.186,0.122,False
+g52998,39.575,22.625,Greece,Europe,2,Triticum monococcum subsp. aegilopoides,500.485,22.792,12.950,0.122,False
+g49242,36.375,44.225,Iraq,West Asia,375,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum urartu,977.916,25.091,12.561,0.121,False
+g56563,44.025,-119.975,United States of America,North and Central America,2,Triticum monococcum,304.341,15.975,2.727,0.120,False
+g52370,38.925,40.225,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,833.829,17.983,5.550,0.119,False
+g51170,37.775,42.825,Turkey,West Asia,2,Triticum urartu,837.796,16.471,4.357,0.117,False
+g49916,36.875,43.125,Iraq,West Asia,2,Triticum timopheevii subsp. armeniacum,821.754,24.036,11.312,0.117,False
+g49311,36.425,44.225,Iraq,West Asia,1,Triticum monococcum subsp. aegilopoides,936.541,24.976,12.455,0.117,False
+g47006,34.475,46.725,Iran,South Asia,2,Triticum urartu,544.860,24.437,10.305,0.116,False
+g52933,39.525,20.775,Greece,Europe,1,Triticum monococcum subsp. aegilopoides,1213.831,17.847,6.199,0.114,False
+g49231,36.375,41.775,Iraq,West Asia,24,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,454.459,24.791,14.317,0.114,False
+g45722,32.825,35.525,Israel,West Asia,10,Triticum turgidum subsp. dicoccoides,525.316,30.016,18.472,0.111,False
+g58623,50.975,11.025,Germany,Europe,2,Triticum monococcum,499.320,15.261,7.277,0.111,False
+g45805,32.925,35.625,Israel,West Asia,75,Triticum turgidum subsp. dicoccoides,562.996,28.884,17.168,0.111,False
+g55629,42.075,42.525,Georgia,West Asia,1,Triticum monococcum,1680.381,20.241,10.963,0.110,False
+g54110,40.525,45.025,Armenia,West Asia,19,Triticum monococcum; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,616.838,14.088,6.417,0.109,False
+g51914,38.475,40.625,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,802.975,20.675,8.618,0.109,False
+g50269,37.125,43.775,Iraq,West Asia,5,Triticum monococcum; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,933.889,20.824,7.971,0.108,False
+g58902,52.375,-1.175,United Kingdom,Europe,2,Triticum monococcum,722.894,20.018,13.043,0.107,False
+g44398,31.275,54.875,Iran,South Asia,3,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum,94.735,28.365,14.495,0.107,False
+g49982,36.925,43.025,Iraq,West Asia,62,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,747.933,24.428,11.771,0.107,False
+g48114,35.425,45.375,Iraq,West Asia,2,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,794.220,26.255,12.643,0.107,False
+g45229,32.275,35.025,Palestine,West Asia,1,Triticum turgidum subsp. dicoccoides,695.403,27.220,17.242,0.106,False
+g52071,38.625,34.725,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,445.699,17.908,4.943,0.106,False
+g49243,36.375,44.275,Iraq,West Asia,6,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,1028.276,24.848,12.354,0.106,False
+g48314,35.625,45.525,Iraq,West Asia,2,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,920.699,24.758,11.203,0.105,False
+g52600,39.175,41.475,Turkey,West Asia,4,Triticum monococcum subsp. aegilopoides,709.001,16.893,4.594,0.105,False
+g54604,41.025,39.425,Turkey,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides,826.280,19.483,14.129,0.105,False
+g50126,37.025,43.225,Iraq,West Asia,84,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,964.880,22.887,10.012,0.104,False
+g48218,35.525,46.625,Iran,South Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,546.717,21.406,8.381,0.104,False
+g44811,31.775,34.725,Israel,West Asia,2,Triticum turgidum subsp. dicoccoides,560.243,26.870,19.746,0.102,False
+g50550,37.325,42.925,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,966.333,19.391,6.456,0.099,False
+g57533,47.025,-119.975,United States of America,North and Central America,3,Triticum monococcum,206.770,18.013,6.632,0.099,False
+g59202,54.125,79.225,Russia,Europe,1,Triticum turgidum subsp. paleocolchicum,411.653,8.326,-1.873,0.099,False
+g55875,42.525,27.475,Bulgaria,Europe,10,Triticum monococcum subsp. aegilopoides,707.432,19.056,12.088,0.098,False
+g48559,35.875,45.125,Iraq,West Asia,8,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,830.989,24.593,11.259,0.098,False
+g56926,45.125,10.825,Italy,Europe,2,Triticum monococcum,699.220,19.585,11.065,0.097,False
+g44754,31.675,35.025,Israel,West Asia,2,Triticum turgidum subsp. dicoccoides,538.672,26.497,16.547,0.097,False
+g48059,35.375,45.375,Iraq,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,774.854,26.477,12.944,0.097,False
+g45015,32.025,34.875,Israel,West Asia,32,Triticum turgidum subsp. dicoccoides,573.166,27.260,19.185,0.096,False
+g45572,32.675,35.375,Israel,West Asia,12,Triticum turgidum subsp. dicoccoides,561.763,26.863,15.845,0.095,False
+g48856,36.125,40.775,Syria,West Asia,2,Triticum monococcum; Triticum urartu,309.786,27.593,15.920,0.095,False
+g56769,44.525,33.625,Russia,Europe,2,Triticum monococcum subsp. aegilopoides,630.938,16.307,10.429,0.094,False
+g45995,33.225,35.575,Israel,West Asia,5,Triticum turgidum subsp. dicoccoides,640.184,25.457,14.873,0.094,False
+g53674,40.125,44.775,Armenia,West Asia,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides,520.554,16.209,6.142,0.094,False
+g47225,34.675,-5.275,Morocco,North Africa,1,Triticum monococcum,839.792,26.735,14.773,0.094,False
+g56598,44.075,5.375,France,Europe,1,Triticum monococcum,969.296,15.042,4.716,0.094,False
+g54185,40.625,20.125,Albania,Europe,1,Triticum monococcum,1429.149,17.525,6.719,0.093,False
+g45580,32.675,36.825,Syria,West Asia,9,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,260.171,22.811,10.341,0.093,False
+g45519,32.625,35.075,Israel,West Asia,2,Triticum turgidum subsp. dicoccoides,665.897,25.653,17.265,0.093,False
+g45016,32.025,34.925,Israel,West Asia,1,Triticum turgidum subsp. dicoccoides,571.637,27.325,18.455,0.093,False
+g56987,45.375,11.375,Italy,Europe,3,Triticum monococcum,969.249,19.262,10.716,0.092,False
+g55389,41.775,33.775,Turkey,West Asia,1,Triticum monococcum,990.648,17.327,8.657,0.092,False
+g49312,36.425,44.375,Iraq,West Asia,301,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum urartu,984.875,24.584,12.217,0.092,False
+g49232,36.375,41.875,Iraq,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,466.178,24.894,14.256,0.091,False
+g49249,36.375,47.125,Iran,South Asia,1,Triticum monococcum subsp. aegilopoides,356.247,19.582,7.036,0.091,False
+g47751,35.125,-6.175,Morocco,North Africa,2,Triticum monococcum,490.902,23.687,17.623,0.091,False
+g55079,41.475,20.075,Albania,Europe,1,Triticum monococcum,1670.430,18.915,8.421,0.091,False
+g54545,40.975,48.975,Azerbaijan,West Asia,1,Triticum monococcum subsp. aegilopoides,576.168,18.412,9.629,0.091,False
+g48664,35.975,47.125,Iran,South Asia,3,Triticum monococcum,336.703,20.196,6.752,0.090,False
+g46027,33.275,35.775,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,907.885,20.930,8.934,0.090,False
+g45801,32.925,35.325,Israel,West Asia,1,Triticum turgidum subsp. dicoccoides,811.646,25.154,15.249,0.089,False
+g46670,34.125,42.375,Iraq,West Asia,118,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,186.071,29.910,17.913,0.088,False
+g52891,39.475,47.025,Azerbaijan,West Asia,2,Triticum monococcum subsp. aegilopoides,528.155,20.865,10.523,0.087,False
+g58677,51.225,7.525,Germany,Europe,3,Triticum monococcum,1339.418,13.656,6.763,0.087,False
+g45719,32.825,35.325,Israel,West Asia,2,Triticum turgidum subsp. dicoccoides,648.941,25.822,15.574,0.087,False
+g45074,32.075,34.925,Israel,West Asia,1,Triticum turgidum subsp. dicoccoides,571.755,27.338,18.521,0.087,False
+g45489,32.575,35.575,Jordan,West Asia,4,Triticum turgidum subsp. dicoccoides,385.771,31.684,19.924,0.087,False
+g44451,31.325,35.075,Israel,West Asia,27,Triticum turgidum subsp. dicoccoides,300.859,26.039,15.344,0.086,False
+g59372,56.025,24.025,Lithuania,Europe,1,Triticum monococcum,625.340,12.796,5.345,0.085,False
+g48558,35.875,45.025,Iraq,West Asia,8,Triticum monococcum; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,869.074,25.296,11.926,0.085,False
+g48115,35.425,45.425,Iraq,West Asia,12,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,811.838,26.226,12.585,0.085,False
+g46259,33.575,35.725,Lebanon,West Asia,1,Triticum turgidum subsp. dicoccoides,762.148,21.803,10.570,0.085,False
+g54085,40.525,20.275,Albania,Europe,1,Triticum monococcum,1433.940,17.351,6.584,0.084,False
+g54802,41.225,36.825,Turkey,West Asia,1,Triticum urartu,950.976,19.636,13.074,0.084,False
+g46597,34.025,46.575,Iran,South Asia,1,Triticum urartu,516.975,24.848,10.908,0.083,False
+g52318,38.875,34.575,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,389.254,17.823,5.105,0.083,False
+g48462,35.775,46.075,Iraq,West Asia,4,Triticum timopheevii subsp. armeniacum,952.053,22.278,8.949,0.083,False
+g50263,37.125,41.875,Syria,West Asia,2,Triticum monococcum subsp. aegilopoides,565.600,26.071,13.526,0.082,False
+g45665,32.775,35.975,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,388.079,26.587,13.594,0.082,False
+g45667,32.775,36.125,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides,312.899,26.458,13.248,0.082,False
+g48150,35.475,45.425,Iraq,West Asia,7,Triticum monococcum; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,808.959,26.217,12.511,0.081,False
+g49244,36.375,44.325,Iraq,West Asia,108,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum,1125.070,24.368,11.889,0.081,False
+g48466,35.775,51.525,Iran,South Asia,11,Triticum monococcum subsp. aegilopoides,465.743,21.392,12.184,0.081,False
+g48060,35.375,45.525,Iraq,West Asia,1,Triticum turgidum subsp. dicoccoides,824.439,26.476,12.782,0.081,False
+g52078,38.625,35.975,Turkey,West Asia,4,Triticum monococcum,404.883,16.977,5.214,0.081,False
+g51857,38.425,43.425,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,427.616,15.454,5.024,0.080,False
+g50959,37.625,42.375,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,865.704,20.754,8.471,0.080,False
+g52284,38.825,43.375,Turkey,West Asia,1,Triticum monococcum,485.159,16.455,9.223,0.080,False
+g45720,32.825,35.375,Israel,West Asia,4,Triticum turgidum subsp. dicoccoides,662.012,26.083,15.484,0.080,False
+g58641,51.025,11.025,Germany,Europe,3,Triticum monococcum,467.328,15.495,7.458,0.080,False
+g52275,38.825,22.425,Greece,Europe,2,Triticum monococcum subsp. aegilopoides,649.615,23.168,12.469,0.080,False
+g51898,38.475,28.975,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,608.331,22.122,9.101,0.080,False
+g52239,38.775,42.625,Turkey,West Asia,1,Triticum monococcum,582.145,16.816,10.556,0.080,False
+g49239,36.375,43.425,Iraq,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,571.888,28.035,15.216,0.079,False
+g45758,32.875,35.575,Israel,West Asia,17,Triticum turgidum subsp. dicoccoides,535.427,30.330,18.688,0.079,False
+g51542,38.125,31.375,Turkey,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides,614.458,18.096,8.360,0.079,False
+g45574,32.675,35.525,Israel,West Asia,1,Triticum turgidum subsp. dicoccoides,431.136,27.918,16.294,0.079,False
+g44753,31.675,34.575,Israel,West Asia,26,Triticum turgidum subsp. dicoccoides,479.158,26.704,21.145,0.079,False
+g45612,32.725,35.475,Israel,West Asia,6,Triticum turgidum subsp. dicoccoides,478.784,27.509,16.119,0.078,False
+g54083,40.525,19.775,Albania,Europe,2,Triticum monococcum,1069.619,20.884,11.002,0.078,False
+g50807,37.525,42.475,Turkey,West Asia,4,Triticum monococcum subsp. aegilopoides,895.262,20.698,8.246,0.078,False
+g54113,40.525,47.025,Azerbaijan,West Asia,3,Triticum monococcum; Triticum timopheevii,423.823,21.940,12.002,0.078,False
+g50891,37.575,45.075,Iran,South Asia,1,Triticum urartu,340.505,19.128,9.487,0.078,False
+g46228,33.525,49.025,Iran,South Asia,2,Triticum monococcum subsp. aegilopoides,493.073,23.645,10.487,0.077,False
+g50869,37.575,36.175,Turkey,West Asia,23,Triticum monococcum; Triticum monococcum subsp. aegilopoides,896.350,22.086,11.601,0.077,False
+g42653,29.525,34.925,Israel,West Asia,2,Triticum turgidum subsp. dicoccoides,44.357,29.189,17.343,0.077,False
+g58237,49.025,11.525,Germany,Europe,2,Triticum monococcum,727.808,14.319,6.410,0.077,False
+g50655,37.425,29.325,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,577.042,20.670,9.410,0.077,False
+g44859,31.825,34.775,Israel,West Asia,6,Triticum turgidum subsp. dicoccoides,577.889,26.822,19.336,0.077,False
+g51343,37.925,46.275,Iran,South Asia,3,Triticum monococcum; Triticum urartu,300.053,18.480,6.739,0.077,False
+g56562,44.025,-123.075,United States of America,North and Central America,1,Triticum monococcum,1043.763,18.737,7.124,0.077,False
+g54115,40.525,47.525,Azerbaijan,West Asia,2,Triticum monococcum subsp. aegilopoides,458.797,22.909,12.092,0.076,False
+g55927,42.625,23.075,Bulgaria,Europe,1,Triticum monococcum subsp. aegilopoides,928.386,16.540,5.540,0.076,False
+g54700,41.125,31.475,Turkey,West Asia,6,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,1240.673,19.175,12.079,0.076,False
+g56569,44.025,6.025,France,Europe,2,Triticum monococcum,740.258,16.465,4.925,0.076,False
+g48857,36.125,44.675,Iraq,West Asia,3,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,879.028,25.283,12.078,0.076,False
+g51204,37.825,31.725,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,513.889,18.224,9.670,0.075,False
+g53731,40.175,44.275,Armenia,West Asia,41,Triticum monococcum; Triticum monococcum subsp. aegilopoides,339.246,18.975,7.349,0.075,False
+g58139,48.625,12.125,Germany,Europe,1,Triticum monococcum,757.650,14.460,6.364,0.075,False
+g45625,32.725,36.825,Syria,West Asia,9,Triticum turgidum subsp. dicoccoides; Triticum urartu,266.538,22.981,10.361,0.074,False
+g54376,40.775,48.425,Azerbaijan,West Asia,1,Triticum monococcum,670.654,18.315,9.736,0.074,False
+g48149,35.475,45.375,Iraq,West Asia,5,Triticum monococcum; Triticum timopheevii,811.073,26.171,12.479,0.074,False
+g42503,29.325,-9.975,Morocco,North Africa,1,Triticum monococcum,102.191,26.939,18.226,0.074,False
+g51061,37.725,31.775,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,515.383,18.391,10.019,0.074,False
+g50262,37.125,41.825,Syria,West Asia,2,Triticum monococcum subsp. aegilopoides,563.189,25.982,13.491,0.074,False
+g46901,34.375,47.225,Iran,South Asia,3,Triticum monococcum subsp. aegilopoides,530.493,24.439,11.117,0.073,False
+g54686,41.125,20.325,Albania,Europe,2,Triticum monococcum,1932.577,16.806,6.589,0.073,False
+g46510,33.925,36.125,Lebanon,West Asia,25,Triticum urartu,446.970,21.656,10.459,0.073,False
+g55514,41.925,44.575,Georgia,West Asia,4,Triticum monococcum; Triticum timopheevii,555.352,17.861,7.730,0.073,False
+g54245,40.675,30.275,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,935.117,19.880,9.791,0.073,False
+g50661,37.425,36.025,Turkey,West Asia,1,Triticum monococcum,895.141,24.641,13.578,0.073,False
+g53280,39.825,45.475,Armenia,West Asia,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides,620.929,14.437,4.143,0.072,False
+g49178,36.325,44.175,Iraq,West Asia,2,Triticum monococcum subsp. aegilopoides,844.198,25.856,13.263,0.072,False
+g45951,33.125,35.925,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides,619.971,23.354,10.813,0.072,False
+g52413,38.975,43.725,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,539.995,15.688,5.251,0.072,False
+g51691,38.275,27.125,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,818.347,23.724,14.235,0.072,False
+g50264,37.125,42.125,Syria,West Asia,8,Triticum urartu,604.167,26.329,13.401,0.072,False
+g49241,36.375,44.175,Iraq,West Asia,10,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum,909.994,25.390,12.802,0.072,False
+g45019,32.025,35.675,Jordan,West Asia,4,Triticum turgidum subsp. dicoccoides,518.590,27.253,15.547,0.071,False
+g50019,36.975,36.925,Turkey,West Asia,11,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,641.232,22.724,10.672,0.071,False
+g52092,38.625,44.775,Iran,South Asia,1,Triticum turgidum subsp. dicoccoides,389.707,18.404,6.919,0.071,False
+g45731,32.825,36.725,Syria,West Asia,4,Triticum turgidum subsp. dicoccoides,318.768,23.135,10.621,0.071,False
+g44812,31.775,35.025,Israel,West Asia,49,Triticum turgidum subsp. dicoccoides,581.444,26.370,16.546,0.071,False
+g47619,35.025,-5.075,Morocco,North Africa,1,Triticum monococcum,935.221,24.334,13.729,0.071,False
+g51091,37.725,48.475,Iran,South Asia,1,Triticum urartu,487.577,18.947,8.559,0.071,False
+g51907,38.475,36.425,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,529.835,16.460,5.810,0.071,False
+g50040,36.975,43.375,Iraq,West Asia,12,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,1114.319,22.398,9.486,0.070,False
+g42713,29.575,34.925,Israel,West Asia,44,Triticum turgidum subsp. dicoccoides,54.605,28.598,16.572,0.070,False
+g46134,33.425,-7.875,Morocco,North Africa,1,Triticum monococcum,303.115,24.290,17.290,0.070,False
+g53262,39.825,30.475,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,483.547,19.306,6.885,0.070,False
+g45663,32.775,35.525,Israel,West Asia,11,Triticum turgidum subsp. dicoccoides,487.495,28.127,16.562,0.069,False
+g51973,38.525,39.425,Turkey,West Asia,1,Triticum timopheevii subsp. armeniacum,514.831,20.475,10.230,0.069,False
+g56661,44.225,5.525,France,Europe,1,Triticum monococcum,997.284,13.996,3.882,0.069,False
+g54579,41.025,14.525,Italy,Europe,2,Triticum monococcum,983.654,18.810,10.025,0.069,False
+g46001,33.225,48.575,Iran,South Asia,11,Triticum monococcum subsp. aegilopoides,774.645,25.775,12.681,0.069,False
+g53898,40.325,20.175,Albania,Europe,19,Triticum monococcum,1586.253,20.344,9.994,0.069,False
+g47833,35.175,-5.275,Morocco,North Africa,4,Triticum monococcum,735.484,24.193,14.364,0.069,False
+g51331,37.925,40.925,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,484.458,24.547,11.411,0.068,False
+g54534,40.975,30.475,Turkey,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides,974.442,20.591,12.121,0.068,False
+g48318,35.625,46.875,Iran,South Asia,1,Triticum urartu,489.723,20.516,7.545,0.068,False
+g55926,42.625,23.025,Bulgaria,Europe,2,Triticum monococcum subsp. aegilopoides,878.964,16.623,5.582,0.068,False
+g45422,32.525,35.375,Israel,West Asia,5,Triticum turgidum subsp. dicoccoides,461.169,27.142,15.670,0.068,False
+g53423,39.975,21.425,Greece,Europe,2,Triticum monococcum subsp. aegilopoides,859.227,19.212,7.898,0.068,False
+g51963,38.525,36.025,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,414.238,16.987,5.480,0.068,False
+g53951,40.375,28.875,Turkey,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides,761.846,20.424,13.424,0.068,False
+g57291,46.375,23.425,Romania,Europe,1,Triticum monococcum,755.026,12.495,3.553,0.067,False
+g51781,38.375,-2.375,Spain,Europe,1,Triticum monococcum,690.102,21.799,10.287,0.067,False
+g51333,37.925,41.525,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,625.243,23.945,11.498,0.067,False
+g53863,40.275,44.275,Armenia,West Asia,2,Triticum urartu,419.284,17.722,6.690,0.067,False
+g50926,37.625,28.025,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,730.333,25.172,13.653,0.067,False
+g47832,35.175,-6.175,Morocco,North Africa,1,Triticum monococcum,496.502,23.532,17.564,0.067,False
+g53670,40.125,44.525,Armenia,West Asia,91,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum urartu,328.395,18.400,7.205,0.067,False
+g57527,46.975,25.075,Romania,Europe,1,Triticum monococcum,844.880,10.094,1.519,0.067,False
+g50928,37.625,28.525,Turkey,West Asia,2,Triticum monococcum,773.058,23.818,12.257,0.067,False
+g45799,32.925,35.225,Israel,West Asia,2,Triticum turgidum subsp. dicoccoides,742.880,25.251,16.502,0.066,False
+g46216,33.525,37.375,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,132.640,26.035,12.690,0.066,False
+g53900,40.325,26.675,Turkey,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides,718.539,20.662,13.459,0.066,False
+g46643,34.075,36.175,Lebanon,West Asia,69,Triticum urartu,483.865,21.772,11.126,0.066,False
+g53342,39.875,44.875,Armenia,West Asia,6,Triticum monococcum subsp. aegilopoides,359.318,17.038,6.543,0.066,False
+g49251,36.375,55.575,Iran,South Asia,1,Triticum urartu,165.356,25.235,12.994,0.066,False
+g51499,38.075,32.325,Turkey,West Asia,14,Triticum monococcum; Triticum monococcum subsp. aegilopoides,444.669,17.388,6.697,0.066,False
+g51646,38.225,38.025,Turkey,West Asia,3,Triticum monococcum,469.280,20.209,8.840,0.065,False
+g49854,36.825,39.025,Turkey,West Asia,2,Triticum monococcum,262.139,26.570,14.020,0.065,False
+g45380,32.475,36.775,Syria,West Asia,3,Triticum turgidum subsp. dicoccoides,301.112,23.382,11.639,0.065,False
+g57528,46.975,25.125,Romania,Europe,1,Triticum monococcum,838.965,10.554,2.002,0.065,False
+g54529,40.975,25.625,Greece,Europe,3,Triticum monococcum subsp. aegilopoides,695.284,21.306,12.408,0.065,False
+g45876,33.025,35.225,Israel,West Asia,13,Triticum turgidum subsp. dicoccoides,827.556,24.561,16.617,0.065,False
+g52076,38.625,35.025,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,354.137,17.518,4.662,0.065,False
+g46855,34.325,46.125,Iran,South Asia,3,Triticum monococcum subsp. aegilopoides; Triticum timopheevii,557.972,25.095,12.054,0.065,False
+g47753,35.125,-5.475,Morocco,North Africa,2,Triticum monococcum,833.806,25.197,14.379,0.065,False
+g49228,36.375,36.875,Syria,West Asia,6,Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides,507.567,25.322,12.918,0.065,False
+g46211,33.525,35.825,Lebanon,West Asia,41,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,793.452,22.002,10.402,0.064,False
+g49853,36.825,38.925,Turkey,West Asia,1,Triticum timopheevii subsp. armeniacum,263.440,26.503,14.071,0.064,False
+g47635,35.025,25.025,Greece,Europe,1,Triticum monococcum,619.108,21.852,14.702,0.064,False
+g45724,32.825,36.175,Syria,West Asia,3,Triticum turgidum subsp. dicoccoides,311.803,26.385,13.160,0.064,False
+g58382,49.725,11.375,Germany,Europe,1,Triticum monococcum,930.637,13.212,5.396,0.064,False
+g49240,36.375,44.125,Iraq,West Asia,2,Triticum timopheevii subsp. armeniacum,793.154,25.933,13.285,0.064,False
+g53261,39.825,30.425,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,489.764,19.245,6.881,0.064,False
+g45371,32.475,35.125,Palestine,West Asia,8,Triticum turgidum subsp. dicoccoides,680.958,25.749,15.202,0.064,False
+g52591,39.175,26.275,Greece,Europe,2,Triticum monococcum subsp. aegilopoides,664.167,22.248,16.688,0.063,False
+g46668,34.125,36.025,Lebanon,West Asia,7,Triticum turgidum subsp. dicoccoides; Triticum urartu,1003.928,19.621,9.061,0.063,False
+g50386,37.225,40.025,Turkey,West Asia,114,Triticum monococcum subsp. aegilopoides; Triticum urartu,450.997,25.246,12.868,0.063,False
+g46302,33.625,46.475,Iran,South Asia,8,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,615.654,26.581,13.447,0.063,False
+g44337,31.225,34.425,Israel,West Asia,63,Triticum turgidum subsp. dicoccoides,212.342,27.215,16.746,0.063,False
+g52471,39.025,39.525,Turkey,West Asia,4,Triticum timopheevii subsp. armeniacum,922.380,19.922,7.799,0.063,False
+g52314,38.875,22.225,Greece,Europe,2,Triticum monococcum subsp. aegilopoides,784.311,21.421,10.510,0.062,False
+g51651,38.225,39.825,Turkey,West Asia,6,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,817.651,22.215,10.279,0.062,False
+g45877,33.025,35.475,Israel,West Asia,14,Triticum turgidum subsp. dicoccoides,736.716,22.956,11.976,0.062,False
+g54530,40.975,27.525,Turkey,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides,654.844,20.529,14.471,0.062,False
+g51750,38.325,39.775,Turkey,West Asia,4,Triticum monococcum,864.053,21.080,9.528,0.062,False
+g50260,37.125,41.675,Turkey,West Asia,14,Triticum monococcum subsp. aegilopoides; Triticum urartu,535.935,26.223,13.889,0.062,False
+g53548,40.025,44.625,Armenia,West Asia,2,Triticum monococcum subsp. aegilopoides,342.520,18.564,7.458,0.061,False
+g52519,39.075,39.575,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,941.271,19.420,7.308,0.061,False
+g46143,33.425,52.125,Iran,South Asia,1,Triticum monococcum,126.703,26.567,14.652,0.061,False
+g56322,43.375,-0.325,France,Europe,1,Triticum monococcum,1236.014,19.165,9.827,0.061,False
+g53132,39.725,37.225,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides; Triticum urartu,522.044,17.824,5.601,0.061,False
+g53787,40.225,44.625,Armenia,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides,414.570,16.448,6.036,0.061,False
+g45732,32.825,36.775,Syria,West Asia,4,Triticum turgidum subsp. dicoccoides; Triticum urartu,297.217,23.237,10.666,0.061,False
+g59061,53.125,10.325,Germany,Europe,2,Triticum monococcum,784.118,14.647,7.106,0.061,False
+g53904,40.325,27.975,Turkey,West Asia,2,Triticum monococcum,734.108,20.544,13.541,0.061,False
+g45755,32.875,35.325,Israel,West Asia,5,Triticum turgidum subsp. dicoccoides,714.520,25.946,15.870,0.060,False
+g53831,40.275,26.625,Turkey,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides,698.739,20.653,13.299,0.060,False
+g55178,41.575,1.025,Spain,Europe,1,Triticum monococcum,406.382,20.257,8.981,0.060,False
+g54080,40.525,15.225,Italy,Europe,2,Triticum turgidum subsp. dicoccoides,1032.718,15.498,7.054,0.060,False
+g58715,51.425,-0.975,United Kingdom,Europe,2,Triticum monococcum,732.515,20.285,13.091,0.060,False
+g55593,42.025,43.525,Georgia,West Asia,7,Triticum monococcum; Triticum timopheevii,1210.532,17.584,8.073,0.060,False
+g55016,41.425,14.525,Italy,Europe,2,Triticum monococcum,1179.770,15.351,6.541,0.060,False
+g48312,35.625,45.225,Iraq,West Asia,4,Triticum monococcum subsp. aegilopoides,757.618,25.603,11.994,0.060,False
+g57171,46.075,22.775,Romania,Europe,1,Triticum monococcum,748.485,15.114,5.379,0.060,False
+g50127,37.025,43.275,Iraq,West Asia,2,Triticum timopheevii subsp. armeniacum,994.972,22.813,9.915,0.060,False
+g57626,47.225,6.025,France,Europe,1,Triticum monococcum,1231.851,16.359,7.784,0.059,False
+g44161,31.025,36.025,Jordan,West Asia,7,Triticum turgidum subsp. dicoccoides,196.616,25.507,13.824,0.059,False
+g45376,32.475,36.575,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides,280.527,24.422,12.306,0.059,False
+g43724,30.575,50.325,Iran,South Asia,1,Triticum monococcum subsp. aegilopoides,358.794,32.370,17.756,0.059,False
+g52688,39.275,30.325,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,548.424,18.119,5.659,0.059,False
+g46386,33.775,-93.675,United States of America,North and Central America,2,Triticum monococcum,1615.720,23.767,13.116,0.059,False
+g45802,32.925,35.475,Israel,West Asia,25,Triticum turgidum subsp. dicoccoides,648.833,26.410,15.184,0.059,False
+g53705,40.175,26.475,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,684.442,20.851,13.428,0.059,False
+g51281,37.875,48.475,Iran,South Asia,2,Triticum urartu,538.124,18.693,8.262,0.059,False
+g51019,37.675,39.325,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,551.268,23.493,11.660,0.059,False
+g50920,37.625,21.875,Greece,Europe,1,Triticum monococcum,1024.992,22.141,11.669,0.059,False
+g50371,37.225,37.525,Turkey,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,490.039,23.512,11.541,0.059,False
+g51545,38.125,36.875,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,525.285,18.418,6.716,0.059,False
+g53703,40.175,26.375,Turkey,West Asia,2,Triticum monococcum,671.405,20.928,14.159,0.058,False
+g51142,37.775,31.625,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides,559.673,18.479,10.437,0.058,False
+g53732,40.175,44.475,Armenia,West Asia,2,Triticum monococcum,320.020,18.356,7.177,0.058,False
+g45831,32.975,35.475,Israel,West Asia,70,Triticum turgidum subsp. dicoccoides,681.011,23.982,12.793,0.058,False
+g46400,33.775,36.075,Syria,West Asia,3,Triticum turgidum subsp. dicoccoides,550.342,20.434,8.639,0.058,False
+g45726,32.825,36.425,Syria,West Asia,5,Triticum turgidum subsp. dicoccoides,321.629,25.592,12.687,0.058,False
+g44929,31.925,34.825,Israel,West Asia,5,Triticum turgidum subsp. dicoccoides,569.319,26.753,19.150,0.058,False
+g50335,37.175,41.975,Turkey,West Asia,5,Triticum urartu,628.137,25.810,13.254,0.058,False
+g51803,38.375,38.775,Turkey,West Asia,1,Triticum timopheevii subsp. armeniacum,470.537,20.290,9.985,0.058,False
+g50955,37.625,39.725,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,612.559,21.860,10.815,0.058,False
+g53734,40.175,44.625,Armenia,West Asia,11,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum,417.792,16.760,6.175,0.058,False
+g46226,33.525,48.675,Iran,South Asia,5,Triticum monococcum subsp. aegilopoides,680.446,24.090,10.457,0.058,False
+g49661,36.725,-6.125,Spain,Europe,2,Triticum monococcum,526.928,24.284,13.942,0.058,False
+g53422,39.975,21.375,Greece,Europe,5,Triticum monococcum subsp. aegilopoides,921.337,19.320,8.086,0.058,False
+g51596,38.175,37.975,Turkey,West Asia,3,Triticum monococcum,503.422,19.908,8.662,0.057,False
+g51906,38.475,35.975,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,389.158,16.970,5.559,0.057,False
+g57293,46.375,24.925,Romania,Europe,1,Triticum monococcum,786.731,13.054,3.510,0.057,False
+g53771,40.225,29.875,Turkey,West Asia,1,Triticum monococcum,587.167,19.523,8.201,0.057,False
+g55325,41.725,14.125,Italy,Europe,2,Triticum monococcum,960.651,14.988,6.169,0.057,False
+g52087,38.625,42.075,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,866.927,17.870,7.808,0.057,False
+g53906,40.325,29.575,Turkey,West Asia,8,Triticum monococcum; Triticum monococcum subsp. aegilopoides,638.895,19.639,9.495,0.057,False
+g56908,45.025,34.025,Russia,Europe,4,Triticum monococcum subsp. aegilopoides,658.609,16.347,6.665,0.057,False
+g55465,41.875,26.375,Bulgaria,Europe,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,726.360,19.164,8.791,0.057,False
+g50321,37.175,37.225,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,538.308,22.734,10.865,0.057,False
+g51382,37.975,41.725,Turkey,West Asia,2,Triticum monococcum; Triticum monococcum subsp. aegilopoides,690.991,23.648,11.049,0.057,False
+g57962,48.075,14.075,Austria,Europe,1,Triticum monococcum,1004.924,16.147,7.936,0.056,False
+g45927,33.075,35.475,Israel,West Asia,12,Triticum turgidum subsp. dicoccoides,749.027,23.418,12.819,0.056,False
+g51330,37.925,40.525,Turkey,West Asia,6,Triticum turgidum subsp. dicoccoides,536.278,24.793,11.669,0.056,False
+g47617,35.025,-5.425,Morocco,North Africa,3,Triticum monococcum,948.096,25.580,14.279,0.056,False
+g49981,36.925,42.975,Iraq,West Asia,4,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,747.889,24.772,12.124,0.056,False
+g51448,38.025,40.425,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,558.504,24.068,10.927,0.056,False
+g49849,36.825,37.575,Turkey,West Asia,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,376.485,24.571,12.745,0.056,False
+g51853,38.425,40.125,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,710.268,21.315,9.397,0.056,False
+g45662,32.775,35.425,Israel,West Asia,2,Triticum turgidum subsp. dicoccoides,585.786,26.412,15.380,0.056,False
+g54492,40.925,33.275,Turkey,West Asia,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides,626.635,17.235,5.894,0.056,False
+g46293,33.625,35.925,Lebanon,West Asia,1,Triticum monococcum subsp. aegilopoides,568.486,20.666,8.818,0.056,False
+g57233,46.225,23.475,Romania,Europe,3,Triticum monococcum,646.881,12.165,3.070,0.056,False
+g51078,37.725,39.625,Turkey,West Asia,3,Triticum turgidum subsp. dicoccoides,603.278,22.226,10.988,0.055,False
+g46599,34.025,46.675,Iran,South Asia,2,Triticum monococcum subsp. aegilopoides; Triticum urartu,500.906,24.848,10.670,0.055,False
+g49903,36.875,37.575,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,389.661,24.468,12.707,0.055,False
+g50331,37.175,40.375,Turkey,West Asia,15,Triticum monococcum subsp. aegilopoides,470.128,25.697,13.179,0.055,False
+g52472,39.025,39.575,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,873.156,19.218,6.965,0.055,False
+g47785,35.125,47.775,Iran,South Asia,1,Triticum monococcum subsp. aegilopoides,477.094,21.804,8.215,0.055,False
+g45533,32.625,36.625,Syria,West Asia,3,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides,345.096,23.350,11.113,0.055,False
+g48801,36.075,44.625,Iraq,West Asia,1,Triticum monococcum subsp. aegilopoides,858.100,25.839,12.464,0.055,False
+g45950,33.125,35.625,Israel,West Asia,81,Triticum turgidum subsp. dicoccoides,532.353,27.382,16.106,0.055,False
+g45984,33.175,36.075,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,357.543,24.255,11.187,0.055,False
+g52639,39.225,30.325,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides,560.327,18.611,6.123,0.055,False
+g15158,8.025,38.025,Ethiopia,East Africa,5,Triticum monococcum; Triticum turgidum subsp. dicoccoides,1482.794,22.483,12.095,0.055,False
+g56365,43.475,25.075,Bulgaria,Europe,4,Triticum monococcum subsp. aegilopoides,636.224,19.024,8.713,0.055,False
+g50882,37.575,42.275,Turkey,West Asia,1,Triticum urartu,832.037,22.072,9.824,0.055,False
+g50261,37.125,41.725,Turkey,West Asia,6,Triticum monococcum subsp. aegilopoides,552.672,26.140,13.755,0.054,False
+g53940,40.375,16.025,Italy,Europe,2,Triticum turgidum subsp. dicoccoides,742.255,16.990,7.340,0.054,False
+g46140,33.425,35.875,Syria,West Asia,12,Triticum turgidum subsp. dicoccoides,892.456,18.040,6.107,0.054,False
+g54028,40.475,23.125,Greece,Europe,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,480.100,21.822,14.870,0.054,False
+g52324,38.875,36.775,Turkey,West Asia,18,Triticum monococcum; Triticum monococcum subsp. aegilopoides,523.758,16.700,5.592,0.054,False
+g47964,35.275,52.225,Iran,South Asia,2,Triticum timopheevii,152.154,24.817,13.493,0.054,False
+g53048,39.625,27.575,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,662.363,21.231,11.427,0.054,False
+g46163,33.475,35.825,Lebanon,West Asia,1,Triticum turgidum subsp. dicoccoides,846.388,21.496,9.836,0.054,False
+g51060,37.725,31.725,Turkey,West Asia,12,Triticum monococcum subsp. aegilopoides,530.740,18.488,10.340,0.054,False
+g46740,34.225,36.075,Lebanon,West Asia,6,Triticum urartu,856.214,17.832,7.696,0.054,False
+g53343,39.875,44.925,Armenia,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides,382.753,16.456,6.074,0.054,False
+g57095,45.775,23.025,Romania,Europe,1,Triticum monococcum,693.003,16.262,6.839,0.054,False
+g58556,50.575,4.725,Belgium,Europe,2,Triticum monococcum,807.551,14.919,7.582,0.054,False
+g47622,35.025,-3.975,Morocco,North Africa,2,Triticum monococcum,311.967,24.133,14.218,0.053,False
+g53344,39.875,44.975,Armenia,West Asia,5,Triticum monococcum subsp. aegilopoides,437.857,15.683,5.412,0.053,False
+g45536,32.625,36.825,Syria,West Asia,10,Triticum turgidum subsp. dicoccoides; Triticum urartu,267.133,22.541,10.223,0.053,False
+g44961,31.975,35.325,Palestine,West Asia,1,Triticum turgidum subsp. dicoccoides,611.474,25.780,14.281,0.053,False
+g46669,34.125,36.125,Lebanon,West Asia,234,Triticum urartu,594.764,21.338,10.793,0.053,False
+g53145,39.725,46.775,Azerbaijan,West Asia,3,Triticum monococcum,835.486,19.430,9.141,0.053,False
+g46795,34.275,46.175,Iran,South Asia,18,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,563.601,24.820,11.803,0.053,False
+g45678,32.775,44.125,Iraq,West Asia,3,Triticum monococcum,157.525,31.885,19.369,0.053,False
+g51850,38.425,38.375,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,446.745,21.668,10.337,0.053,False
+g45800,32.925,35.275,Israel,West Asia,11,Triticum turgidum subsp. dicoccoides,768.615,24.813,15.347,0.053,False
+g55690,42.175,26.575,Bulgaria,Europe,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides,673.108,19.585,9.759,0.053,False
+g53277,39.825,44.975,Armenia,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,464.658,16.371,5.805,0.052,False
+g49357,36.475,37.075,Syria,West Asia,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,443.813,25.463,13.128,0.052,False
+g50036,36.975,41.875,Syria,West Asia,7,Triticum monococcum; Triticum urartu,532.249,27.394,14.575,0.052,False
+g58801,51.825,11.275,Germany,Europe,3,Triticum monococcum,558.649,15.411,7.635,0.052,False
+g54149,40.575,22.575,Greece,Europe,1,Triticum monococcum subsp. aegilopoides,520.340,22.296,13.756,0.052,False
+g50723,37.475,47.525,Iran,South Asia,2,Triticum monococcum,349.342,20.396,6.926,0.052,False
+g51597,38.175,38.325,Turkey,West Asia,8,Triticum monococcum subsp. aegilopoides,562.415,19.329,8.752,0.052,False
+g51265,37.875,38.425,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides; Triticum urartu,683.202,21.652,10.759,0.052,False
+g54161,40.575,48.375,Azerbaijan,West Asia,5,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,569.466,21.094,11.567,0.052,False
+g54736,41.175,20.325,Albania,Europe,1,Triticum monococcum,1580.685,19.558,9.334,0.052,False
+g45803,32.925,35.525,Israel,West Asia,63,Triticum turgidum subsp. dicoccoides,635.491,25.995,14.495,0.052,False
+g56829,44.775,9.825,Italy,Europe,2,Triticum monococcum,956.147,14.411,6.347,0.051,False
+g46474,33.875,36.425,Syria,West Asia,1,Triticum urartu,330.080,20.799,9.637,0.051,False
+g50872,37.575,37.525,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,566.407,22.397,10.377,0.051,False
+g49437,36.525,44.225,Iraq,West Asia,2,Triticum timopheevii subsp. armeniacum,758.468,24.802,12.245,0.051,False
+g52121,38.675,36.375,Turkey,West Asia,4,Triticum monococcum,491.070,16.558,5.312,0.051,False
+g45521,32.625,35.325,Israel,West Asia,2,Triticum turgidum subsp. dicoccoides,516.046,26.872,15.880,0.051,False
+g46473,33.875,36.175,Lebanon,West Asia,1,Triticum turgidum subsp. dicoccoides,514.741,20.668,9.410,0.051,False
+g45378,32.475,36.675,Syria,West Asia,5,Triticum turgidum subsp. dicoccoides,341.846,23.525,11.680,0.051,False
+g56781,44.625,0.425,France,Europe,2,Triticum monococcum,841.389,20.070,10.088,0.051,False
+g51077,37.725,39.575,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,591.825,22.137,10.824,0.051,False
+g51639,38.225,29.675,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,560.754,21.315,9.039,0.051,False
+g53899,40.325,21.725,Greece,Europe,2,Triticum monococcum subsp. aegilopoides,580.338,19.285,8.066,0.051,False
+g54800,41.225,36.175,Turkey,West Asia,3,Triticum monococcum,822.867,19.091,11.386,0.051,False
+g51209,37.825,37.725,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,543.980,20.749,9.264,0.050,False
+g51383,37.975,42.225,Turkey,West Asia,1,Triticum urartu,842.993,20.375,7.907,0.050,False
+g50591,37.375,36.675,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,823.324,21.981,10.837,0.050,False
+g46645,34.075,36.275,Lebanon,West Asia,14,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,467.128,21.090,10.542,0.050,False
+g55286,41.675,25.325,Bulgaria,Europe,7,Triticum monococcum subsp. aegilopoides,767.611,18.753,8.553,0.050,False
+g45677,32.775,36.875,Syria,West Asia,6,Triticum turgidum subsp. dicoccoides; Triticum urartu,256.187,24.593,11.715,0.050,False
+g46642,34.075,36.125,Lebanon,West Asia,8,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,504.951,21.793,11.090,0.050,False
+g52330,38.875,41.525,Turkey,West Asia,1,Triticum monococcum,695.728,18.596,6.721,0.050,False
+g46672,34.125,46.575,Iran,South Asia,4,Triticum monococcum subsp. aegilopoides,529.558,24.728,10.847,0.050,False
+g46295,33.625,36.025,Syria,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,454.859,21.499,9.454,0.050,False
+g49744,36.775,-5.575,Spain,Europe,2,Triticum monococcum,1135.755,24.609,14.555,0.050,False
+g50596,37.375,37.525,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides,512.221,23.419,11.267,0.050,False
+g50897,37.575,71.475,Afghanistan,South Asia,46,Triticum urartu,265.281,16.853,7.478,0.050,False
+g50879,37.575,40.575,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,600.212,23.260,11.328,0.050,False
+g45434,32.525,36.725,Syria,West Asia,5,Triticum turgidum subsp. dicoccoides; Triticum urartu,330.375,22.964,11.201,0.050,False
+g53510,40.025,21.425,Greece,Europe,10,Triticum monococcum subsp. aegilopoides,830.512,19.505,8.108,0.049,False
+g44930,31.925,34.875,Israel,West Asia,2,Triticum turgidum subsp. dicoccoides,573.290,26.827,18.550,0.049,False
+g50595,37.375,37.425,Turkey,West Asia,1,Triticum urartu,524.092,23.234,11.162,0.049,False
+g55917,42.625,12.975,Italy,Europe,1,Triticum monococcum,960.775,13.760,5.123,0.049,False
+g47170,34.625,-5.275,Morocco,North Africa,2,Triticum monococcum,783.078,27.199,15.243,0.049,False
+g47304,34.725,70.275,Afghanistan,South Asia,1,Triticum urartu,285.481,25.359,13.702,0.049,False
+g52227,38.775,36.475,Turkey,West Asia,9,Triticum monococcum subsp. aegilopoides,490.230,16.849,5.775,0.049,False
+g52832,39.425,45.925,Armenia,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides,652.383,16.309,6.177,0.049,False
+g58970,52.725,8.475,Germany,Europe,7,Triticum monococcum,851.507,15.127,7.826,0.049,False
+g48847,36.125,36.525,Syria,West Asia,2,Triticum urartu,639.822,24.856,13.045,0.049,False
+g53269,39.825,38.075,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,545.933,17.897,6.285,0.049,False
+g51161,37.775,39.775,Turkey,West Asia,52,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,646.879,21.294,10.067,0.049,False
+g50806,37.525,41.575,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,597.512,23.241,11.799,0.049,False
+g57170,46.075,22.425,Romania,Europe,1,Triticum monococcum,856.593,15.418,5.665,0.049,False
+g46445,33.825,36.025,Lebanon,West Asia,5,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum urartu,542.616,21.973,10.242,0.048,False
+g52405,38.975,35.625,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,442.550,17.782,5.281,0.048,False
+g51211,37.825,39.775,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,638.614,21.680,10.212,0.048,False
+g46446,33.825,36.175,Syria,West Asia,6,Triticum turgidum subsp. dicoccoides; Triticum urartu,566.920,20.403,8.962,0.048,False
+g53496,40.025,-2.875,Spain,Europe,1,Triticum monococcum,444.390,21.181,9.655,0.048,False
+g51080,37.725,39.725,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,625.071,21.777,10.688,0.048,False
+g51075,37.725,39.475,Turkey,West Asia,9,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,568.256,22.857,11.366,0.048,False
+g50668,37.425,41.325,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,527.633,23.721,12.598,0.048,False
+g48282,35.575,45.525,Iraq,West Asia,2,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,880.589,24.903,11.266,0.048,False
+g55329,41.725,26.075,Bulgaria,Europe,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,764.530,19.833,9.081,0.048,False
+g44861,31.825,35.225,Palestine,West Asia,18,Triticum turgidum subsp. dicoccoides,628.647,25.378,14.453,0.048,False
+g51797,38.375,37.575,Turkey,West Asia,4,Triticum monococcum; Triticum urartu,455.938,18.416,6.796,0.048,False
+g50131,37.025,46.025,Iran,South Asia,5,Triticum monococcum subsp. aegilopoides; Triticum urartu,317.504,21.745,8.309,0.048,False
+g54791,41.225,31.525,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,1350.847,19.015,13.051,0.047,False
+g52408,38.975,39.525,Turkey,West Asia,6,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,865.932,20.273,8.205,0.047,False
+g45621,32.725,36.575,Syria,West Asia,13,Triticum turgidum subsp. dicoccoides; Triticum urartu,364.771,24.202,11.678,0.047,False
+g57157,46.025,23.125,Romania,Europe,1,Triticum monococcum,674.575,14.486,4.773,0.047,False
+g52462,39.025,29.475,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,663.112,19.595,7.598,0.047,False
+g55429,41.825,27.275,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,728.601,18.102,9.248,0.047,False
+g53312,39.875,21.375,Greece,Europe,1,Triticum monococcum subsp. aegilopoides,983.156,18.367,7.422,0.047,False
+g45435,32.525,36.825,Syria,West Asia,4,Triticum turgidum subsp. dicoccoides; Triticum urartu,274.930,22.943,10.928,0.047,False
+g45676,32.775,36.775,Syria,West Asia,9,Triticum turgidum subsp. dicoccoides; Triticum urartu,295.130,22.638,10.095,0.047,False
+g52957,39.525,42.825,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,523.071,15.832,2.908,0.047,False
+g51589,38.175,26.975,Turkey,West Asia,1,Triticum monococcum,616.058,23.174,16.174,0.047,False
+g52411,38.975,40.475,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,942.165,17.539,5.039,0.047,False
+g49843,36.825,30.025,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,476.556,20.137,8.892,0.047,False
+g45379,32.475,36.725,Syria,West Asia,8,Triticum turgidum subsp. dicoccoides; Triticum urartu,335.032,23.369,11.659,0.047,False
+g56981,45.325,-118.075,United States of America,North and Central America,1,Triticum monococcum,476.188,16.846,5.018,0.047,False
+g52598,39.175,37.525,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,460.806,17.306,5.358,0.047,False
+g53979,40.425,-3.825,Spain,Europe,1,Triticum monococcum,455.452,21.901,10.215,0.047,False
+g45929,33.075,35.575,Israel,West Asia,5,Triticum turgidum subsp. dicoccoides,607.874,26.458,15.226,0.046,False
+g46297,33.625,36.325,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides; Triticum urartu,248.642,22.861,10.378,0.046,False
+g47389,34.825,-5.325,Morocco,North Africa,1,Triticum monococcum,928.659,25.937,14.167,0.046,False
+g45530,32.625,36.475,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,297.019,25.214,12.725,0.046,False
+g49562,36.625,44.475,Iraq,West Asia,1,Triticum turgidum subsp. dicoccoides,1032.965,23.129,10.884,0.046,False
+g50397,37.225,44.475,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,708.150,18.935,8.053,0.046,False
+g46646,34.075,46.475,Iran,South Asia,9,Triticum monococcum subsp. aegilopoides; Triticum urartu,564.275,24.751,11.064,0.046,False
+g51562,38.125,46.225,Iran,South Asia,1,Triticum monococcum,275.951,19.059,6.874,0.046,False
+g45624,32.725,36.775,Syria,West Asia,16,Triticum turgidum subsp. dicoccoides; Triticum urartu,287.390,22.455,10.009,0.046,False
+g48279,35.575,45.225,Iraq,West Asia,19,Triticum monococcum; Triticum monococcum subsp. aegilopoides,748.956,25.754,12.103,0.046,False
+g54415,40.825,44.475,Armenia,West Asia,7,Triticum monococcum; Triticum timopheevii subsp. armeniacum,639.992,15.386,6.103,0.046,False
+g51967,38.525,38.325,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,424.753,21.838,9.935,0.046,False
+g45611,32.725,35.375,Israel,West Asia,65,Triticum turgidum subsp. dicoccoides,532.808,25.867,15.001,0.046,False
+g52325,38.875,38.425,Turkey,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,640.289,19.808,8.479,0.046,False
+g50387,37.225,40.125,Turkey,West Asia,120,Triticum monococcum subsp. aegilopoides; Triticum urartu,454.606,25.337,12.885,0.046,False
+g45804,32.925,35.575,Israel,West Asia,3,Triticum turgidum subsp. dicoccoides,598.838,27.266,15.657,0.046,False
+g52212,38.775,26.975,Turkey,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides,653.423,23.038,15.083,0.046,False
+g46261,33.575,35.925,Lebanon,West Asia,14,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,583.568,20.550,8.699,0.046,False
+g46260,33.575,35.875,Lebanon,West Asia,2,Triticum turgidum subsp. dicoccoides,625.223,21.108,9.377,0.045,False
+g45931,33.075,36.275,Syria,West Asia,3,Triticum turgidum subsp. dicoccoides,243.907,25.771,12.369,0.045,False
+g54196,40.625,27.025,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,750.907,20.637,14.059,0.045,False
+g46857,34.325,46.425,Iran,South Asia,10,Triticum monococcum subsp. aegilopoides; Triticum urartu,570.361,24.306,10.862,0.045,False
+g49973,36.925,37.175,Turkey,West Asia,5,Triticum monococcum; Triticum urartu,527.660,23.336,11.239,0.045,False
+g46534,33.975,36.225,Lebanon,West Asia,5,Triticum urartu,418.175,20.683,9.917,0.045,False
+g45429,32.525,36.025,Jordan,West Asia,1,Triticum turgidum subsp. dicoccoides,247.174,26.290,13.936,0.045,False
+g52080,38.625,38.325,Turkey,West Asia,2,Triticum urartu,442.610,21.432,9.571,0.045,False
+g48733,36.025,37.625,Syria,West Asia,3,Triticum turgidum subsp. dicoccoides,279.601,26.304,14.905,0.045,False
+g53593,40.075,32.475,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,544.168,18.350,5.855,0.045,False
+g49974,36.925,37.375,Turkey,West Asia,1,Triticum urartu,458.168,23.588,11.760,0.045,False
+g53769,40.225,29.225,Turkey,West Asia,1,Triticum monococcum,812.124,20.109,10.582,0.045,False
+g52103,38.675,-97.975,United States of America,North and Central America,4,Triticum monococcum,807.467,21.268,8.862,0.045,False
+g46294,33.625,35.975,Syria,West Asia,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,511.092,20.894,8.930,0.045,False
+g52470,39.025,38.525,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,818.752,19.572,8.606,0.045,False
+g52514,39.075,34.925,Turkey,West Asia,290,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,414.816,18.430,5.856,0.045,False
+g53513,40.025,26.875,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,760.772,20.518,11.254,0.045,False
+g49972,36.925,36.925,Turkey,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,642.644,23.316,11.113,0.044,False
+g55428,41.825,26.325,Bulgaria,Europe,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides,721.873,19.810,9.242,0.044,False
+g45767,32.875,36.675,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,322.922,24.011,11.410,0.044,False
+g53534,40.025,34.575,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,524.173,18.297,6.424,0.044,False
+g45425,32.525,35.775,Jordan,West Asia,97,Triticum turgidum subsp. dicoccoides,487.614,26.007,14.025,0.044,False
+g52834,39.425,47.025,Azerbaijan,West Asia,2,Triticum monococcum subsp. aegilopoides,476.896,21.028,10.519,0.044,False
+g47571,34.975,36.675,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,409.413,25.790,13.971,0.044,False
+g50935,37.625,31.675,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,565.924,18.301,9.270,0.044,False
+g50109,37.025,38.375,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,400.510,25.286,13.500,0.044,False
+g51798,38.375,37.625,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,458.797,18.247,6.609,0.044,False
+g55660,42.125,26.325,Bulgaria,Europe,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,727.977,19.335,9.218,0.044,False
+g50259,37.125,41.625,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,523.010,26.304,14.021,0.043,False
+g51557,38.125,41.025,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,553.780,23.502,10.644,0.043,False
+g56292,43.325,-0.225,France,Europe,1,Triticum monococcum,1299.227,18.626,9.407,0.043,False
+g50098,37.025,36.625,Turkey,West Asia,4,Triticum monococcum subsp. aegilopoides,905.581,23.712,12.816,0.043,False
+g52743,39.325,45.525,Azerbaijan,West Asia,14,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,427.193,18.095,7.119,0.043,False
+g43958,30.825,35.625,Jordan,West Asia,27,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,220.342,23.686,12.701,0.043,False
+g51908,38.475,36.475,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,532.835,16.748,6.222,0.043,False
+g51547,38.125,38.525,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,585.301,19.686,9.478,0.043,False
+g49975,36.925,37.475,Turkey,West Asia,8,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,428.044,23.870,12.153,0.043,False
+g49978,36.925,38.925,Turkey,West Asia,13,Triticum urartu,323.316,26.362,14.029,0.043,False
+g54696,41.125,28.025,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,637.942,19.359,13.109,0.043,False
+g45150,32.175,35.275,Palestine,West Asia,1,Triticum turgidum subsp. dicoccoides,546.066,25.364,13.719,0.042,False
+g51079,37.725,39.675,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,622.692,22.056,10.894,0.042,False
+g54487,40.925,25.675,Greece,Europe,1,Triticum monococcum subsp. aegilopoides,677.032,20.841,12.651,0.042,False
+g45017,32.025,34.975,Israel,West Asia,1,Triticum turgidum subsp. dicoccoides,581.733,26.887,17.222,0.042,False
+g45830,32.975,35.425,Israel,West Asia,36,Triticum turgidum subsp. dicoccoides,770.798,22.476,11.772,0.042,False
+g50200,37.075,41.575,Syria,West Asia,1,Triticum monococcum subsp. aegilopoides,512.855,26.795,14.363,0.042,False
+g57460,46.775,23.325,Romania,Europe,1,Triticum monococcum,733.026,13.755,4.503,0.042,False
+g54248,40.675,35.325,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,522.016,19.192,7.985,0.042,False
+g51635,38.225,27.225,Turkey,West Asia,1,Triticum monococcum,782.361,24.053,13.754,0.042,False
+g46401,33.775,36.125,Syria,West Asia,10,Triticum turgidum subsp. dicoccoides; Triticum urartu,552.292,20.788,9.080,0.042,False
+g55812,42.425,13.275,Italy,Europe,2,Triticum monococcum,835.471,15.276,6.607,0.042,False
+g52231,38.775,38.775,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,422.169,20.644,9.936,0.042,False
+g49556,36.625,37.675,Syria,West Asia,3,Triticum urartu,334.100,25.157,13.334,0.042,False
+g53531,40.025,32.825,Turkey,West Asia,3,Triticum monococcum,518.059,17.970,6.226,0.041,False
+g45721,32.825,35.475,Israel,West Asia,17,Triticum turgidum subsp. dicoccoides,627.609,28.054,16.753,0.041,False
+g51602,38.175,41.525,Turkey,West Asia,3,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,730.063,22.730,10.895,0.041,False
+g50124,37.025,41.725,Syria,West Asia,2,Triticum monococcum subsp. aegilopoides; Triticum urartu,544.151,27.012,14.256,0.041,False
+g49505,36.575,44.525,Iraq,West Asia,3,Triticum timopheevii subsp. armeniacum,1114.078,22.852,10.786,0.041,False
+g50189,37.075,38.275,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,422.734,24.676,12.843,0.041,False
+g57677,47.325,36.275,Ukraine,Europe,1,Triticum monococcum,718.594,15.341,6.133,0.041,False
+g49915,36.875,42.975,Iraq,West Asia,101,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,727.116,25.399,12.819,0.041,False
+g52228,38.775,36.525,Turkey,West Asia,18,Triticum monococcum; Triticum monococcum subsp. aegilopoides,496.619,16.774,5.808,0.041,False
+g48858,36.125,44.725,Iraq,West Asia,2,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,912.150,25.154,11.952,0.041,False
+g46591,34.025,36.175,Lebanon,West Asia,52,Triticum urartu,418.578,21.684,10.933,0.041,False
+g57356,46.575,25.025,Romania,Europe,1,Triticum monococcum,915.868,12.916,3.746,0.041,False
+g46262,33.575,36.075,Syria,West Asia,8,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,373.872,21.942,9.769,0.041,False
+g51275,37.875,40.875,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,509.745,25.046,12.090,0.041,False
+g55968,42.725,13.025,Italy,Europe,1,Triticum monococcum,954.989,15.589,7.049,0.041,False
+g46292,33.625,35.875,Lebanon,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,615.237,21.426,9.690,0.041,False
+g45581,32.675,36.875,Syria,West Asia,13,Triticum monococcum; Triticum turgidum subsp. dicoccoides; Triticum urartu,251.006,23.463,10.813,0.041,False
+g44860,31.825,35.025,Israel,West Asia,20,Triticum turgidum subsp. dicoccoides,589.801,26.641,16.727,0.041,False
+g52515,39.075,35.575,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,434.462,18.106,5.659,0.041,False
+g47327,34.775,-5.325,Morocco,North Africa,3,Triticum monococcum,882.786,26.162,14.247,0.040,False
+g45496,32.575,36.675,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,336.769,23.055,11.036,0.040,False
+g50929,37.625,29.175,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,657.976,21.362,9.232,0.040,False
+g56760,44.525,5.175,France,Europe,4,Triticum monococcum,847.362,14.811,5.353,0.040,False
+g50878,37.575,39.725,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,596.945,22.184,11.163,0.040,False
+g51215,37.825,40.325,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,503.960,24.344,11.606,0.040,False
+g45236,32.275,35.925,Jordan,West Asia,1,Triticum turgidum subsp. dicoccoides,522.521,26.045,13.853,0.040,False
+g50548,37.325,42.175,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,711.229,25.609,12.849,0.040,False
+g52951,39.525,33.775,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,550.953,18.455,6.874,0.040,False
+g49179,36.325,44.975,Iraq,West Asia,3,Triticum timopheevii subsp. armeniacum,817.916,22.394,10.547,0.040,False
+g49499,36.575,37.575,Syria,West Asia,1,Triticum urartu,327.186,25.222,13.363,0.040,False
+g51074,37.725,39.325,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,571.583,23.382,11.504,0.040,False
+g50381,37.225,39.525,Turkey,West Asia,8,Triticum monococcum subsp. aegilopoides; Triticum urartu,457.740,24.655,12.748,0.040,False
+g50540,37.325,37.475,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum turgidum subsp. dicoccoides,508.621,23.336,11.277,0.040,False
+g45675,32.775,36.675,Syria,West Asia,6,Triticum turgidum subsp. dicoccoides,334.472,22.723,10.204,0.039,False
+g49433,36.525,40.725,Syria,West Asia,11,Triticum monococcum subsp. aegilopoides; Triticum urartu,254.100,27.481,15.669,0.039,False
+g55387,41.775,26.225,Bulgaria,Europe,4,Triticum monococcum subsp. aegilopoides,717.544,20.438,9.668,0.039,False
+g51162,37.775,39.825,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,667.419,20.716,9.400,0.039,False
+g49848,36.825,37.225,Turkey,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,493.720,23.852,11.678,0.039,False
+g52954,39.525,39.025,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,751.613,16.447,6.002,0.039,False
+g55925,42.625,22.975,Bulgaria,Europe,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,843.828,16.669,5.646,0.039,False
+g46073,33.325,35.925,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,643.303,22.281,9.903,0.039,False
+g47716,35.075,-5.475,Morocco,North Africa,6,Triticum monococcum,883.513,25.580,14.467,0.039,False
+g52083,38.625,39.075,Turkey,West Asia,10,Triticum monococcum; Triticum monococcum subsp. aegilopoides,438.255,20.844,10.366,0.039,False
+g50485,37.275,40.725,Turkey,West Asia,105,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,741.731,24.871,13.036,0.038,False
+g50952,37.625,38.975,Turkey,West Asia,9,Triticum monococcum subsp. aegilopoides; Triticum urartu,480.034,24.389,12.301,0.038,False
+g45998,33.225,36.075,Syria,West Asia,3,Triticum turgidum subsp. dicoccoides,340.785,24.018,10.899,0.038,False
+g53667,40.125,44.325,Armenia,West Asia,8,Triticum monococcum; Triticum monococcum subsp. aegilopoides,315.084,19.552,7.788,0.038,False
+g53224,39.775,45.175,Armenia,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,417.644,16.761,5.707,0.038,False
+g51500,38.075,34.325,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,559.103,16.850,6.059,0.038,False
+g46902,34.375,47.425,Iran,South Asia,1,Triticum monococcum subsp. aegilopoides,628.624,24.279,11.102,0.038,False
+g50030,36.975,39.875,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,385.367,26.174,14.220,0.038,False
+g55187,41.575,27.625,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,712.592,18.833,10.235,0.038,False
+g50764,37.525,-4.325,Spain,Europe,12,Triticum monococcum,535.542,23.981,11.879,0.038,False
+g50334,37.175,41.325,Turkey,West Asia,10,Triticum monococcum subsp. aegilopoides; Triticum urartu,467.418,24.791,13.013,0.038,False
+g56115,43.025,25.025,Bulgaria,Europe,21,Triticum monococcum,888.202,17.559,7.637,0.038,False
+g55688,42.175,26.375,Bulgaria,Europe,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,712.900,19.523,9.435,0.037,False
+g50472,37.275,37.325,Turkey,West Asia,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides,533.892,23.207,11.286,0.037,False
+g49563,36.625,44.525,Iraq,West Asia,1,Triticum timopheevii subsp. armeniacum,1078.790,23.039,10.907,0.037,False
+g49236,36.375,43.125,Iraq,West Asia,2,Triticum monococcum subsp. aegilopoides,410.253,28.574,16.354,0.037,False
+g55294,41.675,33.725,Turkey,West Asia,1,Triticum monococcum,786.096,17.501,7.577,0.037,False
+g50372,37.225,37.875,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides; Triticum urartu,469.494,24.677,12.419,0.037,False
+g51452,38.025,41.475,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,618.548,24.345,11.829,0.037,False
+g54201,40.625,31.575,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,792.003,16.596,5.965,0.037,False
+g50537,37.325,37.125,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,622.099,23.627,11.727,0.037,False
+g52175,38.725,41.475,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides,813.206,18.082,7.030,0.037,False
+g45520,32.625,35.275,Israel,West Asia,18,Triticum turgidum subsp. dicoccoides,523.217,27.406,16.589,0.037,False
+g50936,37.625,31.725,Turkey,West Asia,3,Triticum monococcum,555.825,18.307,9.191,0.036,False
+g45374,32.475,35.825,Jordan,West Asia,8,Triticum turgidum subsp. dicoccoides,466.143,25.149,13.129,0.036,False
+g45437,32.525,44.425,Iraq,West Asia,3,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,168.252,32.518,19.003,0.036,False
+g45497,32.575,36.875,Syria,West Asia,4,Triticum turgidum subsp. dicoccoides; Triticum urartu,247.676,22.765,10.398,0.036,False
+g52403,38.975,34.525,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,399.568,17.960,5.386,0.036,False
+g46210,33.525,35.775,Lebanon,West Asia,4,Triticum turgidum subsp. dicoccoides,867.727,21.738,10.264,0.036,False
+g45761,32.875,35.775,Israel,West Asia,1,Triticum turgidum subsp. dicoccoides,504.500,26.066,13.915,0.036,False
+g49900,36.875,37.325,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,469.073,23.816,11.854,0.036,False
+g53530,40.025,32.775,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,523.978,18.177,6.370,0.036,False
+g54158,40.575,44.675,Armenia,West Asia,16,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii,723.655,14.063,5.232,0.036,False
+g50385,37.225,39.925,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,486.184,25.020,12.795,0.036,False
+g54410,40.825,32.975,Turkey,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides,556.324,17.332,6.365,0.036,False
+g49897,36.875,36.975,Turkey,West Asia,10,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,610.893,23.678,11.207,0.036,False
+g50326,37.175,38.875,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,453.659,25.526,13.708,0.036,False
+g47572,34.975,36.775,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,328.857,25.951,13.953,0.036,False
+g57174,46.075,23.175,Romania,Europe,1,Triticum monococcum,688.805,13.385,4.004,0.036,False
+g57294,46.375,26.475,Romania,Europe,1,Triticum monococcum,723.617,13.409,4.016,0.036,False
+g54528,40.975,19.875,Albania,Europe,2,Triticum monococcum,1115.136,21.457,10.622,0.036,False
+g50487,37.275,41.775,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,618.415,24.193,12.213,0.036,False
+g51436,38.025,29.275,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,617.005,22.073,9.553,0.035,False
+g52120,38.675,36.275,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,485.718,16.811,5.182,0.035,False
+g45622,32.725,36.625,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,356.781,23.168,10.691,0.035,False
+g52949,39.525,33.175,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,471.615,17.792,6.369,0.035,False
+g53274,39.825,44.725,Armenia,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum,265.190,18.717,7.854,0.035,False
+g53642,40.125,28.025,Turkey,West Asia,2,Triticum monococcum,734.979,21.432,12.464,0.035,False
+g50473,37.275,37.375,Turkey,West Asia,11,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,529.785,23.401,11.452,0.035,False
+g50380,37.225,39.375,Turkey,West Asia,44,Triticum monococcum subsp. aegilopoides,432.228,24.492,12.454,0.035,False
+g56105,43.025,12.575,Italy,Europe,1,Triticum monococcum,903.155,20.020,10.480,0.035,False
+g52075,38.625,34.975,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,332.244,17.980,5.042,0.035,False
+g57554,47.025,20.025,Hungary,Europe,8,Triticum monococcum,598.542,17.731,8.253,0.035,False
+g50863,37.575,31.575,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,636.634,18.709,9.432,0.035,False
+g49777,36.775,37.275,Turkey,West Asia,9,Triticum turgidum subsp. dicoccoides; Triticum urartu,460.377,24.162,11.991,0.035,False
+g51424,38.025,-4.825,Spain,Europe,1,Triticum monococcum,553.414,24.722,13.105,0.035,False
+g50257,37.125,41.125,Turkey,West Asia,10,Triticum monococcum subsp. aegilopoides; Triticum urartu,421.781,26.078,14.327,0.035,False
+g55811,42.425,12.925,Italy,Europe,3,Triticum monococcum,935.415,16.295,7.324,0.035,False
+g54581,41.025,20.025,Albania,Europe,23,Triticum monococcum,1283.176,21.502,10.310,0.035,False
+g48929,36.175,50.075,Iran,South Asia,84,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,309.825,22.744,10.180,0.035,False
+g50597,37.375,37.575,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,510.521,23.556,11.356,0.035,False
+g53649,40.125,30.925,Turkey,West Asia,1,Triticum monococcum,653.979,19.999,8.225,0.034,False
+g54349,40.775,22.275,Greece,Europe,1,Triticum monococcum subsp. aegilopoides,656.236,21.800,10.479,0.034,False
+g50031,36.975,39.975,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,381.813,26.237,14.010,0.034,False
+g50930,37.625,29.775,Turkey,West Asia,7,Triticum monococcum subsp. aegilopoides,539.345,20.387,9.489,0.034,False
+g51012,37.675,38.225,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,713.254,23.513,11.886,0.034,False
+g53641,40.125,27.675,Turkey,West Asia,2,Triticum monococcum,719.579,21.013,12.046,0.034,False
+g56733,44.425,20.425,Serbia,Europe,1,Triticum monococcum,858.546,19.007,8.939,0.034,False
+g54150,40.575,30.925,Turkey,West Asia,24,Triticum monococcum; Triticum monococcum subsp. aegilopoides,903.623,18.370,7.599,0.034,False
+g52950,39.525,33.525,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,515.764,17.901,6.321,0.034,False
+g45573,32.675,35.425,Israel,West Asia,1,Triticum turgidum subsp. dicoccoides,529.381,27.698,16.462,0.034,False
+g50256,37.125,41.025,Turkey,West Asia,14,Triticum monococcum subsp. aegilopoides; Triticum urartu,450.506,26.000,14.367,0.034,False
+g51020,37.675,39.525,Turkey,West Asia,105,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,553.368,22.655,11.302,0.034,False
+g45756,32.875,35.375,Israel,West Asia,5,Triticum turgidum subsp. dicoccoides,729.592,26.238,15.766,0.034,False
+g58245,49.025,32.025,Ukraine,Europe,1,Triticum monococcum subsp. aegilopoides,633.560,14.047,5.351,0.034,False
+g50486,37.275,41.625,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,577.010,24.117,12.356,0.034,False
+g54348,40.775,21.475,Greece,Europe,1,Triticum monococcum subsp. aegilopoides,775.240,18.994,8.216,0.034,False
+g46296,33.625,36.125,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,359.871,22.337,10.204,0.034,False
+g45309,32.375,35.925,Jordan,West Asia,4,Triticum turgidum subsp. dicoccoides,414.667,25.049,12.878,0.034,False
+g55628,42.075,26.325,Bulgaria,Europe,7,Triticum monococcum subsp. aegilopoides,716.373,18.957,8.875,0.034,False
+g47514,34.925,36.825,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,340.537,25.690,13.615,0.034,False
+g47652,35.025,36.675,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,366.367,25.815,13.970,0.033,False
+g46647,34.075,46.525,Iran,South Asia,5,Triticum urartu,536.894,24.773,10.972,0.033,False
+g43820,30.675,35.675,Jordan,West Asia,4,Triticum turgidum subsp. dicoccoides; Triticum urartu,250.564,22.361,11.213,0.033,False
+g51267,37.875,39.825,Turkey,West Asia,4,Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides,617.824,22.366,10.587,0.033,False
+g49622,36.675,37.475,Turkey,West Asia,3,Triticum urartu,357.080,24.814,12.853,0.033,False
+g49778,36.775,37.475,Turkey,West Asia,13,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,393.692,24.303,12.348,0.033,False
+g45880,33.025,35.625,Israel,West Asia,37,Triticum turgidum subsp. dicoccoides,601.366,27.160,15.588,0.033,False
+g46164,33.475,36.275,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides; Triticum urartu,202.267,24.783,11.684,0.033,False
+g54920,41.325,19.825,Albania,Europe,1,Triticum monococcum,1457.348,21.221,11.624,0.032,False
+g50474,37.275,37.475,Turkey,West Asia,3,Triticum monococcum; Triticum turgidum subsp. dicoccoides,507.049,23.529,11.520,0.032,False
+g53517,40.025,28.025,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,729.714,21.635,12.109,0.032,False
+g55746,42.275,24.825,Bulgaria,Europe,3,Triticum monococcum subsp. aegilopoides,674.674,19.470,8.090,0.032,False
+g45839,32.975,36.575,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,298.427,25.443,12.630,0.032,False
+g50664,37.425,37.675,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,515.664,24.246,11.883,0.032,False
+g53268,39.825,37.275,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,553.397,17.848,6.049,0.032,False
+g46503,33.925,-87.575,United States of America,North and Central America,4,Triticum monococcum,1709.770,23.630,13.107,0.032,False
+g50944,37.625,38.225,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,680.863,23.883,12.255,0.032,False
+g54488,40.925,26.375,Turkey,West Asia,1,Triticum monococcum,707.645,21.358,11.869,0.031,False
+g53735,40.175,47.675,Azerbaijan,West Asia,3,Triticum monococcum,379.364,23.184,12.323,0.031,False
+g46973,34.425,47.425,Iran,South Asia,19,Triticum monococcum subsp. aegilopoides,628.145,24.205,11.085,0.031,False
+g45075,32.075,35.725,Jordan,West Asia,3,Triticum turgidum subsp. dicoccoides,503.858,24.889,13.163,0.031,False
+g52603,39.175,45.425,Azerbaijan,West Asia,2,Triticum monococcum subsp. aegilopoides,333.247,19.560,8.036,0.031,False
+g51322,37.925,33.925,Turkey,West Asia,3,Triticum turgidum subsp. dicoccoides,356.350,19.004,7.883,0.031,False
+g45021,32.025,35.775,Jordan,West Asia,3,Triticum turgidum subsp. dicoccoides,498.258,25.661,14.053,0.031,False
+g45436,32.525,36.875,Syria,West Asia,1,Triticum urartu,245.354,22.957,10.732,0.031,False
+g49860,36.825,44.825,Iraq,West Asia,4,Triticum monococcum; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,1037.806,18.941,8.095,0.031,False
+g50954,37.625,39.525,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,564.291,22.768,11.449,0.030,False
+g51911,38.475,38.225,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,403.784,21.923,9.794,0.030,False
+g46856,34.325,46.275,Iran,South Asia,1,Triticum timopheevii subsp. armeniacum,586.056,24.134,11.076,0.030,False
+g51321,37.925,32.175,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,485.684,17.242,6.991,0.030,False
+g53055,39.625,32.675,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,486.553,17.962,6.496,0.030,False
+g51256,37.875,30.825,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,731.237,18.810,8.913,0.030,False
+g53321,39.875,32.825,Turkey,West Asia,2,Triticum monococcum; Triticum monococcum subsp. aegilopoides,494.158,17.989,6.463,0.030,False
+g50476,37.275,37.575,Turkey,West Asia,1,Triticum urartu,496.272,23.899,11.818,0.030,False
+g53377,39.925,32.925,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,505.585,18.127,6.644,0.030,False
+g48276,35.575,36.925,Syria,West Asia,3,Triticum urartu,351.128,25.728,13.354,0.030,False
+g55658,42.125,24.775,Bulgaria,Europe,3,Triticum monococcum,633.236,19.512,8.399,0.029,False
+g47494,34.925,-5.375,Morocco,North Africa,2,Triticum monococcum,1033.324,25.461,13.908,0.029,False
+g53440,39.975,32.775,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,501.710,18.411,6.671,0.029,False
+g50370,37.225,37.325,Turkey,West Asia,2,Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides,518.750,23.011,11.123,0.029,False
+g55391,41.775,34.975,Turkey,West Asia,5,Triticum urartu,828.908,18.508,9.118,0.029,False
+g49314,36.425,49.875,Iran,South Asia,1,Triticum monococcum subsp. aegilopoides,434.055,21.399,10.133,0.029,False
+g50382,37.225,39.675,Turkey,West Asia,36,Triticum monococcum subsp. aegilopoides; Triticum urartu,494.604,24.912,13.003,0.029,False
+g56426,43.625,21.875,Serbia,Europe,1,Triticum monococcum,813.505,16.837,6.671,0.029,False
+g52117,38.675,35.175,Turkey,West Asia,9,Triticum monococcum subsp. aegilopoides,411.065,17.846,5.446,0.029,False
+g50538,37.325,37.175,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,575.240,23.005,11.103,0.029,False
+g53847,40.275,34.225,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,592.092,19.145,6.622,0.029,False
+g45928,33.075,35.525,Israel,West Asia,35,Triticum turgidum subsp. dicoccoides,667.001,24.378,13.335,0.029,False
+g55652,42.125,21.725,Macedonia,Europe,1,Triticum monococcum,660.815,19.085,7.567,0.029,False
+g56599,44.075,5.425,France,Europe,1,Triticum monococcum,987.630,14.329,3.987,0.029,False
+g53435,39.975,30.225,Turkey,West Asia,2,Triticum monococcum; Triticum monococcum subsp. aegilopoides,553.958,19.119,6.929,0.029,False
+g50099,37.025,37.125,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,561.421,23.179,11.169,0.028,False
+g53529,40.025,32.575,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,514.704,18.679,6.376,0.028,False
+g58533,50.475,7.825,Germany,Europe,1,Triticum monococcum,908.519,14.552,7.177,0.028,False
+g50037,36.975,42.725,Iraq,West Asia,2,Triticum monococcum,930.138,26.051,13.035,0.028,False
+g53091,39.675,32.575,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,474.807,17.610,5.757,0.028,False
+g50663,37.425,37.575,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,511.651,24.055,11.795,0.028,False
+g50713,37.475,39.425,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,535.431,23.555,12.056,0.028,False
+g45808,32.925,36.225,Syria,West Asia,4,Triticum turgidum subsp. dicoccoides; Triticum urartu,296.267,26.156,12.918,0.028,False
+g51164,37.775,41.525,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,577.900,24.379,12.216,0.028,False
+g51546,38.125,38.275,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,588.278,19.188,8.554,0.028,False
+g52118,38.675,35.225,Turkey,West Asia,4,Triticum monococcum subsp. aegilopoides,423.159,18.116,5.863,0.028,False
+g46209,33.525,35.725,Lebanon,West Asia,2,Triticum turgidum subsp. dicoccoides,901.350,21.733,10.509,0.028,False
+g46858,34.325,47.075,Iran,South Asia,28,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,488.152,24.648,10.819,0.027,False
+g53373,39.925,30.075,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,545.092,19.097,7.295,0.027,False
+g53439,39.975,32.725,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides,502.705,18.545,6.701,0.027,False
+g52500,39.075,-8.225,Portugal,Europe,1,Triticum monococcum,588.430,22.530,10.777,0.027,False
+g52647,39.225,42.725,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,496.199,16.529,3.452,0.027,False
+g50020,36.975,37.075,Turkey,West Asia,4,Triticum monococcum; Triticum urartu,566.151,23.447,11.293,0.027,False
+g55667,42.175,-120.325,United States of America,North and Central America,1,Triticum monococcum,467.947,16.183,3.387,0.027,False
+g53648,40.125,30.425,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,620.593,19.364,7.451,0.027,False
+g47512,34.925,36.675,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,410.086,25.749,13.821,0.027,False
+g43853,30.725,52.675,Iran,South Asia,6,Triticum timopheevii subsp. armeniacum; Triticum urartu,275.029,24.767,11.727,0.027,False
+g46644,34.075,36.225,Lebanon,West Asia,2,Triticum urartu,474.123,21.569,10.980,0.027,False
+g52634,39.225,26.275,Greece,Europe,1,Triticum monococcum subsp. aegilopoides,661.635,21.982,15.954,0.027,False
+g53252,39.825,-2.975,Spain,Europe,1,Triticum monococcum,409.629,21.815,10.318,0.027,False
+g49856,36.825,40.025,Syria,West Asia,1,Triticum monococcum subsp. aegilopoides,345.317,26.469,14.337,0.027,False
+g45949,33.125,35.575,Israel,West Asia,101,Triticum turgidum subsp. dicoccoides,565.197,26.419,15.402,0.027,False
+g53532,40.025,32.925,Turkey,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides,515.615,18.079,6.457,0.027,False
+g50253,37.125,40.775,Turkey,West Asia,8,Triticum monococcum; Triticum urartu,514.965,26.000,13.898,0.027,False
+g50543,37.325,38.575,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,464.127,24.429,13.504,0.026,False
+g53519,40.025,28.175,Turkey,West Asia,3,Triticum monococcum,735.843,21.897,12.236,0.026,False
+g45832,32.975,35.525,Israel,West Asia,206,Triticum turgidum subsp. dicoccoides,660.930,23.904,12.424,0.026,False
+g49245,36.375,45.125,Iraq,West Asia,2,Triticum timopheevii subsp. armeniacum,849.948,21.398,9.679,0.026,False
+g45985,33.175,36.175,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides,278.282,24.926,11.544,0.026,False
+g44931,31.925,35.375,Palestine,West Asia,1,Triticum turgidum subsp. dicoccoides,383.513,28.277,17.149,0.026,False
+g52782,39.375,33.775,Turkey,West Asia,17,Triticum monococcum subsp. aegilopoides,573.174,18.108,6.786,0.026,False
+g47653,35.025,36.725,Syria,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,338.292,25.778,13.803,0.026,False
+g53512,40.025,26.575,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,700.012,20.453,11.088,0.026,False
+g50462,37.275,33.025,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,428.649,20.044,8.428,0.026,False
+g54346,40.775,20.825,Albania,Europe,1,Triticum monococcum,836.263,16.659,7.208,0.026,False
+g52407,38.975,39.475,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,858.221,20.056,8.093,0.026,False
+g53057,39.625,32.875,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,484.117,17.693,6.449,0.026,False
+g50601,37.375,38.725,Turkey,West Asia,1,Triticum monococcum,467.998,24.804,13.733,0.026,False
+g48204,35.525,37.225,Syria,West Asia,1,Triticum urartu,278.894,26.504,14.062,0.025,False
+g55792,42.375,25.075,Bulgaria,Europe,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides,737.865,18.936,8.027,0.025,False
+g52777,39.375,27.675,Turkey,West Asia,2,Triticum monococcum; Triticum monococcum subsp. aegilopoides,623.117,21.617,11.222,0.025,False
+g53546,40.025,44.475,Armenia,West Asia,1,Triticum timopheevii subsp. armeniacum,292.415,19.998,8.245,0.025,False
+g54536,40.975,32.175,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,1231.544,17.469,6.729,0.025,False
+g49847,36.825,37.175,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,518.263,23.649,11.367,0.025,False
+g50957,37.625,40.475,Turkey,West Asia,4,Triticum monococcum subsp. aegilopoides,549.662,23.512,11.246,0.025,False
+g55466,41.875,26.525,Bulgaria,Europe,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,722.316,19.763,9.536,0.025,False
+g54411,40.825,33.625,Turkey,West Asia,2,Triticum monococcum; Triticum monococcum subsp. aegilopoides,535.043,17.549,6.204,0.025,False
+g49901,36.875,37.375,Turkey,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,452.229,23.882,11.975,0.025,False
+g46900,34.375,47.025,Iran,South Asia,17,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,475.255,24.641,10.644,0.024,False
+g47511,34.925,36.625,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,455.773,25.722,13.906,0.024,False
+g50322,37.175,37.475,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,496.145,23.278,11.410,0.024,False
+g55028,41.425,26.925,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,791.610,20.916,10.376,0.024,False
+g50383,37.225,39.725,Turkey,West Asia,53,Triticum monococcum subsp. aegilopoides; Triticum urartu,496.452,24.922,13.013,0.024,False
+g46023,33.275,-7.175,Morocco,North Africa,1,Triticum monococcum,348.106,26.810,15.734,0.024,False
+g51373,37.975,31.525,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,576.262,17.768,8.434,0.024,False
+g57660,47.275,22.125,Romania,Europe,18,Triticum monococcum,664.460,16.958,7.604,0.024,False
+g52553,39.125,29.525,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,651.444,19.209,7.072,0.024,False
+g46212,33.525,35.875,Lebanon,West Asia,100,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,684.742,21.387,9.659,0.023,False
+g48212,35.525,45.475,Iraq,West Asia,6,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,828.757,25.479,11.773,0.023,False
+g50479,37.275,38.575,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,458.996,24.381,13.474,0.023,False
+g57094,45.775,22.875,Romania,Europe,1,Triticum monococcum,721.947,16.790,7.310,0.023,False
+g50594,37.375,37.375,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,536.865,23.045,11.013,0.023,False
+g50552,37.325,46.175,Iran,South Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,297.155,19.925,7.883,0.023,False
+g50023,36.975,37.525,Turkey,West Asia,80,Triticum urartu,440.705,23.916,12.302,0.023,False
+g50593,37.375,37.225,Turkey,West Asia,1,Triticum timopheevii subsp. armeniacum,562.460,23.154,11.219,0.023,False
+g55687,42.175,26.325,Bulgaria,Europe,2,Triticum monococcum; Triticum monococcum subsp. aegilopoides,716.973,19.506,9.356,0.023,False
+g50375,37.225,38.225,Turkey,West Asia,80,Triticum urartu,456.238,24.719,13.217,0.023,False
+g57003,45.475,-122.425,United States of America,North and Central America,1,Triticum monococcum,1297.115,17.809,7.483,0.023,False
+g45623,32.725,36.675,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,335.731,22.454,10.024,0.023,False
+g47570,34.975,36.625,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,468.726,25.721,14.021,0.023,False
+g51022,37.675,40.475,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,534.560,23.823,11.353,0.023,False
+g48460,35.775,45.125,Iraq,West Asia,59,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,801.479,25.347,11.828,0.023,False
+g53756,40.225,26.525,Turkey,West Asia,1,Triticum monococcum,686.547,20.903,13.738,0.023,False
+g51324,37.925,34.625,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,360.450,18.267,7.493,0.022,False
+g54798,41.225,33.575,Turkey,West Asia,1,Triticum monococcum,643.954,17.948,6.583,0.022,False
+g50368,37.225,37.175,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,553.442,22.850,10.979,0.022,False
+g45109,32.125,34.775,Israel,West Asia,2,Triticum turgidum subsp. dicoccoides,536.533,26.885,20.507,0.022,False
+g55221,41.625,-0.875,Spain,Europe,10,Triticum monococcum,383.403,22.333,10.715,0.022,False
+g52880,39.475,32.475,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,479.222,18.207,6.452,0.022,False
+g45377,32.475,36.625,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,309.226,23.960,11.977,0.022,False
+g53056,39.625,32.725,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,486.405,18.053,6.732,0.021,False
+g46972,34.425,47.025,Iran,South Asia,4,Triticum monococcum,480.379,24.597,10.591,0.021,False
+g56135,43.075,-7.675,Spain,Europe,7,Triticum monococcum,1000.295,18.855,10.699,0.021,False
+g46589,34.025,36.025,Lebanon,West Asia,52,Triticum urartu,647.276,20.854,9.775,0.021,False
+g53367,39.925,21.225,Greece,Europe,2,Triticum monococcum subsp. aegilopoides,1133.799,17.446,6.710,0.021,False
+g49902,36.875,37.525,Turkey,West Asia,12,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,405.561,24.394,12.628,0.020,False
+g50195,37.075,40.975,Syria,West Asia,3,Triticum urartu,458.251,26.343,14.590,0.020,False
+g48404,35.725,36.775,Syria,West Asia,2,Triticum urartu,421.839,25.632,13.571,0.020,False
+g45878,33.025,35.525,Israel,West Asia,1,Triticum turgidum subsp. dicoccoides,666.918,24.425,13.098,0.020,False
+g49688,36.725,37.225,Turkey,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,463.778,24.332,12.062,0.020,False
+g50021,36.975,37.175,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,537.192,23.044,11.040,0.020,False
+g53095,39.675,35.675,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,557.498,18.211,6.142,0.020,False
+g45495,32.575,36.575,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides,316.909,24.276,12.058,0.019,False
+g54180,40.625,-3.175,Spain,Europe,1,Triticum monococcum,446.408,21.299,9.356,0.019,False
+g52019,38.575,38.225,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,422.542,21.598,9.439,0.019,False
+g47513,34.925,36.725,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,366.158,25.808,13.766,0.019,False
+g53434,39.975,28.875,Turkey,West Asia,2,Triticum monococcum,754.199,19.794,9.525,0.019,False
+g50469,37.275,37.175,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,576.324,23.035,11.160,0.019,False
+g48280,35.575,45.325,Iraq,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,803.091,25.660,12.020,0.019,False
+g50388,37.225,40.275,Turkey,West Asia,4,Triticum monococcum subsp. aegilopoides,470.670,25.435,12.908,0.019,False
+g52892,39.475,47.075,Azerbaijan,West Asia,1,Triticum monococcum subsp. aegilopoides,510.745,21.209,10.835,0.019,False
+g55386,41.775,26.075,Bulgaria,Europe,1,Triticum monococcum subsp. aegilopoides,731.814,20.413,9.655,0.019,False
+g52828,39.425,33.875,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,536.202,17.649,6.281,0.019,False
+g54866,41.275,26.725,Turkey,West Asia,1,Triticum monococcum,832.278,21.148,10.518,0.019,False
+g51903,38.475,30.625,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,520.697,18.688,7.078,0.019,False
+g45353,32.425,36.625,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides,260.755,24.053,11.987,0.018,False
+g45811,32.925,36.725,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,302.463,24.242,11.661,0.018,False
+g51040,37.725,-3.975,Spain,Europe,2,Triticum monococcum,541.672,24.345,12.190,0.018,False
+g45932,33.075,44.375,Iraq,West Asia,37,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum,203.040,32.338,19.212,0.018,False
+g56305,43.325,25.175,Bulgaria,Europe,2,Triticum monococcum subsp. aegilopoides,683.673,18.861,8.614,0.018,False
+g58708,51.375,5.175,Netherlands,Europe,2,Triticum timopheevii subsp. armeniacum,852.186,16.028,8.511,0.018,False
+g49303,36.425,37.075,Syria,West Asia,6,Triticum urartu,413.236,25.512,13.257,0.018,False
+g54106,40.525,42.825,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,610.765,15.131,3.752,0.018,False
+g53008,39.575,32.675,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,482.255,17.950,6.562,0.017,False
+g50953,37.625,39.375,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,566.740,23.500,11.835,0.017,False
+g52696,39.275,37.275,Turkey,West Asia,3,Triticum turgidum subsp. dicoccoides; Triticum urartu,485.823,17.286,5.145,0.017,False
+g49780,36.775,38.425,Syria,West Asia,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,342.398,25.460,13.613,0.017,False
+g52162,38.725,35.225,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,433.651,17.838,5.607,0.017,False
+g50250,37.125,40.075,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,428.676,25.689,13.249,0.017,False
+g57232,46.225,22.875,Romania,Europe,1,Triticum monococcum,756.058,13.823,5.089,0.017,False
+g45278,32.325,35.675,Jordan,West Asia,5,Triticum turgidum subsp. dicoccoides,509.046,26.044,14.002,0.017,False
+g52278,38.825,38.675,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,450.439,20.311,9.412,0.017,False
+g52219,38.775,30.475,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,491.144,19.073,6.556,0.017,False
+g50373,37.225,37.975,Turkey,West Asia,45,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,468.200,24.385,12.025,0.017,False
+g47455,34.875,36.675,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,424.579,25.620,13.580,0.016,False
+g49776,36.775,37.125,Turkey,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,535.514,23.667,11.172,0.016,False
+g48020,35.325,46.975,Iran,South Asia,5,Triticum monococcum subsp. aegilopoides; Triticum urartu,508.585,21.704,7.938,0.016,False
+g50539,37.325,37.275,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,545.178,23.101,11.178,0.016,False
+g53374,39.925,32.775,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,485.363,18.509,6.846,0.016,False
+g49554,36.625,37.525,Syria,West Asia,3,Triticum urartu,357.548,24.987,13.082,0.016,False
+g50480,37.275,38.675,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,457.339,24.465,13.469,0.016,False
+g49500,36.575,37.675,Syria,West Asia,3,Triticum urartu,325.919,25.347,13.537,0.016,False
+g45674,32.775,36.625,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,343.091,23.530,10.970,0.016,False
+g53768,40.225,29.175,Turkey,West Asia,1,Triticum monococcum,794.723,20.171,10.710,0.016,False
+g55288,41.675,27.075,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,711.156,19.806,10.019,0.016,False
+g53203,39.775,32.525,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,486.337,18.316,6.119,0.016,False
+g47405,34.825,36.575,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,523.610,25.347,13.393,0.015,False
+g57751,47.525,22.125,Romania,Europe,1,Triticum monococcum,645.847,17.067,7.535,0.015,False
+g57958,48.075,2.525,France,Europe,1,Triticum monococcum,644.860,17.421,8.648,0.015,False
+g53276,39.825,44.825,Armenia,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides,342.642,17.333,6.590,0.015,False
+g50712,37.475,39.375,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,519.872,23.709,12.098,0.015,False
+g45534,32.625,36.725,Syria,West Asia,5,Triticum urartu,304.846,22.142,10.068,0.015,False
+g45587,32.675,67.275,Afghanistan,South Asia,1,Triticum timopheevii subsp. armeniacum,224.788,19.862,6.061,0.015,False
+g52946,39.525,32.575,Turkey,West Asia,1,Triticum monococcum,478.793,17.753,6.195,0.015,False
+g51784,38.375,26.775,Turkey,West Asia,22,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum,590.969,23.623,17.935,0.015,False
+g49689,36.725,37.275,Turkey,West Asia,3,Triticum monococcum,444.567,24.388,12.205,0.014,False
+g54088,40.525,21.175,Greece,Europe,2,Triticum monococcum subsp. aegilopoides,833.105,18.810,7.467,0.014,False
+g51217,37.825,40.575,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,531.192,24.975,12.082,0.014,False
+g49428,36.525,36.975,Syria,West Asia,10,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,533.344,24.912,12.336,0.014,False
+g49899,36.875,37.175,Turkey,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,524.589,23.587,11.396,0.013,False
+g53590,40.075,26.975,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides,761.242,20.324,11.321,0.013,False
+g51013,37.675,38.375,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,674.524,23.749,12.376,0.013,False
+g53088,39.675,31.175,Turkey,West Asia,1,Triticum monococcum,572.412,19.260,6.822,0.013,False
+g50193,37.075,40.675,Syria,West Asia,8,Triticum urartu,464.059,26.225,13.845,0.013,False
+g49898,36.875,37.125,Turkey,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,546.447,23.450,11.164,0.013,False
+g51554,38.125,40.775,Turkey,West Asia,8,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum urartu,590.965,23.802,10.793,0.012,False
+g52781,39.375,33.725,Turkey,West Asia,33,Triticum monococcum; Triticum monococcum subsp. aegilopoides,572.244,18.035,6.717,0.012,False
+g57194,46.125,23.125,Romania,Europe,1,Triticum monococcum,722.644,12.302,3.187,0.012,False
+g48309,35.625,36.575,Syria,West Asia,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides,482.699,24.659,12.677,0.011,False
+g57261,46.275,25.225,Romania,Europe,2,Triticum monococcum,715.588,12.978,3.737,0.011,False
+g45532,32.625,36.575,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,343.572,24.199,11.879,0.011,False
+g51160,37.775,39.725,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides,641.886,21.847,10.631,0.010,False
+g52827,39.425,33.625,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,551.678,18.107,6.713,0.010,False
+g50329,37.175,39.125,Turkey,West Asia,15,Triticum monococcum subsp. aegilopoides,409.020,25.345,13.075,0.010,False
+g51799,38.375,37.875,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,438.022,19.551,7.700,0.009,False
+g51207,37.825,32.825,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,355.983,19.394,7.681,0.009,False
+g56899,45.025,10.025,Italy,Europe,5,Triticum monococcum,800.617,19.820,11.193,0.009,False
+g51274,37.875,40.775,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,530.827,24.930,12.000,0.008,False
+g55147,41.525,35.475,Turkey,West Asia,1,Triticum timopheevii subsp. armeniacum,789.323,18.997,9.962,0.008,False
+g50475,37.275,37.525,Turkey,West Asia,15,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,504.927,23.943,11.901,0.007,False
+g50272,37.125,44.525,Iraq,West Asia,2,Triticum monococcum subsp. aegilopoides,671.980,19.099,7.965,0.005,False
+g47003,34.475,35.925,Lebanon,West Asia,3,Triticum urartu,922.338,24.540,17.335,0.000,False
+g47060,34.525,-4.625,Morocco,North Africa,3,Triticum monococcum,683.063,26.182,14.464,0.000,False
+g47291,34.725,36.725,Syria,West Asia,3,Triticum turgidum subsp. dicoccoides,369.999,25.248,12.926,0.000,False
+g55434,41.825,44.725,Georgia,West Asia,5,Triticum monococcum,550.469,18.249,8.218,0.000,False
+g55430,41.825,27.775,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,764.569,17.829,11.067,0.000,False
+g49909,36.875,39.025,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,281.942,26.489,13.954,0.000,False
+g47453,34.875,36.525,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,656.012,25.492,13.768,0.000,False
+g47658,35.025,38.025,Syria,West Asia,3,Triticum monococcum; Triticum turgidum subsp. dicoccoides,177.278,23.690,12.843,0.000,False
+g48927,36.175,44.025,Iraq,West Asia,79,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,568.420,27.218,14.484,0.000,False
+g48663,35.975,45.875,Iran,South Asia,2,Triticum monococcum subsp. aegilopoides,846.248,21.722,8.752,0.000,False
+g48609,35.925,36.625,Syria,West Asia,3,Triticum turgidum subsp. dicoccoides; Triticum urartu,525.207,25.347,13.471,0.000,False
+g48504,35.825,35.925,Syria,West Asia,5,Triticum urartu,1294.598,24.045,16.793,0.000,False
+g48281,35.575,45.425,Iraq,West Asia,3,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,820.153,25.378,11.745,0.000,False
+g54981,41.375,33.775,Turkey,West Asia,71,Triticum monococcum; Triticum monococcum subsp. aegilopoides,675.534,17.979,6.718,0.000,False
+g54975,41.375,27.125,Turkey,West Asia,2,Triticum monococcum,754.534,20.712,10.435,0.000,False
+g55287,41.675,26.575,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,726.430,20.641,9.997,0.000,False
+g48213,35.525,45.525,Iraq,West Asia,1,Triticum monococcum subsp. aegilopoides,869.664,25.116,11.394,0.000,False
+g48151,35.475,45.525,Iraq,West Asia,15,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,825.923,25.909,12.159,0.000,False
+g47948,35.275,24.775,Greece,Europe,1,Triticum monococcum,927.487,18.051,11.200,0.000,False
+g47936,35.275,-5.075,Morocco,North Africa,2,Triticum monococcum,627.058,22.716,14.942,0.000,False
+g55228,41.625,27.525,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,721.831,18.851,10.060,0.000,False
+g55188,41.575,27.775,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,710.704,18.629,10.803,0.000,False
+g55177,41.575,-0.975,Spain,Europe,6,Triticum monococcum; Triticum turgidum subsp. dicoccoides,398.714,21.672,9.996,0.000,False
+g55077,41.475,15.575,Italy,Europe,10,Triticum monococcum,563.735,22.259,12.297,0.000,False
+g55030,41.425,27.075,Turkey,West Asia,2,Triticum monococcum,768.778,20.654,10.320,0.000,False
+g54865,41.275,26.675,Turkey,West Asia,1,Triticum monococcum,820.830,21.157,10.534,0.000,False
+g49413,36.525,-5.725,Spain,Europe,1,Triticum monococcum,1020.083,24.231,14.355,0.000,False
+g49356,36.475,37.025,Syria,West Asia,432,Triticum turgidum subsp. dicoccoides; Triticum urartu,467.242,25.438,12.994,0.000,False
+g49355,36.475,36.975,Syria,West Asia,27,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,493.303,25.183,12.674,0.000,False
+g49302,36.425,37.025,Syria,West Asia,10,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,428.375,25.595,13.236,0.000,False
+g50378,37.225,38.775,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,463.760,24.863,13.629,0.000,False
+g49175,36.325,43.125,Iraq,West Asia,1,Triticum monococcum subsp. aegilopoides,389.683,28.575,16.396,0.000,False
+g48272,35.575,36.125,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,1435.008,23.142,13.384,0.000,False
+g54735,41.175,19.575,Albania,Europe,1,Triticum monococcum,1140.199,22.090,15.806,0.000,False
+g49687,36.725,37.125,Turkey,West Asia,27,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,509.575,24.054,11.537,0.000,False
+g54656,41.075,30.175,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,895.915,20.160,12.549,0.000,False
+g54645,41.075,20.525,Albania,Europe,2,Triticum monococcum,891.392,18.149,8.731,0.000,False
+g54589,41.025,27.525,Turkey,West Asia,1,Triticum monococcum,670.016,20.270,13.564,0.000,False
+g54489,40.925,27.275,Turkey,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides,715.585,20.367,12.559,0.000,False
+g54450,40.875,26.925,Turkey,West Asia,2,Triticum monococcum,820.181,20.642,12.189,0.000,False
+g50184,37.075,37.325,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides; Triticum urartu,502.781,23.072,11.265,0.000,False
+g50107,37.025,38.025,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,393.096,25.157,12.965,0.000,False
+g50106,37.025,37.975,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,389.864,25.330,13.170,0.000,False
+g50384,37.225,39.775,Turkey,West Asia,111,Triticum monococcum subsp. aegilopoides; Triticum urartu,504.447,24.981,13.025,0.000,False
+g54702,41.125,35.475,Turkey,West Asia,1,Triticum monococcum,624.782,19.348,8.761,0.000,False
+g49910,36.875,39.225,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,314.390,25.819,13.825,0.000,False
+g55334,41.725,27.225,Turkey,West Asia,2,Triticum monococcum; Triticum monococcum subsp. aegilopoides,693.030,19.108,9.871,0.000,False
+g49701,36.725,45.725,Iran,South Asia,5,Triticum monococcum subsp. aegilopoides; Triticum urartu,474.684,20.964,8.398,0.000,False
+g49693,36.725,38.975,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,225.454,26.774,14.215,0.000,False
+g49681,36.725,29.925,Turkey,West Asia,4,Triticum monococcum subsp. aegilopoides,440.066,20.501,9.474,0.000,False
+g49555,36.625,37.575,Syria,West Asia,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,351.694,24.987,13.110,0.000,False
+g49911,36.875,40.025,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,351.013,26.389,14.187,0.000,False
+g49106,36.275,59.575,Iran,South Asia,1,Triticum turgidum subsp. dicoccoides,241.581,24.439,11.802,0.000,False
+g54439,40.875,15.275,Italy,Europe,1,Triticum monococcum,795.329,17.587,9.315,0.000,False
+g49000,36.225,37.175,Syria,West Asia,11,Triticum monococcum subsp. aegilopoides; Triticum urartu,306.404,26.035,14.229,0.000,False
+g48999,36.225,37.125,Syria,West Asia,4,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,328.179,26.020,14.140,0.000,False
+g48998,36.225,37.075,Syria,West Asia,12,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,357.402,25.955,14.001,0.000,False
+g48995,36.225,36.775,Syria,West Asia,5,Triticum turgidum subsp. dicoccoides; Triticum urartu,530.530,25.658,13.333,0.000,False
+g50332,37.175,40.575,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,529.297,25.907,13.598,0.000,False
+g49719,36.725,69.525,Afghanistan,South Asia,1,Triticum turgidum subsp. dicoccoides,348.769,24.140,12.138,0.000,False
+g54449,40.875,26.875,Turkey,West Asia,1,Triticum monococcum,825.989,20.727,12.275,0.000,False
+g54448,40.875,26.625,Turkey,West Asia,2,Triticum monococcum,754.417,21.120,12.533,0.000,False
+g50364,37.225,28.375,Turkey,West Asia,1,Triticum monococcum,1210.989,23.115,12.625,0.000,False
+g49086,36.275,36.525,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,688.395,26.046,14.160,0.000,False
+g51893,38.475,27.225,Turkey,West Asia,3,Triticum monococcum,655.040,23.933,13.547,0.000,False
+g51856,38.425,42.125,Turkey,West Asia,9,Triticum timopheevii subsp. armeniacum,1270.309,17.128,7.200,0.000,False
+g51806,38.375,40.075,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,713.760,21.587,9.604,0.000,False
+g57669,47.325,13.325,Austria,Europe,4,Triticum monococcum,1496.507,10.948,2.162,0.000,False
+g45354,32.425,36.775,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides,276.786,23.686,11.912,0.000,False
+g45351,32.425,35.925,Jordan,West Asia,2,Triticum turgidum subsp. dicoccoides,370.965,25.610,13.449,0.000,False
+g45350,32.425,35.875,Jordan,West Asia,1,Triticum turgidum subsp. dicoccoides,429.417,24.885,12.784,0.000,False
+g45349,32.425,35.775,Jordan,West Asia,53,Triticum turgidum subsp. dicoccoides,532.863,24.809,12.828,0.000,False
+g45308,32.375,35.875,Jordan,West Asia,3,Triticum turgidum subsp. dicoccoides,459.179,24.486,12.370,0.000,False
+g45307,32.375,35.825,Jordan,West Asia,13,Triticum turgidum subsp. dicoccoides; Triticum urartu,574.580,23.859,11.799,0.000,False
+g50197,37.075,41.225,Turkey,West Asia,4,Triticum urartu,418.981,26.647,14.599,0.000,False
+g45020,32.025,35.725,Jordan,West Asia,9,Triticum turgidum subsp. dicoccoides,538.395,25.675,14.048,0.000,False
+g44962,31.975,35.925,Jordan,West Asia,2,Triticum turgidum subsp. dicoccoides,314.057,25.413,13.858,0.000,False
+g44892,31.875,35.775,Jordan,West Asia,2,Triticum turgidum subsp. dicoccoides,533.664,27.541,16.545,0.000,False
+g44891,31.875,35.725,Jordan,West Asia,30,Triticum turgidum subsp. dicoccoides,461.932,29.358,18.450,0.000,False
+g44863,31.825,35.825,Jordan,West Asia,1,Triticum turgidum subsp. dicoccoides,496.119,25.708,14.903,0.000,False
+g44816,31.775,35.875,Jordan,West Asia,72,Triticum turgidum subsp. dicoccoides,358.975,26.068,15.456,0.000,False
+g44815,31.775,35.825,Jordan,West Asia,1,Triticum turgidum subsp. dicoccoides,390.344,26.000,15.422,0.000,False
+g44813,31.775,35.225,Palestine,West Asia,2,Triticum turgidum subsp. dicoccoides,608.229,25.342,14.548,0.000,False
+g57160,46.025,25.025,Romania,Europe,27,Triticum monococcum; Triticum monococcum subsp. aegilopoides,692.764,13.070,3.133,0.000,False
+g57137,45.975,23.125,Romania,Europe,2,Triticum monococcum,671.068,14.708,4.904,0.000,False
+g45306,32.375,35.775,Jordan,West Asia,98,Triticum turgidum subsp. dicoccoides,570.146,24.317,12.311,0.000,False
+g52176,38.725,41.525,Turkey,West Asia,4,Triticum urartu,805.245,18.452,7.337,0.000,False
+g52164,38.725,36.375,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,488.356,16.849,5.478,0.000,False
+g52163,38.725,35.475,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides,424.376,18.036,6.101,0.000,False
+g52127,38.675,39.225,Turkey,West Asia,16,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum,454.050,20.818,10.155,0.000,False
+g52593,39.175,27.625,Turkey,West Asia,2,Triticum monococcum,644.264,22.501,11.731,0.000,False
+g52559,39.125,39.525,Turkey,West Asia,8,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides,989.374,19.060,7.213,0.000,False
+g52694,39.275,34.125,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,473.875,18.051,6.802,0.000,False
+g52652,39.225,45.425,Azerbaijan,West Asia,11,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,343.989,19.255,7.831,0.000,False
+g52651,39.225,45.375,Azerbaijan,West Asia,15,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides,344.782,19.461,7.931,0.000,False
+g52645,39.225,37.375,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,479.501,17.255,5.199,0.000,False
+g51922,38.475,43.375,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,402.593,16.102,6.843,0.000,False
+g52242,38.775,47.175,Iran,South Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,538.078,19.382,8.590,0.000,False
+g52240,38.775,43.375,Turkey,West Asia,2,Triticum monococcum,468.264,16.140,9.050,0.000,False
+g52230,38.775,38.725,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,427.155,20.824,10.047,0.000,False
+g51801,38.375,38.325,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,436.955,21.300,10.021,0.000,False
+g52943,39.525,29.475,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,505.437,19.517,6.889,0.000,False
+g52823,39.425,29.975,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,649.919,18.935,6.746,0.000,False
+g52703,39.275,45.525,Azerbaijan,West Asia,14,Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,388.183,18.625,7.557,0.000,False
+g44631,31.525,34.775,Israel,West Asia,30,Triticum monococcum; Triticum turgidum subsp. dicoccoides,397.101,26.836,18.403,0.000,False
+g51980,38.525,42.275,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,828.029,16.647,8.338,0.000,False
+g51975,38.525,39.525,Turkey,West Asia,11,Triticum monococcum; Triticum monococcum subsp. aegilopoides,595.670,20.174,9.855,0.000,False
+g51969,38.525,39.025,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,474.000,20.590,10.372,0.000,False
+g52282,38.825,41.575,Turkey,West Asia,1,Triticum monococcum,716.276,18.588,6.926,0.000,False
+g46332,33.675,36.025,Syria,West Asia,15,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,531.502,20.820,8.811,0.000,False
+g46301,33.625,46.425,Iran,South Asia,4,Triticum monococcum subsp. aegilopoides; Triticum urartu,611.556,26.800,13.699,0.000,False
+g46229,33.525,49.175,Iran,South Asia,1,Triticum monococcum subsp. aegilopoides,451.386,23.373,10.595,0.000,False
+g46213,33.525,36.275,Syria,West Asia,10,Triticum turgidum subsp. dicoccoides; Triticum urartu,217.315,23.981,11.102,0.000,False
+g55659,42.125,24.925,Bulgaria,Europe,6,Triticum monococcum,646.720,19.828,8.707,0.000,False
+g55585,42.025,21.675,Macedonia,Europe,1,Triticum monococcum,622.953,19.209,7.471,0.000,False
+g55582,42.025,21.375,Macedonia,Europe,1,Triticum monococcum,727.710,19.678,8.029,0.000,False
+g55572,42.025,12.525,Italy,Europe,2,Triticum monococcum,789.668,22.586,12.811,0.000,False
+g46139,33.425,35.775,Lebanon,West Asia,9,Triticum turgidum subsp. dicoccoides; Triticum urartu,958.839,20.891,9.246,0.000,False
+g46074,33.325,35.975,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,448.129,22.913,10.369,0.000,False
+g57117,45.875,23.575,Romania,Europe,1,Triticum monococcum,683.972,14.743,5.934,0.000,False
+g45882,33.025,36.025,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides,406.442,24.699,11.889,0.000,False
+g45754,32.875,35.275,Israel,West Asia,6,Triticum turgidum subsp. dicoccoides,644.066,25.717,16.038,0.000,False
+g45729,32.825,36.625,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,337.790,23.869,11.261,0.000,False
+g45728,32.825,36.575,Syria,West Asia,3,Triticum turgidum subsp. dicoccoides,345.077,24.833,12.177,0.000,False
+g45727,32.825,36.475,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,331.720,25.382,12.597,0.000,False
+g56018,42.825,12.825,Italy,Europe,5,Triticum monococcum,950.846,14.269,5.021,0.000,False
+g56000,42.775,18.225,Bosnia and Herz.,Europe,1,Triticum monococcum,1398.683,18.647,11.491,0.000,False
+g55956,42.675,42.775,Georgia,West Asia,1,Triticum monococcum,1378.706,15.277,5.988,0.000,False
+g55865,42.525,19.125,Montenegro,Europe,1,Triticum monococcum,1990.822,20.921,11.949,0.000,False
+g47778,35.125,36.775,Syria,West Asia,1,Triticum urartu,285.225,26.270,13.863,0.000,False
+g45889,33.025,44.025,Iraq,West Asia,37,Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,166.584,31.612,18.792,0.000,False
+g45111,32.125,35.775,Jordan,West Asia,2,Triticum turgidum subsp. dicoccoides,393.112,26.469,14.656,0.000,False
+g45110,32.125,35.725,Jordan,West Asia,4,Triticum turgidum subsp. dicoccoides,436.773,26.722,14.896,0.000,False
+g45076,32.075,35.775,Jordan,West Asia,79,Triticum turgidum subsp. dicoccoides,460.829,25.740,14.030,0.000,False
+g45033,32.025,53.025,Iran,South Asia,1,Triticum monococcum,111.755,27.580,13.444,0.000,False
+g45022,32.025,35.825,Jordan,West Asia,4,Triticum turgidum subsp. dicoccoides; Triticum urartu,380.094,25.195,13.550,0.000,False
+g43819,30.675,35.625,Jordan,West Asia,17,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,260.232,22.430,11.324,0.000,False
+g57541,47.025,8.025,Switzerland,Europe,11,Triticum monococcum,1583.965,12.020,3.979,0.000,False
+g57461,46.775,23.625,Romania,Europe,26,Triticum monococcum,657.085,15.298,5.497,0.000,False
+g57258,46.275,22.225,Romania,Europe,3,Triticum monococcum,985.441,16.716,7.036,0.000,False
+g57208,46.175,22.825,Romania,Europe,4,Triticum monococcum,742.967,14.823,5.721,0.000,False
+g46354,33.725,36.075,Syria,West Asia,4,Triticum turgidum subsp. dicoccoides,527.870,21.301,9.382,0.000,False
+g46173,33.475,48.375,Iran,South Asia,3,Triticum monococcum subsp. aegilopoides,576.504,25.128,10.699,0.000,False
+g46796,34.275,46.225,Iran,South Asia,3,Triticum monococcum subsp. aegilopoides,569.666,24.462,11.444,0.000,False
+g46592,34.025,36.225,Lebanon,West Asia,1,Triticum urartu,432.742,21.231,10.587,0.000,False
+g46590,34.025,36.075,Lebanon,West Asia,4,Triticum turgidum subsp. dicoccoides; Triticum urartu,506.090,21.616,10.647,0.000,False
+g46479,33.875,48.775,Iran,South Asia,3,Triticum monococcum subsp. aegilopoides,508.790,22.762,10.051,0.000,False
+g46447,33.825,36.425,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides; Triticum urartu,306.437,20.986,9.555,0.000,False
+g46442,33.825,35.825,Lebanon,West Asia,40,Triticum turgidum subsp. dicoccoides; Triticum urartu,699.477,20.520,9.527,0.000,False
+g47454,34.875,36.625,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,475.856,25.573,13.639,0.000,False
+g45837,32.975,36.225,Syria,West Asia,2,Triticum urartu,278.127,26.135,12.920,0.000,False
+g45833,32.975,35.675,Israel,West Asia,6,Triticum turgidum subsp. dicoccoides,618.699,26.934,15.168,0.000,False
+g46355,33.725,36.125,Syria,West Asia,12,Triticum turgidum subsp. dicoccoides; Triticum urartu,516.731,20.686,8.823,0.000,False
+g57173,46.075,23.125,Romania,Europe,15,Triticum monococcum,687.352,13.952,4.537,0.000,False
+g51692,38.275,27.525,Turkey,West Asia,1,Triticum monococcum,766.046,23.489,12.106,0.000,False
+g51634,38.225,27.125,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,815.062,23.874,14.667,0.000,False
+g53204,39.775,32.825,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,492.073,18.032,6.657,0.000,False
+g53198,39.775,30.525,Turkey,West Asia,6,Triticum monococcum subsp. aegilopoides,453.522,19.200,6.669,0.000,False
+g53191,39.775,26.325,Turkey,West Asia,1,Triticum monococcum,661.744,21.272,13.468,0.000,False
+g53138,39.725,43.075,Turkey,West Asia,2,Triticum monococcum,542.116,15.783,3.415,0.000,False
+g53131,39.725,37.025,Turkey,West Asia,12,Triticum monococcum; Triticum monococcum subsp. aegilopoides,514.099,18.077,5.893,0.000,False
+g53084,39.675,27.675,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,625.519,21.287,11.437,0.000,False
+g51257,37.875,31.875,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,494.294,17.950,8.411,0.000,False
+g52220,38.775,30.525,Turkey,West Asia,8,Triticum monococcum; Triticum monococcum subsp. aegilopoides,497.149,19.050,6.543,0.000,False
+g53226,39.775,45.275,Armenia,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,457.468,16.509,5.432,0.000,False
+g53225,39.775,45.225,Armenia,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,430.561,16.524,5.415,0.000,False
+g53216,39.775,39.475,Turkey,West Asia,2,Triticum monococcum; Triticum monococcum subsp. aegilopoides,459.905,17.617,5.634,0.000,False
+g53215,39.775,37.025,Turkey,West Asia,1,Triticum monococcum,514.657,18.005,6.009,0.000,False
+g53208,39.775,34.475,Turkey,West Asia,2,Triticum monococcum,540.549,18.712,6.230,0.000,False
+g43851,30.725,35.625,Jordan,West Asia,7,Triticum turgidum subsp. dicoccoides; Triticum urartu,281.332,23.102,11.941,0.000,False
+g45613,32.725,35.525,Israel,West Asia,10,Triticum turgidum subsp. dicoccoides,444.896,28.603,17.012,0.000,False
+g45810,32.925,36.675,Syria,West Asia,8,Triticum turgidum subsp. dicoccoides; Triticum urartu,309.454,24.283,11.642,0.000,False
+g45807,32.925,36.075,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,367.596,25.876,12.894,0.000,False
+g45768,32.875,36.725,Syria,West Asia,3,Triticum turgidum subsp. dicoccoides,314.803,23.856,11.308,0.000,False
+g51237,37.875,-4.775,Spain,Europe,1,Triticum monococcum,471.566,26.225,14.142,0.000,False
+g53376,39.925,32.875,Turkey,West Asia,6,Triticum monococcum; Triticum monococcum subsp. aegilopoides,496.406,18.305,6.761,0.000,False
+g53375,39.925,32.825,Turkey,West Asia,53,Triticum monococcum; Triticum monococcum subsp. aegilopoides,483.360,18.427,6.824,0.000,False
+g51159,37.775,39.325,Turkey,West Asia,6,Triticum monococcum subsp. aegilopoides; Triticum urartu,571.558,23.104,11.213,0.000,False
+g51151,37.775,38.275,Turkey,West Asia,23,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,756.740,22.419,11.005,0.000,False
+g51141,37.775,30.575,Turkey,West Asia,20,Triticum monococcum; Triticum monococcum subsp. aegilopoides,528.119,19.690,9.179,0.000,False
+g51119,37.775,-3.775,Spain,Europe,2,Triticum monococcum,449.817,24.785,12.632,0.000,False
+g51086,37.725,42.275,Turkey,West Asia,5,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,811.832,20.004,7.773,0.000,False
+g51076,37.725,39.525,Turkey,West Asia,30,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,578.534,22.367,10.980,0.000,False
+g51069,37.725,38.275,Turkey,West Asia,1,Triticum timopheevii subsp. armeniacum,745.357,23.106,11.594,0.000,False
+g51068,37.725,37.875,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,554.575,22.097,9.895,0.000,False
+g51698,38.275,31.175,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,528.303,18.455,8.434,0.000,False
+g51498,38.075,31.375,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,621.067,18.326,8.838,0.000,False
+g51455,38.025,42.125,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,846.600,20.517,8.149,0.000,False
+g52064,38.625,27.425,Turkey,West Asia,10,Triticum monococcum; Triticum monococcum subsp. aegilopoides,797.428,24.483,13.412,0.000,False
+g52063,38.625,27.075,Turkey,West Asia,15,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,619.577,23.936,14.482,0.000,False
+g52003,38.575,-7.875,Portugal,Europe,1,Triticum monococcum,526.583,23.060,11.929,0.000,False
+g51983,38.525,43.525,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,436.692,15.303,4.586,0.000,False
+g53051,39.625,27.875,Turkey,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides,568.850,21.770,11.464,0.000,False
+g53010,39.575,35.325,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,502.512,18.424,6.048,0.000,False
+g51756,38.325,43.375,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,443.417,15.607,4.719,0.000,False
+g51751,38.325,40.025,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,694.356,22.132,10.090,0.000,False
+g51509,38.075,48.525,Iran,South Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides,499.332,18.466,8.421,0.000,False
+g43760,30.625,35.625,Jordan,West Asia,2,Triticum turgidum subsp. dicoccoides,254.160,23.012,11.960,0.000,False
+g41360,28.025,3.025,Algeria,North Africa,1,Triticum monococcum,13.142,33.398,19.952,0.000,False
+g32320,20.025,77.025,India,South Asia,3,Triticum monococcum,1188.889,33.257,22.766,0.000,False
+g57620,47.175,27.575,Romania,Europe,1,Triticum monococcum,636.267,16.547,7.275,0.000,False
+g52222,38.775,30.675,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,511.672,18.826,6.525,0.000,False
+g45304,32.375,35.675,Jordan,West Asia,14,Triticum turgidum subsp. dicoccoides,484.052,26.800,14.813,0.000,False
+g45426,32.525,35.825,Jordan,West Asia,8,Triticum turgidum subsp. dicoccoides,473.850,25.504,13.443,0.000,False
+g51981,38.525,43.375,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,402.301,16.342,7.551,0.000,False
+g45614,32.725,35.575,Israel,West Asia,4,Triticum turgidum subsp. dicoccoides,422.249,30.523,18.791,0.000,False
+g52557,39.125,34.175,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,444.623,18.272,6.678,0.000,False
+g45763,32.875,36.075,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides,383.072,26.064,13.023,0.000,False
+g52474,39.025,41.525,Turkey,West Asia,3,Triticum monococcum,687.094,17.959,5.429,0.000,False
+g52468,39.025,35.025,Turkey,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides,408.236,18.570,6.015,0.000,False
+g52458,39.025,22.025,Greece,Europe,17,Triticum monococcum,857.452,19.612,8.702,0.000,False
+g52327,38.875,40.475,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,1010.077,19.148,6.878,0.000,False
+g52322,38.875,35.775,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,437.605,17.885,5.652,0.000,False
+g59371,56.025,10.025,Denmark,Europe,2,Triticum monococcum; Triticum timopheevii,861.054,12.538,7.050,0.000,False
+g59029,53.025,-1.975,United Kingdom,Europe,15,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,1067.384,18.679,12.108,0.000,False
+g58844,52.025,20.025,Poland,Europe,2,Triticum monococcum,579.143,17.878,9.809,0.000,False
+g58734,51.525,10.525,Germany,Europe,24,Triticum monococcum,750.778,14.483,7.031,0.000,False
+g58006,48.225,16.375,Austria,Europe,1,Triticum monococcum,682.574,17.619,9.348,0.000,False
+g52476,39.025,43.375,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,478.381,16.285,8.285,0.000,False
+g45762,32.875,36.025,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,420.412,26.012,13.045,0.000,False
+g45525,32.625,35.975,Jordan,West Asia,2,Triticum turgidum subsp. dicoccoides,320.356,26.575,13.951,0.000,False
+g45491,32.575,35.875,Jordan,West Asia,1,Triticum turgidum subsp. dicoccoides,451.409,25.899,13.638,0.000,False
+g45433,32.525,36.575,Syria,West Asia,2,Triticum turgidum subsp. dicoccoides,297.774,24.363,12.246,0.000,False
+g45427,32.525,35.875,Jordan,West Asia,2,Triticum turgidum subsp. dicoccoides,426.893,25.701,13.563,0.000,False
+g45673,32.775,36.575,Syria,West Asia,1,Triticum turgidum subsp. dicoccoides,352.869,24.485,11.884,0.000,False
+g45672,32.775,36.525,Syria,West Asia,4,Triticum turgidum subsp. dicoccoides,347.440,25.023,12.379,0.000,False
+g56880,44.975,34.075,Russia,Europe,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides,682.298,16.159,6.599,0.000,False
+g56303,43.325,22.125,Serbia,Europe,1,Triticum monococcum,792.116,17.394,6.767,0.000,False
+g56233,43.225,17.575,Bosnia and Herz.,Europe,1,Triticum monococcum,1362.854,20.278,9.444,0.000,False
+g43761,30.625,35.675,Jordan,West Asia,16,Triticum turgidum subsp. dicoccoides; Triticum urartu,243.294,22.734,11.616,0.000,False
+g45579,32.675,36.775,Syria,West Asia,15,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,280.025,22.286,9.999,0.000,False
+g45535,32.625,36.775,Syria,West Asia,24,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,286.011,22.379,10.251,0.000,False
+g57711,47.425,19.325,Hungary,Europe,19,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,628.477,17.309,7.844,0.000,False
+g45279,32.325,35.725,Jordan,West Asia,1,Triticum turgidum subsp. dicoccoides,553.572,25.354,13.336,0.000,False
+g45235,32.275,35.875,Jordan,West Asia,1,Triticum turgidum subsp. dicoccoides,451.342,26.279,14.133,0.000,False
+g45234,32.275,35.775,Jordan,West Asia,1,Triticum turgidum subsp. dicoccoides,618.032,24.365,12.307,0.000,False
+g45233,32.275,35.725,Jordan,West Asia,1,Triticum turgidum subsp. dicoccoides,531.181,25.183,13.128,0.000,False
+g45153,32.175,35.925,Jordan,West Asia,1,Triticum turgidum subsp. dicoccoides,407.078,27.039,14.999,0.000,False
+g45152,32.175,35.875,Jordan,West Asia,1,Triticum turgidum subsp. dicoccoides,446.067,26.431,14.433,0.000,False
+g57052,45.675,9.525,Italy,Europe,1,Triticum monococcum,1166.391,18.338,10.229,0.000,False
+g56127,43.025,47.025,Russia,Europe,1,Triticum monococcum,449.235,17.380,8.873,0.000,False
+g50549,37.325,42.225,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,723.610,25.469,12.617,0.000,False
+g50545,37.325,40.725,Turkey,West Asia,100,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum urartu,714.339,23.693,11.970,0.000,False
+g50535,37.325,29.775,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,550.105,19.960,8.316,0.000,False
+g50490,37.275,42.225,Syria,West Asia,12,Triticum monococcum; Triticum monococcum subsp. aegilopoides,705.140,26.006,12.982,0.000,False
+g50489,37.275,42.175,Syria,West Asia,1,Triticum monococcum subsp. aegilopoides,696.070,25.763,12.865,0.000,False
+g50481,37.275,38.775,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,462.245,24.669,13.474,0.000,False
+g53909,40.325,35.875,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,529.954,19.559,7.681,0.000,False
+g53905,40.325,29.125,Turkey,West Asia,8,Triticum monococcum; Triticum monococcum subsp. aegilopoides,805.432,19.802,11.192,0.000,False
+g53901,40.325,26.725,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,730.034,20.622,13.090,0.000,False
+g53865,40.275,44.625,Armenia,West Asia,10,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,457.604,16.161,5.965,0.000,False
+g53388,39.925,41.275,Turkey,West Asia,4,Triticum monococcum; Triticum monococcum subsp. aegilopoides,479.543,15.761,3.400,0.000,False
+g53826,40.275,20.025,Albania,Europe,3,Triticum monococcum,1928.280,20.561,10.536,0.000,False
+g53759,40.225,27.225,Turkey,West Asia,1,Triticum monococcum,834.470,20.700,12.416,0.000,False
+g50327,37.175,39.025,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides,422.962,25.340,12.937,0.000,False
+g50325,37.175,38.825,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,459.082,25.380,13.807,0.000,False
+g50324,37.175,38.775,Turkey,West Asia,79,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides; Triticum urartu,461.919,25.213,13.888,0.000,False
+g54037,40.475,33.675,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,528.308,19.114,6.921,0.000,False
+g53989,40.425,29.175,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,844.923,20.203,12.067,0.000,False
+g53953,40.375,29.675,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,676.406,20.002,9.647,0.000,False
+g53950,40.375,27.975,Turkey,West Asia,4,Triticum monococcum,723.270,20.393,14.246,0.000,False
+g50876,37.575,38.975,Turkey,West Asia,26,Triticum monococcum subsp. aegilopoides,487.890,24.563,12.452,0.000,False
+g53853,40.275,38.425,Turkey,West Asia,4,Triticum monococcum subsp. aegilopoides,590.863,17.373,5.670,0.000,False
+g50185,37.075,37.375,Turkey,West Asia,178,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,503.457,23.199,11.423,0.000,False
+g54291,40.725,31.475,Turkey,West Asia,1,Triticum monococcum,833.600,17.660,7.422,0.000,False
+g54256,40.675,44.025,Armenia,West Asia,2,Triticum timopheevii subsp. armeniacum,617.355,14.900,4.583,0.000,False
+g54210,40.625,43.075,Turkey,West Asia,1,Triticum monococcum,572.256,15.115,3.419,0.000,False
+g54151,40.575,33.625,Turkey,West Asia,7,Triticum monococcum subsp. aegilopoides,538.821,18.750,6.803,0.000,False
+g54102,40.525,34.975,Turkey,West Asia,1,Triticum monococcum,523.733,18.886,7.440,0.000,False
+g54098,40.525,33.675,Turkey,West Asia,3,Triticum monococcum; Triticum monococcum subsp. aegilopoides,522.925,18.776,6.671,0.000,False
+g49965,36.925,30.675,Turkey,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides,1022.887,24.978,16.189,0.000,False
+g49438,36.525,44.375,Iraq,West Asia,2,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,955.016,24.114,11.843,0.000,False
+g49429,36.525,37.025,Syria,West Asia,12,Triticum monococcum; Triticum turgidum subsp. dicoccoides; Triticum urartu,506.000,25.118,12.600,0.000,False
+g50871,37.575,36.925,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,732.499,22.500,10.910,0.000,False
+g54398,40.825,-2.475,Spain,Europe,1,Triticum monococcum,571.336,18.393,6.842,0.000,False
+g54368,40.775,43.275,Turkey,West Asia,3,Triticum monococcum,563.814,15.014,3.501,0.000,False
+g54357,40.775,30.425,Turkey,West Asia,1,Triticum monococcum,1033.968,20.496,10.712,0.000,False
+g54292,40.725,31.625,Turkey,West Asia,19,Triticum monococcum; Triticum monococcum subsp. aegilopoides,759.037,17.917,7.448,0.000,False
+g50471,37.275,37.275,Turkey,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,539.378,23.058,11.168,0.000,False
+g50470,37.275,37.225,Turkey,West Asia,5,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,550.163,22.932,11.056,0.000,False
+g50468,37.275,36.775,Turkey,West Asia,2,Triticum turgidum subsp. dicoccoides,754.158,23.348,12.170,0.000,False
+g50391,37.225,42.175,Syria,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum urartu,659.506,26.094,13.115,0.000,False
+g50390,37.225,40.625,Turkey,West Asia,6,Triticum monococcum subsp. aegilopoides; Triticum urartu,634.242,25.573,13.450,0.000,False
+g50875,37.575,38.925,Turkey,West Asia,5,Triticum monococcum subsp. aegilopoides,481.297,24.601,12.677,0.000,False
+g54409,40.825,32.875,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,548.363,17.386,6.530,0.000,False
+g50790,37.525,34.525,Turkey,West Asia,3,Triticum monococcum subsp. aegilopoides,467.260,18.271,8.668,0.000,False
+g50656,37.425,29.375,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,558.344,20.960,9.752,0.000,False
+g50616,37.375,47.775,Iran,South Asia,3,Triticum monococcum subsp. aegilopoides,296.514,20.436,6.497,0.000,False
+g51335,37.925,41.675,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,663.515,23.621,11.137,0.000,False
+g51329,37.925,40.225,Turkey,West Asia,26,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides,498.749,24.143,11.378,0.000,False
+g51272,37.875,40.475,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,522.910,24.496,11.490,0.000,False
+g51270,37.875,40.275,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,495.675,24.201,11.432,0.000,False
+g51268,37.875,39.875,Turkey,West Asia,71,Triticum monococcum subsp. aegilopoides; Triticum turgidum subsp. dicoccoides,585.209,22.670,10.820,0.000,False
+g51266,37.875,38.775,Turkey,West Asia,2,Triticum monococcum; Triticum monococcum subsp. aegilopoides,542.141,22.667,11.407,0.000,False
+g51260,37.875,32.475,Turkey,West Asia,30,Triticum monococcum; Triticum monococcum subsp. aegilopoides,374.130,19.077,7.897,0.000,False
+g51213,37.825,40.125,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,471.605,23.632,11.389,0.000,False
+g53278,39.825,45.025,Armenia,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides,486.170,16.450,5.898,0.000,False
+g53275,39.825,44.775,Armenia,West Asia,2,Triticum timopheevii; Triticum timopheevii subsp. armeniacum,284.008,18.265,7.463,0.000,False
+g51374,37.975,31.575,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,553.690,17.754,8.291,0.000,False
+g51340,37.925,42.275,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,851.552,20.509,8.128,0.000,False
+g51337,37.925,41.975,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,716.147,22.394,9.762,0.000,False
+g51336,37.925,41.925,Turkey,West Asia,20,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum turgidum subsp. dicoccoides; Triticum urartu,697.729,22.810,10.206,0.000,False
+g53515,40.025,27.075,Turkey,West Asia,2,Triticum monococcum,782.379,20.738,11.740,0.000,False
+g53494,40.025,-3.975,Spain,Europe,4,Triticum monococcum,395.624,23.389,11.538,0.000,False
+g53437,39.975,32.575,Turkey,West Asia,2,Triticum monococcum,501.330,18.794,6.516,0.000,False
+g53413,39.975,-1.875,Spain,Europe,3,Triticum monococcum,527.000,19.639,8.097,0.000,False
+g53279,39.825,45.125,Armenia,West Asia,3,Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum,447.409,16.089,5.479,0.000,False
+g51212,37.825,39.825,Turkey,West Asia,19,Triticum turgidum subsp. dicoccoides,639.273,21.393,9.845,0.000,False
+g51168,37.775,42.175,Turkey,West Asia,1,Triticum monococcum,827.478,21.547,9.133,0.000,False
+g51165,37.775,42.025,Turkey,West Asia,1,Triticum turgidum subsp. dicoccoides,746.306,23.397,10.671,0.000,False
+g51163,37.775,40.125,Turkey,West Asia,3,Triticum turgidum subsp. dicoccoides,481.905,23.295,11.196,0.000,False
+g53589,40.075,26.825,Turkey,West Asia,4,Triticum monococcum,742.986,20.160,10.991,0.000,False
+g53583,40.075,20.125,Albania,Europe,1,Triticum monococcum,1950.547,20.155,11.300,0.000,False
+g51059,37.725,30.275,Turkey,West Asia,10,Triticum monococcum; Triticum monococcum subsp. aegilopoides,441.740,20.208,9.810,0.000,False
+g51009,37.675,31.725,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,540.781,18.590,9.958,0.000,False
+g50987,37.675,-6.975,Spain,Europe,1,Triticum monococcum,552.874,25.034,13.752,0.000,False
+g50962,37.625,44.175,Turkey,West Asia,6,Triticum timopheevii; Triticum timopheevii subsp. armeniacum; Triticum urartu,664.662,15.583,4.603,0.000,False
+g50796,37.525,38.225,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,665.570,24.482,12.848,0.000,False
+g53733,40.175,44.525,Armenia,West Asia,24,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii subsp. armeniacum; Triticum urartu,328.936,17.841,6.825,0.000,False
+g53712,40.175,29.075,Turkey,West Asia,5,Triticum monococcum,775.498,19.312,9.772,0.000,False
+g53711,40.175,28.675,Turkey,West Asia,3,Triticum monococcum,705.796,21.004,11.928,0.000,False
+g53673,40.125,44.725,Armenia,West Asia,2,Triticum monococcum subsp. aegilopoides,475.273,16.735,6.415,0.000,False
+g53672,40.125,44.625,Armenia,West Asia,7,Triticum monococcum; Triticum monococcum subsp. aegilopoides; Triticum timopheevii; Triticum timopheevii subsp. armeniacum,410.586,17.387,6.629,0.000,False
+g53671,40.125,44.575,Armenia,West Asia,4,Triticum monococcum subsp. aegilopoides; Triticum urartu,357.791,17.842,6.865,0.000,False
+g53636,40.125,26.425,Turkey,West Asia,9,Triticum monococcum; Triticum monococcum subsp. aegilopoides,679.467,20.790,13.086,0.000,False
+g50858,37.575,29.075,Turkey,West Asia,2,Triticum monococcum subsp. aegilopoides,703.462,21.828,9.493,0.000,False
+g50817,37.525,57.125,Iran,South Asia,2,Triticum monococcum subsp. aegilopoides,338.163,23.219,10.893,0.000,False
+g50798,37.525,38.925,Turkey,West Asia,40,Triticum monococcum subsp. aegilopoides,480.415,24.541,12.620,0.000,False
+g50887,37.575,43.725,Turkey,West Asia,1,Triticum monococcum subsp. aegilopoides,780.136,15.972,4.887,0.000,False

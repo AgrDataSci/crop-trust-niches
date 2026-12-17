@@ -1,0 +1,21 @@
+{
+  "tool": "environment-data server, daily_weather, summary total",
+  "server": "https://environment-data-mcp-120094384910.us-west1.run.app/mcp",
+  "sources": [
+    "source: chirps-rainfall, CHIRPS v3 daily rainfall, 0.05\u00b0 grid, 1981 onward; precip_mm in mm/day",
+    "source: chirts-temperature, CHIRTS-ERA5 daily temperature, 0.05\u00b0 grid, 1981 onward; tmax_c in \u00b0C, tmin_c in \u00b0C"
+  ],
+  "period": "2014-01-01 to 2023-12-31",
+  "days_in_period": 3652,
+  "retrieved": [
+    "2026-12-17"
+  ],
+  "answers": 31,
+  "cells_asked": 5773,
+  "cells_complete": 5771,
+  "cells_without_any_value": 2,
+  "cells_partly_missing": 0,
+  "cells_water_like": 110,
+  "cells_usable": 5661,
+  "note": "Values are gridded estimates for the 0.05 degree cell, not station readings. rain_mm_year is the period total divided by the period length in years. tmax_c and tmin_c are means of the daily values."
+}

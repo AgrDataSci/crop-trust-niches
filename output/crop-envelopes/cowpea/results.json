@@ -1,0 +1,411 @@
+{
+ "crop": {
+  "slug": "cowpea",
+  "name": "Cowpea",
+  "species": "Vigna unguiculata",
+  "wild_level": "primary",
+  "has_production": true
+ },
+ "pca": {
+  "variance_share": [
+   0.65,
+   0.336,
+   0.014
+  ],
+  "standardised_with": {
+   "log_rain": {
+    "mean": 3.002,
+    "sd": 0.244
+   },
+   "tmax_c": {
+    "mean": 30.496,
+    "sd": 4.921
+   },
+   "tmin_c": {
+    "mean": 20.297,
+    "sd": 4.885
+   }
+  }
+ },
+ "counts": {
+  "landrace records in file": 12015,
+  "landrace coordinates with 10 or more accessions": 190,
+  "landrace records on those coordinates, dropped": 4343,
+  "landrace records kept": 7672,
+  "wild relative records in file": 17239,
+  "wild relative records outside the primary genepool, left out": 14930,
+  "wild relative records kept (primary genepool, with coordinates)": 1513,
+  "production pixels (MapSPAM 2010, 500 ha or more, all systems)": 2000,
+  "cells with landrace": 3192,
+  "cells with wild": 700,
+  "cells with production": 2000,
+  "cells of the crop": 5803,
+  "cells usable": 5698,
+  "cells dropped as water-like": 103,
+  "cells without all climate values": 2,
+  "landrace cells usable": 3122,
+  "wild cells usable": 664,
+  "production cells usable": 1998,
+  "landrace accessions in usable cells": 7515,
+  "wild accessions in usable cells": 1441,
+  "landrace cells under 250 mm per year": 65
+ },
+ "landrace_countries": {
+  "Nigeria": 575,
+  "Portugal": 256,
+  "Zambia": 254,
+  "Tanzania": 195,
+  "Pakistan": 168,
+  "Kenya": 155
+ },
+ "wild_taxa": {
+  "Vigna unguiculata subsp. dekindtiana": 1044,
+  "Vigna unguiculata subsp. unguiculata var. spontanea": 154,
+  "Vigna unguiculata subsp. tenuis": 64,
+  "Vigna unguiculata subsp. stenophylla": 54,
+  "Vigna unguiculata subsp. pubescens": 44,
+  "Vigna unguiculata subsp. alba": 32
+ },
+ "envelope": {
+  "landrace": {
+   "rain_mm_year": {
+    "min": 6.2,
+    "p05": 398.56,
+    "median": 1083.51,
+    "p95": 2249.1,
+    "max": 3852.14
+   },
+   "tmax_c": {
+    "min": 9.2,
+    "p05": 19.72,
+    "median": 31.87,
+    "p95": 36.44,
+    "max": 39.16
+   },
+   "tmin_c": {
+    "min": 1.49,
+    "p05": 9.61,
+    "median": 22.03,
+    "p95": 25.33,
+    "max": 30.4
+   },
+   "season_rain_mm": {
+    "min": 5.37,
+    "p05": 255.47,
+    "median": 747.81,
+    "p95": 1378.54,
+    "max": 3165.46
+   },
+   "season_rain_share_pct": {
+    "min": 36.85,
+    "p05": 45.9,
+    "median": 68.11,
+    "p95": 93.44,
+    "max": 98.43
+   }
+  },
+  "wild": {
+   "rain_mm_year": {
+    "min": 1.37,
+    "p05": 270.09,
+    "median": 880.7,
+    "p95": 1869.32,
+    "max": 2965.44
+   },
+   "tmax_c": {
+    "min": 14.92,
+    "p05": 26.16,
+    "median": 31.29,
+    "p95": 36.68,
+    "max": 38.54
+   },
+   "tmin_c": {
+    "min": 3.74,
+    "p05": 14.77,
+    "median": 20.56,
+    "p95": 24.74,
+    "max": 29.0
+   },
+   "season_rain_mm": {
+    "min": 0.7,
+    "p05": 214.31,
+    "median": 673.06,
+    "p95": 1064.94,
+    "max": 1721.21
+   },
+   "season_rain_share_pct": {
+    "min": 40.84,
+    "p05": 46.01,
+    "median": 75.1,
+    "p95": 92.76,
+    "max": 98.06
+   }
+  },
+  "production": {
+   "rain_mm_year": {
+    "min": 241.13,
+    "p05": 334.52,
+    "median": 695.68,
+    "p95": 1210.97,
+    "max": 2843.81
+   },
+   "tmax_c": {
+    "min": 26.77,
+    "p05": 32.28,
+    "median": 35.34,
+    "p95": 36.9,
+    "max": 37.83
+   },
+   "tmin_c": {
+    "min": 16.69,
+    "p05": 21.32,
+    "median": 23.11,
+    "p95": 24.88,
+    "max": 26.5
+   },
+   "season_rain_mm": {
+    "min": 232.77,
+    "p05": 316.46,
+    "median": 622.4,
+    "p95": 946.9,
+    "max": 1578.89
+   },
+   "season_rain_share_pct": {
+    "min": 40.56,
+    "p05": 76.47,
+    "median": 90.35,
+    "p95": 95.59,
+    "max": 96.91
+   }
+  }
+ },
+ "threshold": 0.186,
+ "gaps": {
+  "production_cells": 1998,
+  "gap_cells": 37,
+  "gap_share_pct": 1.9,
+  "gap_share_ci95_pct": [
+   1.3,
+   2.5
+  ],
+  "sensitivity": {
+   "p90": 6.7,
+   "p95": 1.9,
+   "p99": 0.0
+  },
+  "gap_cells_with_wild": 29,
+  "gaps_closed_by_wild": 8,
+  "outside_range_cells": 0,
+  "median_distance": 0.053,
+  "share_within_half_threshold_pct": 83.5,
+  "drivers": {
+   "lower night temperature": 25,
+   "lower rainfall": 9,
+   "higher night temperature": 2,
+   "higher day temperature": 1
+  },
+  "gap_countries": {
+   "Niger": 33,
+   "Nigeria": 2,
+   "S. Sudan": 2
+  },
+  "gap_country_shares": {
+   "Niger": [
+    33,
+    868
+   ],
+   "Nigeria": [
+    2,
+    687
+   ],
+   "S. Sudan": [
+    2,
+    12
+   ]
+  },
+  "by_region": {
+   "West Africa": {
+    "production_cells": 1891,
+    "gaps": 35,
+    "gap_share_pct": 1.9
+   },
+   "Central Africa": {
+    "production_cells": 53,
+    "gaps": 0,
+    "gap_share_pct": 0.0
+   },
+   "East Africa": {
+    "production_cells": 48,
+    "gaps": 2,
+    "gap_share_pct": 4.2
+   },
+   "North and Central America": {
+    "production_cells": 6,
+    "gaps": 0,
+    "gap_share_pct": 0.0
+   }
+  },
+  "gap_climate": {
+   "rain_mm_year": [
+    241.134,
+    321.623,
+    1423.055
+   ],
+   "tmax_c": [
+    31.317,
+    35.406,
+    37.614
+   ],
+   "tmin_c": [
+    18.942,
+    21.516,
+    25.755
+   ]
+  },
+  "season": {
+   "months": 4,
+   "threshold": 0.152,
+   "gap_share_pct": 5.5
+  },
+  "local": {
+   "median_km_to_matching_accession": 32.228,
+   "share_matching_within_100km_pct": 83.1,
+   "share_matching_within_500km_pct": 91.2,
+   "share_matching_only_beyond_500km_pct": 7.0,
+   "far_match_countries": {
+    "Niger": 101,
+    "Nigeria": 16,
+    "Haiti": 6,
+    "S. Sudan": 5,
+    "Kenya": 4,
+    "Burkina Faso": 4
+   }
+  }
+ },
+ "production_countries": {
+  "Niger": 868,
+  "Nigeria": 687,
+  "Burkina Faso": 320,
+  "Cameroon": 53,
+  "Kenya": 22,
+  "Senegal": 15,
+  "S. Sudan": 12,
+  "Malawi": 7
+ },
+ "collection_beyond_production": {
+  "threshold": 0.068,
+  "landrace_cells": 2499,
+  "share_pct": 80.0,
+  "accessions": 5523,
+  "colder_nights_than_any_production_cell": 564,
+  "wetter_than_any_production_cell": 55,
+  "drier_than_any_production_cell": 61,
+  "hotter_days_than_any_production_cell": 32
+ },
+ "wild": {
+  "cells": 664,
+  "cells_beyond_landrace_envelope": 148,
+  "share_beyond_pct": 22.3,
+  "beyond_countries": {
+   "Botswana": 69,
+   "Zimbabwe": 16,
+   "Libya": 15,
+   "South Africa": 12,
+   "Tunisia": 4,
+   "Poland": 4
+  },
+  "range": {
+   "rain_mm_year": [
+    1.366,
+    2965.443
+   ],
+   "tmax_c": [
+    14.923,
+    38.538
+   ],
+   "tmin_c": [
+    3.738,
+    28.995
+   ]
+  }
+ },
+ "landrace_range": {
+  "rain_mm_year": [
+   6.201,
+   3852.136
+  ],
+  "tmax_c": [
+   9.197,
+   39.164
+  ],
+  "tmin_c": [
+   1.489,
+   30.403
+  ]
+ },
+ "isolated": {
+  "accessions": 97,
+  "countries": {
+   "Spain": 16,
+   "Pakistan": 15,
+   "Kenya": 7,
+   "Somalia": 6,
+   "India": 5,
+   "Nepal": 5
+  }
+ },
+ "shortlist": {
+  "n": 50,
+  "roles": {
+   "inside the envelope": 23,
+   "edge of the envelope": 21,
+   "faces a gap": 5,
+   "centre of the envelope": 1
+  },
+  "regions": {
+   "East Africa": 11,
+   "South Asia": 10,
+   "Europe": 8,
+   "West Africa": 7,
+   "North Africa": 3,
+   "Central Africa": 3,
+   "Southeast Asia": 2,
+   "Southern Africa": 2,
+   "West Asia": 2,
+   "Central Asia": 1,
+   "East Asia": 1
+  },
+  "countries": 27,
+  "sources": {
+   "genesys": 23,
+   "wiews": 19,
+   "gbif": 8
+  },
+  "range": {
+   "rain_mm_year": [
+    269.669,
+    3852.136
+   ],
+   "tmax_c": [
+    14.846,
+    39.164
+   ],
+   "tmin_c": [
+    3.592,
+    28.406
+   ]
+  },
+  "max_distance_to_a_selected_cell": 0.689
+ },
+ "settings": {
+  "arid_mm_per_year": 250,
+  "gap_quantile": 0.95,
+  "seed": 20261217,
+  "variables": [
+   "log_rain",
+   "tmax_c",
+   "tmin_c"
+  ],
+  "season_months": 4
+ }
+}

@@ -1,0 +1,51 @@
+order,database_id,source_db,lat,lon,country,region,role,rain_mm_year,tmax_c,tmin_c,tmean_c,season_rain_mm,mahalanobis,others_in_cell,cell_id
+1,wiews_4936,wiews,25.50,68.97,Pakistan,South Asia,faces a gap (6 production cells),325.12,35.23,22.71,28.97,313.51,2.21,1,g38929
+2,GNS_20868,genesys,14.35,22.57,Sudan,North Africa,faces a gap (5 production cells),366.58,34.91,20.87,27.89,342.53,2.41,1,g24849
+3,wiews_5039,wiews,25.15,69.65,Pakistan,South Asia,faces a gap (4 production cells),300.57,35.30,22.45,28.88,289.72,2.35,0,g38552
+4,GNS_7173,genesys,16.27,-15.92,Senegal,West Africa,faces a gap (4 production cells),275.59,35.56,22.45,29.01,265.91,2.52,2,g27339
+5,GNS_10006,genesys,11.23,10.57,Nigeria,West Africa,faces a gap (4 production cells),924.50,34.62,22.30,28.46,798.07,1.49,3,g19443
+6,wiews_26175,wiews,-14.15,31.33,Zambia,East Africa,centre of the envelope,979.76,30.64,20.27,25.45,804.40,0.10,0,g5579
+7,wiews_4994,wiews,35.33,71.78,Pakistan,South Asia,edge of the envelope,1106.68,14.85,3.59,9.22,552.40,3.54,0,g48031
+8,gbif_4721,gbif,40.12,67.84,Uzbekistan,Central Asia,inside the envelope,410.24,22.78,11.41,17.10,242.62,2.27,0,g53683
+9,GNS_17781,genesys,11.78,125.10,Philippines,Southeast Asia,edge of the envelope,3852.14,31.11,25.78,28.45,1839.95,3.08,0,g20358
+10,gbif_4460,gbif,34.29,73.28,Pakistan,South Asia,edge of the envelope,1486.48,24.25,11.89,18.07,829.95,2.67,0,g46822
+11,GNS_6683,genesys,0.17,34.93,Kenya,East Africa,inside the envelope,2627.42,28.25,17.91,23.08,1120.10,2.19,8,g11521
+12,wiews_4880,wiews,27.60,87.33,Nepal,South Asia,edge of the envelope,3087.16,19.34,8.36,13.85,2235.42,3.79,3,g41019
+13,wiews_2967,wiews,-4.31,39.43,Kenya,East Africa,edge of the envelope,1704.68,33.82,28.41,31.11,859.07,3.16,2,g9292
+14,GNS_17945,genesys,43.12,12.13,Italy,Europe,edge of the envelope,840.49,18.84,9.76,14.30,338.16,2.44,0,g56174
+15,GNS_7647,genesys,-25.78,24.60,Botswana,Southern Africa,edge of the envelope,467.55,29.72,13.30,21.51,324.75,3.82,7,g1616
+16,GNS_20837,genesys,13.40,34.62,Sudan,North Africa,inside the envelope,685.98,39.16,26.43,32.80,617.95,2.11,8,g23069
+17,GNS_14794,genesys,-7.67,35.70,Tanzania,East Africa,inside the envelope,805.23,25.49,15.60,20.54,630.14,1.13,2,g7961
+18,wiews_3122,wiews,0.33,38.07,Kenya,East Africa,inside the envelope,2000.35,32.30,22.33,27.32,1056.30,1.40,1,g11616
+19,wiews_1371,wiews,22.84,69.72,India,South Asia,edge of the envelope,541.36,33.09,26.52,29.81,524.56,3.60,1,g36004
+20,GNS_156,genesys,29.57,103.73,China,East Asia,edge of the envelope,1508.52,24.20,17.86,21.03,1027.41,2.45,1,g42739
+21,wiews_5250,wiews,41.70,-8.13,Portugal,Europe,edge of the envelope,1654.78,17.30,8.46,12.88,853.27,2.81,0,g55316
+22,GNS_16259,genesys,13.58,44.35,Yemen,West Asia,inside the envelope,510.06,29.80,19.71,24.75,294.43,1.47,2,g23365
+23,GNS_8129,genesys,-29.30,27.43,South Africa,Southern Africa,edge of the envelope,720.57,24.27,8.66,16.46,425.75,3.98,2,g884
+24,gbif_5034,gbif,36.23,37.38,Syria,West Asia,edge of the envelope,292.94,25.95,14.31,20.13,196.14,2.41,0,g49002
+25,GNS_15563,genesys,-9.83,33.88,Malawi,East Africa,edge of the envelope,1194.05,30.49,25.08,27.79,937.11,3.21,0,g7252
+26,wiews_7656,wiews,-1.69,34.56,Tanzania,East Africa,inside the envelope,1447.79,29.08,16.84,22.96,618.26,2.05,0,g10524
+27,gbif_4210,gbif,-1.99,40.18,Kenya,East Africa,inside the envelope,1057.55,36.10,27.42,31.76,487.84,1.71,1,g10413
+28,GNS_20846,genesys,14.42,33.77,Sudan,North Africa,inside the envelope,391.88,38.48,25.83,32.16,342.63,2.32,0,g24925
+29,wiews_5030,wiews,35.92,71.87,Pakistan,South Asia,edge of the envelope,319.29,19.55,8.71,14.13,221.42,3.08,1,g48633
+30,wiews_27576,wiews,41.96,3.04,Spain,Europe,edge of the envelope,588.67,21.72,14.82,18.27,240.67,3.27,2,g55532
+31,GNS_7557,genesys,14.63,-16.13,Senegal,West Africa,inside the envelope,574.55,36.54,22.87,29.71,546.01,2.20,2,g25259
+32,GNS_7914,genesys,5.93,10.27,Cameroon,Central Africa,inside the envelope,2179.48,25.39,14.87,20.13,1334.23,2.17,0,g13531
+33,GNS_16872,genesys,4.98,9.10,Cameroon,Central Africa,inside the envelope,3167.76,29.00,21.96,25.48,1810.12,2.23,4,g13083
+34,wiews_5254,wiews,41.13,-8.41,Portugal,Europe,edge of the envelope,1350.59,19.93,12.05,15.99,697.75,2.35,0,g54671
+35,wiews_14106,wiews,40.13,-5.46,Spain,Europe,inside the envelope,870.87,22.43,12.25,17.34,444.01,1.68,0,g53624
+36,gbif_5516,gbif,10.65,-9.67,Guinea,West Africa,inside the envelope,1516.16,35.34,24.15,29.74,1099.64,1.57,1,g18503
+37,GNS_7957,genesys,-3.52,13.45,Congo,Central Africa,inside the envelope,1707.35,28.53,21.14,24.83,938.78,1.64,4,g9633
+38,wiews_7729,wiews,-6.42,36.40,Tanzania,East Africa,inside the envelope,744.33,29.02,17.45,23.24,627.63,0.93,5,g8498
+39,GNS_17872,genesys,16.00,120.42,Philippines,Southeast Asia,inside the envelope,2566.07,32.91,26.02,29.46,1921.68,2.23,0,g27164
+40,wiews_4910,wiews,30.53,72.68,Pakistan,South Asia,edge of the envelope,269.67,32.04,20.24,26.14,163.78,2.39,0,g43670
+41,GNS_14222,genesys,23.40,69.07,India,South Asia,inside the envelope,625.21,32.37,22.07,27.22,615.39,1.07,3,g36729
+42,wiews_27666,wiews,37.31,-6.25,Spain,Europe,inside the envelope,486.01,26.00,14.42,20.21,286.42,1.64,0,g50520
+43,gbif_4822,gbif,-23.37,43.67,Madagascar,East Africa,edge of the envelope,343.30,32.29,25.17,28.73,243.60,3.99,3,g2105
+44,wiews_14089,wiews,37.01,-3.01,Spain,Europe,inside the envelope,597.08,21.15,10.31,15.73,310.16,2.15,1,g50079
+45,GNS_17888,genesys,47.18,19.80,Hungary,Europe,edge of the envelope,579.33,17.66,8.23,12.94,233.52,2.87,2,g57616
+46,GNS_9951,genesys,10.25,9.70,Nigeria,West Africa,inside the envelope,1414.12,32.83,20.25,26.54,1194.96,2.12,1,g17841
+47,wiews_1519,wiews,8.68,40.23,Ethiopia,East Africa,inside the envelope,1196.51,26.11,15.02,20.56,657.12,1.39,0,g15748
+48,gbif_4655,gbif,6.38,1.43,Togo,West Africa,edge of the envelope,950.48,32.62,27.09,29.86,508.36,3.49,0,g13770
+49,GNS_7234,genesys,13.62,-16.38,Senegal,West Africa,inside the envelope,726.83,34.91,25.13,30.02,669.50,1.36,3,g23394
+50,gbif_5365,gbif,35.29,71.83,Pakistan,South Asia,edge of the envelope,1186.61,18.38,7.01,12.70,568.70,2.92,0,g47972

@@ -1,0 +1,51 @@
+order,database_id,source_db,lat,lon,country,region,role,rain_mm_year,tmax_c,tmin_c,tmean_c,season_rain_mm,mahalanobis,others_in_cell,cell_id
+1,GNS_8291,genesys,5.33,37.33,Ethiopia,East Africa,faces a gap (7 production cells),933.73,26.77,16.23,21.50,461.42,2.34,0,g13237
+2,ICP_4485,icrisat,16.93,80.07,India,South Asia,faces a gap (7 production cells),969.88,36.03,26.58,31.30,719.19,2.10,0,g28193
+3,ICP_7657,icrisat,1.44,31.34,Uganda,East Africa,faces a gap (6 production cells),1087.49,29.90,21.23,25.56,473.49,1.50,2,g12127
+4,ICP_8267,icrisat,-9.73,39.64,Tanzania,East Africa,faces a gap (5 production cells),1187.16,30.46,24.14,27.30,826.63,3.32,0,g7293
+5,ICP_3835,icrisat,22.13,73.41,India,South Asia,faces a gap (3 production cells),1257.01,35.46,24.99,30.22,1198.10,1.77,1,g35238
+6,ICP_3082,icrisat,16.49,75.28,India,South Asia,faces a gap (2 production cells),596.75,32.35,21.79,27.07,393.70,2.34,0,g27596
+7,ICP_4491,icrisat,17.22,82.29,India,South Asia,faces a gap (2 production cells),1191.63,33.28,25.67,29.47,806.25,2.24,0,g28595
+8,ICP_6921,icrisat,11.03,78.81,India,South Asia,faces a gap (1 production cells),782.58,35.33,26.27,30.80,486.10,2.51,0,g19162
+9,ICP_5510,icrisat,7.48,125.18,Philippines,Southeast Asia,faces a gap (1 production cells),3101.61,31.06,22.88,26.97,1297.51,2.80,0,g14717
+10,ICP_3386,icrisat,10.78,79.14,India,South Asia,faces a gap (1 production cells),1110.59,35.73,27.06,31.39,654.92,2.18,0,g18737
+11,ICP_8244,icrisat,-6.75,37.90,Tanzania,East Africa,centre of the envelope,1245.28,31.47,21.80,26.64,712.08,0.10,0,g8338
+12,ICP_3657,icrisat,32.53,75.98,India,South Asia,edge of the envelope,3095.59,22.14,10.92,16.53,2136.60,5.45,2,g45464
+13,ICP_5595,icrisat,-4.43,35.39,Tanzania,East Africa,edge of the envelope,1162.41,21.55,11.30,16.43,771.44,4.27,5,g9247
+14,GNS_8326,genesys,16.58,120.68,Philippines,Southeast Asia,edge of the envelope,2785.03,24.48,18.08,21.28,1882.09,3.94,5,g27750
+15,ICP_3669,icrisat,20.63,72.93,India,South Asia,edge of the envelope,2177.15,33.51,27.47,30.49,2099.64,3.25,3,g33299
+16,ICP_5449,icrisat,30.33,79.33,India,South Asia,edge of the envelope,1588.07,25.02,14.55,19.79,1149.11,2.97,0,g43468
+17,GNS_8333,genesys,27.23,88.43,India,South Asia,edge of the envelope,1966.95,20.74,13.47,17.11,1577.61,4.76,1,g40608
+18,gbif_4002,gbif1,10.04,98.65,Thailand,Southeast Asia,edge of the envelope,4519.90,31.45,26.39,28.92,3057.90,4.54,4,g17488
+19,ICP_8283,icrisat,-16.08,35.74,Malawi,East Africa,inside the envelope,1880.77,29.07,20.02,24.55,1293.00,1.51,0,g4664
+20,GNS_8336,genesys,18.35,121.06,Philippines,Southeast Asia,edge of the envelope,2936.57,27.20,21.54,24.37,1562.36,3.77,1,g29875
+21,gbif_4026,gbif1,9.28,-9.86,Guinea,West Africa,inside the envelope,1993.21,33.39,23.14,28.27,1278.57,2.14,0,g16472
+22,GNS_8340,genesys,-4.00,35.35,Tanzania,East Africa,edge of the envelope,844.41,23.68,13.75,18.72,531.51,3.71,0,g9453
+23,ICP_5632,icrisat,-6.17,35.74,Tanzania,East Africa,inside the envelope,738.67,29.44,18.40,23.92,602.07,2.00,6,g8613
+24,ICP_8001,icrisat,0.47,30.16,Uganda,East Africa,inside the envelope,1450.15,27.21,17.79,22.50,721.28,1.80,0,g11685
+25,ICP_2641,icrisat,20.65,75.69,India,South Asia,inside the envelope,907.04,33.72,22.73,28.22,792.15,1.39,0,g33304
+26,ICP_7639,icrisat,30.33,78.04,India,South Asia,edge of the envelope,2148.91,26.87,16.14,21.51,1803.36,3.06,1,g43466
+27,gbif_3903,gbif1,8.28,-10.58,Sierra Leone,West Africa,edge of the envelope,3026.11,33.52,25.14,29.33,1766.54,2.99,0,g15341
+28,GNS_8393,genesys,14.12,121.10,Philippines,Southeast Asia,edge of the envelope,2162.01,31.03,25.53,28.28,1269.93,3.46,0,g24396
+29,ICP_3015,icrisat,11.40,76.70,India,South Asia,edge of the envelope,1356.06,22.35,14.52,18.43,688.38,4.13,1,g19735
+30,ICP_3817,icrisat,21.25,73.29,India,South Asia,inside the envelope,1832.99,35.44,25.32,30.38,1759.04,2.36,0,g34296
+31,ICP_7624,icrisat,15.38,77.23,India,South Asia,edge of the envelope,629.52,34.12,24.22,29.17,422.62,2.50,0,g26442
+32,ICP_5289,icrisat,-14.08,32.06,Zambia,East Africa,inside the envelope,1049.99,28.54,18.52,23.53,869.28,1.44,0,g5603
+33,ICP_5303,icrisat,7.15,81.22,Sri Lanka,South Asia,inside the envelope,1860.96,30.79,22.27,26.53,1083.08,1.31,0,g14461
+34,ICP_3412,icrisat,10.99,76.96,India,South Asia,edge of the envelope,800.86,31.07,22.76,26.91,438.10,2.55,2,g19044
+35,ICP_2683,icrisat,21.17,79.66,India,South Asia,inside the envelope,1407.84,33.67,23.05,28.36,1261.03,1.42,2,g34178
+36,ICP_5264,icrisat,21.90,91.96,Bangladesh,South Asia,edge of the envelope,3189.54,30.83,25.62,28.23,2551.23,3.90,0,g34973
+37,ICP_7418,icrisat,-15.48,23.06,Zambia,East Africa,inside the envelope,843.81,31.55,19.49,25.52,699.92,1.92,2,g4978
+38,ICP_6868,icrisat,7.45,37.75,Ethiopia,East Africa,edge of the envelope,1518.19,23.69,12.28,17.98,723.94,3.83,1,g14666
+39,ICP_6817,icrisat,8.75,38.35,Ethiopia,East Africa,edge of the envelope,1041.03,25.65,13.63,19.64,733.49,3.23,3,g15841
+40,ICP_5708,icrisat,9.15,80.50,Sri Lanka,South Asia,edge of the envelope,1680.82,32.60,25.89,29.24,1161.18,2.59,0,g16309
+41,ICP_7379,icrisat,22.56,83.47,India,South Asia,inside the envelope,1545.65,31.12,19.85,25.48,1352.40,1.90,0,g35711
+42,GNS_8334,genesys,30.47,78.13,India,South Asia,edge of the envelope,2266.94,21.72,11.08,16.40,1876.06,4.71,1,g43606
+43,ICP_7831,icrisat,0.11,32.03,Uganda,East Africa,inside the envelope,1424.23,28.58,21.09,24.83,608.04,2.23,0,g11481
+44,ICP_3953,icrisat,26.18,90.62,India,South Asia,edge of the envelope,2794.85,29.51,21.21,25.36,2003.55,2.52,4,g39625
+45,ICP_3956,icrisat,25.52,90.23,India,South Asia,edge of the envelope,3390.59,27.42,19.38,23.40,2379.02,3.32,1,g38973
+46,ICP_6485,icrisat,-1.72,37.26,Kenya,East Africa,edge of the envelope,769.19,27.32,17.86,22.59,392.97,2.70,3,g10505
+47,ICP_3363,icrisat,12.69,79.96,India,South Asia,edge of the envelope,1322.99,34.05,27.64,30.84,873.78,3.26,3,g21755
+48,ICP_3872,icrisat,23.24,72.49,India,South Asia,inside the envelope,918.78,35.34,24.40,29.87,867.50,1.83,0,g36533
+49,ICP_5585,icrisat,-5.43,38.03,Tanzania,East Africa,inside the envelope,866.78,28.77,20.16,24.47,442.50,2.40,3,g8875
+50,ICP_5316,icrisat,16.79,96.15,Myanmar,Southeast Asia,inside the envelope,2600.63,32.58,23.42,28.00,1981.25,2.48,1,g28006

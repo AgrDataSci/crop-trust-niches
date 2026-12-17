@@ -1,0 +1,128 @@
+id,lat,lon,country,region,n_wild,taxa,rain_mm_year,tmax_c,tmin_c,d_landrace,beyond_landraces
+g59300,55.025,82.925,Russia,Europe,1,Sorghum bicolor nothosubsp. drummondii,524.739,7.155,-2.231,2.686,True
+g59414,57.175,39.425,Russia,Europe,2,Sorghum bicolor nothosubsp. drummondii,787.589,9.558,1.565,1.675,True
+g59087,53.225,50.175,Russia,Europe,1,Sorghum bicolor nothosubsp. drummondii,704.536,10.753,1.507,1.343,True
+g43129,30.025,31.275,Egypt,North Africa,1,Sorghum bicolor nothosubsp. drummondii,21.498,29.437,17.542,1.248,True
+g30107,18.575,2.275,Mali,West Africa,3,Sorghum bicolor subsp. verticilliflorum,94.543,36.490,23.150,0.931,True
+g30029,18.525,0.825,Mali,West Africa,3,Sorghum bicolor subsp. verticilliflorum,105.048,37.663,23.664,0.882,True
+g28898,17.525,2.075,Mali,West Africa,3,Sorghum bicolor subsp. verticilliflorum,110.605,37.237,23.680,0.875,True
+g31413,19.525,2.525,Mali,West Africa,3,Sorghum bicolor subsp. verticilliflorum,86.974,36.106,22.879,0.825,True
+g29219,17.825,-1.875,Mali,West Africa,1,Sorghum bicolor subsp. verticilliflorum,112.686,37.001,22.866,0.820,True
+g30299,18.775,1.175,Mali,West Africa,3,Sorghum bicolor subsp. verticilliflorum,124.048,37.436,23.612,0.777,True
+g57664,47.275,37.775,Ukraine,Europe,30,Sorghum bicolor nothosubsp. drummondii,716.630,15.429,8.841,0.719,True
+g58419,49.875,40.225,Russia,Europe,2,Sorghum bicolor nothosubsp. drummondii,758.786,13.421,3.969,0.642,True
+g56818,44.725,39.225,Russia,Europe,1,Sorghum bicolor nothosubsp. drummondii,1106.097,18.727,8.661,0.563,True
+g57320,46.475,30.725,Ukraine,Europe,1,Sorghum bicolor nothosubsp. drummondii,608.719,16.421,8.433,0.561,True
+g56908,45.025,34.025,Russia,Europe,8,Sorghum bicolor nothosubsp. drummondii,658.609,16.347,6.665,0.561,True
+g58532,50.425,30.525,Ukraine,Europe,1,Sorghum bicolor nothosubsp. drummondii,774.382,14.257,5.980,0.559,True
+g57486,46.825,40.325,Russia,Europe,1,Sorghum bicolor nothosubsp. drummondii,796.299,16.304,6.835,0.547,True
+g2582,-21.675,16.175,Namibia,Southern Africa,1,Sorghum bicolor subsp. verticilliflorum,225.503,29.740,14.231,0.518,True
+g1098,-27.975,153.325,Australia,Oceania,1,Sorghum bicolor subsp. verticilliflorum,1415.978,25.950,19.624,0.515,True
+g57397,46.675,32.625,Ukraine,Europe,7,Sorghum bicolor nothosubsp. drummondii,556.389,16.802,7.311,0.470,True
+g58099,48.475,35.025,Ukraine,Europe,1,Sorghum bicolor nothosubsp. drummondii,739.573,14.992,6.165,0.451,True
+g3232,-19.325,13.875,Namibia,Southern Africa,1,Sorghum bicolor subsp. verticilliflorum,90.747,31.663,16.232,0.407,True
+g1915,-24.275,28.975,South Africa,Southern Africa,1,Sorghum bicolor subsp. verticilliflorum,467.500,27.631,14.080,0.346,True
+g972,-28.625,32.025,South Africa,Southern Africa,1,Sorghum bicolor subsp. verticilliflorum,1007.195,27.571,19.629,0.202,True
+g22558,13.125,39.025,Ethiopia,East Africa,1,Sorghum bicolor nothosubsp. drummondii,431.196,29.874,15.374,0.192,True
+g26953,15.825,-0.975,Mali,West Africa,1,Sorghum bicolor subsp. verticilliflorum,260.890,37.422,23.980,0.190,True
+g57393,46.675,16.175,Slovenia,Europe,2,Sorghum bicolor nothosubsp. drummondii,870.856,17.672,8.525,0.187,True
+g11018,-0.625,29.575,Dem. Rep. Congo,Central Africa,1,Sorghum bicolor subsp. verticilliflorum,1139.932,29.685,21.780,0.177,True
+g1571,-26.025,32.375,Mozambique,East Africa,1,Sorghum bicolor subsp. verticilliflorum,674.645,30.612,21.851,0.170,True
+g900,-29.175,31.375,South Africa,Southern Africa,1,Sorghum bicolor subsp. verticilliflorum,816.116,27.587,19.214,0.169,True
+g9504,-3.825,39.625,Kenya,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1472.790,33.842,28.028,0.168,True
+g27243,16.175,2.525,Mali,West Africa,3,Sorghum bicolor subsp. verticilliflorum,261.207,37.961,24.733,0.156,False
+g40153,26.775,-80.925,United States of America,North and Central America,1,Sorghum bicolor nothosubsp. drummondii,1234.342,30.086,23.661,0.147,False
+g10946,-0.775,34.525,Kenya,East Africa,6,Sorghum bicolor nothosubsp. drummondii,2045.059,30.626,20.207,0.146,False
+g15741,8.675,38.875,Ethiopia,East Africa,1,Sorghum bicolor nothosubsp. drummondii,934.055,26.146,13.658,0.137,False
+g10608,-1.475,28.125,Dem. Rep. Congo,Central Africa,1,Sorghum bicolor subsp. verticilliflorum,2950.150,30.535,20.881,0.134,False
+g11354,-0.075,34.625,Kenya,East Africa,1,Sorghum bicolor nothosubsp. drummondii,1985.964,31.123,24.347,0.134,False
+g10405,-1.975,37.025,Kenya,East Africa,1,Sorghum bicolor subsp. verticilliflorum,644.286,28.128,18.205,0.128,False
+g11704,0.475,34.825,Kenya,East Africa,1,Sorghum bicolor subsp. verticilliflorum,2345.083,29.005,17.347,0.122,False
+g15903,8.825,38.775,Ethiopia,East Africa,1,Sorghum bicolor nothosubsp. drummondii,1043.866,25.641,13.338,0.119,False
+g21748,12.675,17.325,Chad,Central Africa,1,Sorghum bicolor subsp. verticilliflorum,474.725,38.462,25.524,0.117,False
+g2001,-23.825,30.125,South Africa,Southern Africa,1,Sorghum bicolor subsp. verticilliflorum,992.214,28.510,16.816,0.114,False
+g7901,-7.825,36.875,Tanzania,East Africa,1,Sorghum bicolor subsp. verticilliflorum,2357.090,29.062,20.362,0.112,False
+g8451,-6.525,37.225,Tanzania,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1153.587,29.493,19.990,0.110,False
+g16865,9.525,38.225,Ethiopia,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1579.176,23.396,11.817,0.110,False
+g3857,-17.575,30.975,Zimbabwe,East Africa,1,Sorghum bicolor nothosubsp. drummondii,879.066,27.522,15.783,0.109,False
+g9305,-4.275,29.725,Burundi,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1573.928,28.307,20.940,0.104,False
+g17542,10.075,38.225,Ethiopia,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1093.248,29.387,18.323,0.095,False
+g41902,28.575,77.225,India,South Asia,1,Sorghum bicolor subsp. verticilliflorum,838.857,31.277,20.257,0.095,False
+g9930,-3.075,30.775,Burundi,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1106.348,28.349,18.121,0.095,False
+g12315,2.175,30.625,Dem. Rep. Congo,Central Africa,1,Sorghum bicolor subsp. verticilliflorum,1401.549,26.129,16.959,0.095,False
+g16144,9.025,40.225,Ethiopia,East Africa,2,Sorghum bicolor subsp. verticilliflorum,715.361,33.238,21.656,0.093,False
+g11630,0.375,32.525,Uganda,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1434.228,28.888,22.012,0.088,False
+g26624,15.525,0.675,Mali,West Africa,3,Sorghum bicolor subsp. verticilliflorum,306.600,38.076,24.476,0.086,False
+g20725,12.025,39.625,Ethiopia,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1157.067,28.458,16.847,0.086,False
+g1077,-28.075,32.075,South Africa,Southern Africa,1,Sorghum bicolor subsp. verticilliflorum,941.550,26.805,17.553,0.085,False
+g10311,-2.225,37.725,Kenya,East Africa,3,Sorghum bicolor subsp. verticilliflorum,626.110,31.874,21.781,0.085,False
+g1649,-25.525,31.525,South Africa,Southern Africa,1,Sorghum bicolor subsp. verticilliflorum,748.507,29.272,17.710,0.085,False
+g12617,3.325,32.525,Uganda,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1458.760,32.721,22.237,0.084,False
+g14005,6.675,-1.625,Ghana,West Africa,1,Sorghum bicolor subsp. verticilliflorum,1447.331,32.000,23.820,0.084,False
+g10588,-1.525,37.275,Kenya,East Africa,1,Sorghum bicolor nothosubsp. drummondii,1056.516,27.120,17.744,0.082,False
+g25939,15.025,27.375,Sudan,North Africa,1,Sorghum bicolor subsp. verticilliflorum,238.131,34.473,21.392,0.079,False
+g21844,12.725,29.825,Sudan,North Africa,1,Sorghum bicolor subsp. verticilliflorum,448.157,36.294,24.103,0.077,False
+g10770,-1.175,36.475,Kenya,East Africa,2,Sorghum bicolor subsp. verticilliflorum,722.014,28.753,18.169,0.077,False
+g4763,-15.875,27.725,Zambia,East Africa,1,Sorghum bicolor subsp. verticilliflorum,749.930,29.707,18.234,0.071,False
+g10860,-0.975,34.175,Kenya,East Africa,1,Sorghum bicolor nothosubsp. drummondii,1370.020,31.112,24.062,0.070,False
+g10011,-2.925,28.875,Dem. Rep. Congo,Central Africa,1,Sorghum bicolor nothosubsp. drummondii,1861.006,22.633,12.814,0.068,False
+g19250,11.125,-3.225,Burkina Faso,West Africa,1,Sorghum bicolor subsp. verticilliflorum,1024.468,34.307,23.524,0.067,False
+g22016,12.825,21.175,Chad,Central Africa,1,Sorghum bicolor subsp. verticilliflorum,614.619,37.458,24.203,0.066,False
+g10327,-2.175,37.725,Kenya,East Africa,1,Sorghum bicolor subsp. verticilliflorum,616.341,32.427,22.357,0.064,False
+g9927,-3.075,29.325,Burundi,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1279.349,28.834,18.710,0.062,False
+g1755,-25.125,31.925,South Africa,Southern Africa,1,Sorghum bicolor subsp. verticilliflorum,607.567,30.859,19.950,0.060,False
+g13419,5.675,37.375,Ethiopia,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1255.756,26.373,16.873,0.059,False
+g7729,-8.425,38.575,Tanzania,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1183.291,32.109,22.539,0.059,False
+g4764,-15.875,27.775,Zambia,East Africa,1,Sorghum bicolor subsp. verticilliflorum,762.275,29.609,18.202,0.058,False
+g12182,1.575,32.425,Uganda,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1305.682,30.843,23.173,0.056,False
+g41941,28.625,77.225,India,South Asia,1,Sorghum bicolor subsp. verticilliflorum,763.729,31.182,20.180,0.056,False
+g12200,1.725,32.075,Uganda,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1176.436,30.959,21.362,0.056,False
+g11175,-0.375,31.225,Uganda,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1003.759,27.951,18.062,0.050,False
+g1947,-24.075,30.175,South Africa,Southern Africa,1,Sorghum bicolor subsp. verticilliflorum,1413.669,24.853,13.247,0.050,False
+g25260,14.625,-10.025,Mali,West Africa,1,Sorghum bicolor subsp. verticilliflorum,693.603,36.273,24.096,0.049,False
+g3218,-19.375,-57.625,Brazil,South America,1,Sorghum bicolor subsp. verticilliflorum,1076.998,32.477,22.775,0.048,False
+g6148,-13.175,-44.375,Brazil,South America,1,Sorghum bicolor subsp. verticilliflorum,1055.676,31.310,20.172,0.047,False
+g10805,-1.075,29.425,Dem. Rep. Congo,Central Africa,1,Sorghum bicolor subsp. verticilliflorum,1462.996,29.514,19.346,0.042,False
+g8521,-6.375,34.875,Tanzania,East Africa,1,Sorghum bicolor subsp. verticilliflorum,774.890,29.663,19.039,0.042,False
+g17677,10.175,37.375,Ethiopia,East Africa,2,Sorghum bicolor nothosubsp. drummondii,1638.606,27.173,15.293,0.041,False
+g4224,-16.825,27.025,Zambia,East Africa,1,Sorghum bicolor subsp. verticilliflorum,738.705,28.206,17.082,0.041,False
+g18791,10.825,19.825,Chad,Central Africa,1,Sorghum bicolor subsp. verticilliflorum,950.039,37.158,24.988,0.040,False
+g12276,2.025,33.175,Uganda,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1482.525,31.440,21.663,0.036,False
+g15408,8.325,39.125,Ethiopia,East Africa,1,Sorghum bicolor subsp. verticilliflorum,920.156,27.725,15.479,0.035,False
+g18358,10.575,13.575,Cameroon,Central Africa,1,Sorghum bicolor subsp. verticilliflorum,1174.258,33.367,21.963,0.034,False
+g10933,-0.825,34.925,Kenya,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1872.429,25.594,14.861,0.031,False
+g23279,13.525,16.525,Chad,Central Africa,1,Sorghum bicolor subsp. verticilliflorum,351.699,38.352,25.633,0.029,False
+g24967,14.475,-10.225,Mali,West Africa,1,Sorghum bicolor nothosubsp. drummondii,757.876,36.052,23.853,0.020,False
+g11302,-0.175,34.875,Kenya,East Africa,2,Sorghum bicolor nothosubsp. drummondii,1566.708,32.307,22.960,0.016,False
+g16736,9.425,42.025,Ethiopia,East Africa,1,Sorghum bicolor subsp. verticilliflorum,892.244,25.228,14.812,0.000,False
+g15583,8.525,39.275,Ethiopia,East Africa,1,Sorghum bicolor subsp. verticilliflorum,897.395,28.020,15.251,0.000,False
+g13588,6.025,37.525,Ethiopia,East Africa,2,Sorghum bicolor subsp. verticilliflorum,1076.556,27.260,18.894,0.000,False
+g11698,0.475,34.325,Kenya,East Africa,1,Sorghum bicolor subsp. verticilliflorum,2210.332,31.254,20.988,0.000,False
+g11674,0.425,34.525,Kenya,East Africa,2,Sorghum bicolor nothosubsp. drummondii; Sorghum bicolor subsp. verticilliflorum,2182.774,30.449,19.522,0.000,False
+g12252,1.925,33.275,Uganda,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1534.688,31.290,21.702,0.000,False
+g11694,0.475,34.125,Kenya,East Africa,1,Sorghum bicolor subsp. verticilliflorum,2054.796,31.143,21.671,0.000,False
+g11642,0.375,34.475,Kenya,East Africa,1,Sorghum bicolor nothosubsp. drummondii,2354.267,30.930,20.344,0.000,False
+g12128,1.425,33.475,Uganda,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1497.924,31.552,22.860,0.000,False
+g12127,1.425,31.325,Uganda,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1087.492,29.896,21.230,0.000,False
+g11739,0.525,34.125,Kenya,East Africa,1,Sorghum bicolor subsp. verticilliflorum,2072.483,31.443,21.777,0.000,False
+g12277,2.025,33.625,Uganda,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1535.373,31.506,20.596,0.000,False
+g12273,2.025,32.925,Uganda,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1390.833,31.330,21.953,0.000,False
+g11461,0.075,37.475,Kenya,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1188.851,21.914,13.148,0.000,False
+g11508,0.175,30.125,Uganda,East Africa,1,Sorghum bicolor subsp. verticilliflorum,931.021,29.420,20.107,0.000,False
+g11639,0.375,34.175,Kenya,East Africa,7,Sorghum bicolor nothosubsp. drummondii; Sorghum bicolor subsp. verticilliflorum,2042.637,31.317,22.083,0.000,False
+g11353,-0.075,34.525,Kenya,East Africa,1,Sorghum bicolor nothosubsp. drummondii,1874.352,31.323,25.130,0.000,False
+g11267,-0.225,34.875,Kenya,East Africa,1,Sorghum bicolor nothosubsp. drummondii,1566.835,32.284,22.905,0.000,False
+g11381,-0.025,34.625,Kenya,East Africa,1,Sorghum bicolor nothosubsp. drummondii,2118.380,29.714,22.740,0.000,False
+g10429,-1.925,40.125,Kenya,East Africa,2,Sorghum bicolor subsp. verticilliflorum,977.532,36.195,27.309,0.000,False
+g10893,-0.925,34.275,Kenya,East Africa,1,Sorghum bicolor nothosubsp. drummondii,1452.173,31.310,22.614,0.000,False
+g10623,-1.475,37.225,Kenya,East Africa,1,Sorghum bicolor nothosubsp. drummondii,1068.007,26.379,16.998,0.000,False
+g11030,-0.625,34.525,Kenya,East Africa,1,Sorghum bicolor nothosubsp. drummondii,2213.704,30.613,21.650,0.000,False
+g10983,-0.725,34.825,Kenya,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1984.548,27.520,16.958,0.000,False
+g11419,0.025,34.325,Kenya,East Africa,2,Sorghum bicolor nothosubsp. drummondii,1629.504,31.141,23.882,0.000,False
+g11378,-0.025,34.275,Kenya,East Africa,2,Sorghum bicolor nothosubsp. drummondii; Sorghum bicolor subsp. verticilliflorum,1421.886,31.260,24.427,0.000,False
+g22417,13.075,-8.175,Mali,West Africa,1,Sorghum bicolor subsp. verticilliflorum,961.656,34.784,22.628,0.000,False
+g26549,15.475,36.375,Sudan,North Africa,3,Sorghum bicolor subsp. verticilliflorum,264.353,38.846,25.238,0.000,False
+g26092,15.125,-9.825,Mali,West Africa,1,Sorghum bicolor nothosubsp. drummondii,561.590,36.320,23.705,0.000,False
+g5745,-13.775,32.975,Malawi,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1168.463,27.711,17.212,0.000,False
+g9716,-3.425,37.675,Kenya,East Africa,1,Sorghum bicolor subsp. verticilliflorum,792.067,30.847,20.844,0.000,False
+g9717,-3.425,38.375,Kenya,East Africa,1,Sorghum bicolor subsp. verticilliflorum,1345.995,29.494,20.276,0.000,False

@@ -1,0 +1,340 @@
+id,lat,lon,country,region,n_wild,taxa,rain_mm_year,tmax_c,tmin_c,d_landrace,beyond_landraces
+g47614,35.025,-109.975,United States of America,North and Central America,2,Cajanus acutifolius,251.492,22.777,7.527,4.426,True
+g54555,41.025,-103.975,United States of America,North and Central America,2,Cajanus acutifolius,466.443,17.477,3.989,4.339,True
+g41179,27.775,88.475,India,South Asia,1,Cajanus scarabaeoides,1006.621,12.375,6.543,4.275,True
+g45001,32.025,-113.975,Mexico,North and Central America,8,Cajanus acutifolius,142.483,30.790,17.852,4.259,True
+g41180,27.775,88.525,India,South Asia,1,Cajanus scarabaeoides,954.142,13.323,7.351,3.810,True
+g45005,32.025,-108.975,United States of America,North and Central America,12,Cajanus acutifolius,291.549,26.388,12.918,3.105,True
+g44142,31.025,-107.975,Mexico,North and Central America,5,Cajanus acutifolius,302.226,27.025,12.538,3.040,True
+g37438,24.025,-100.975,Mexico,North and Central America,4,Cajanus acutifolius,300.840,26.706,13.481,2.927,True
+g42210,29.025,-111.975,Mexico,North and Central America,2,Cajanus acutifolius,213.804,32.971,21.781,2.819,True
+g43127,30.025,-102.975,United States of America,North and Central America,14,Cajanus acutifolius,345.445,26.542,12.612,2.676,True
+g38452,25.025,-102.975,Mexico,North and Central America,2,Cajanus acutifolius,272.624,30.263,17.192,2.668,True
+g45002,32.025,-111.975,United States of America,North and Central America,8,Cajanus acutifolius,302.957,29.161,15.861,2.667,True
+g45004,32.025,-109.975,United States of America,North and Central America,36,Cajanus acutifolius,368.671,26.130,12.044,2.636,True
+g44141,31.025,-108.975,Mexico,North and Central America,7,Cajanus acutifolius,411.553,24.586,10.048,2.595,True
+g43126,30.025,-107.975,Mexico,North and Central America,4,Cajanus acutifolius,424.402,24.940,9.857,2.584,True
+g45863,33.025,-110.975,United States of America,North and Central America,8,Cajanus acutifolius,332.604,27.887,14.829,2.504,True
+g45003,32.025,-110.975,United States of America,North and Central America,8,Cajanus acutifolius,326.748,29.503,15.732,2.459,True
+g44138,31.025,-111.975,Mexico,North and Central America,1,Cajanus acutifolius,321.562,29.925,15.871,2.458,True
+g36252,23.025,-101.975,Mexico,North and Central America,2,Cajanus acutifolius,385.506,26.443,12.531,2.408,True
+g42214,29.025,-106.975,Mexico,North and Central America,24,Cajanus acutifolius,511.915,24.137,9.184,2.355,True
+g38453,25.025,-101.975,Mexico,North and Central America,2,Cajanus acutifolius,357.501,28.159,14.573,2.320,True
+g44140,31.025,-109.975,Mexico,North and Central America,13,Cajanus acutifolius,525.160,24.787,10.304,1.997,True
+g44139,31.025,-110.975,Mexico,North and Central America,18,Cajanus acutifolius,509.150,25.126,10.687,1.976,True
+g39438,26.025,-105.975,Mexico,North and Central America,2,Cajanus acutifolius,648.072,24.469,9.404,1.901,True
+g38451,25.025,-103.975,Mexico,North and Central America,6,Cajanus acutifolius,385.789,30.684,16.383,1.865,True
+g40388,27.025,-106.975,Mexico,North and Central America,2,Cajanus acutifolius,702.140,23.401,8.892,1.818,True
+g37437,24.025,-102.975,Mexico,North and Central America,4,Cajanus acutifolius,427.565,28.247,14.576,1.802,True
+g39434,26.025,-108.975,Mexico,North and Central America,4,Cajanus acutifolius,380.350,31.896,17.557,1.782,True
+g43124,30.025,-110.975,Mexico,North and Central America,14,Cajanus acutifolius,444.310,30.415,15.457,1.730,True
+g43125,30.025,-109.975,Mexico,North and Central America,16,Cajanus acutifolius,478.898,29.230,13.942,1.728,True
+g42213,29.025,-108.975,Mexico,North and Central America,12,Cajanus acutifolius,643.554,28.461,11.748,1.713,True
+g39441,26.025,-104.975,Mexico,North and Central America,8,Cajanus acutifolius,451.854,28.984,15.025,1.703,True
+g36247,23.025,-103.975,Mexico,North and Central America,14,Cajanus acutifolius,579.234,26.882,12.292,1.577,True
+g30302,18.775,73.375,India,South Asia,2,Cajanus sericeus,5297.248,31.030,21.141,1.549,True
+g36243,23.025,-109.975,Mexico,North and Central America,2,Cajanus acutifolius,416.018,28.958,23.395,1.375,True
+g37436,24.025,-103.975,Mexico,North and Central America,36,Cajanus acutifolius,545.085,27.942,13.467,1.343,True
+g41352,28.025,-109.975,Mexico,North and Central America,2,Cajanus acutifolius,415.543,34.646,19.128,1.323,True
+g42212,29.025,-109.975,Mexico,North and Central America,18,Cajanus acutifolius,529.662,31.909,16.479,1.248,True
+g2336,-22.475,145.025,Australia,Oceania,3,Cajanus acutifolius,423.101,31.954,18.692,1.246,True
+g1582,-25.975,148.575,Australia,Oceania,1,Cajanus acutifolius,548.545,27.922,14.393,1.110,True
+g41353,28.025,-108.975,Mexico,North and Central America,18,Cajanus acutifolius,837.846,29.431,14.312,1.094,True
+g40387,27.025,-107.975,Mexico,North and Central America,20,Cajanus acutifolius,785.651,28.110,12.748,1.074,True
+g40384,27.025,-108.975,Mexico,North and Central America,10,Cajanus acutifolius,604.931,33.619,18.369,1.028,True
+g23025,13.425,-88.875,El Salvador,North and Central America,2,Cajanus acutifolius,1881.370,36.010,29.148,1.025,True
+g20046,11.575,108.975,Vietnam,Southeast Asia,1,Cajanus scarabaeoides,746.082,30.483,25.212,0.953,True
+g33874,21.025,-103.975,Mexico,North and Central America,4,Cajanus acutifolius,950.424,29.963,15.120,0.944,True
+g13119,5.025,96.025,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,4915.380,25.027,17.555,0.941,True
+g613,-32.375,150.125,Australia,Oceania,1,Cajanus reticulatus,659.520,24.319,12.313,0.936,True
+g37426,24.025,-106.975,Mexico,North and Central America,4,Cajanus acutifolius,632.368,30.929,24.941,0.929,True
+g30588,19.025,-97.975,Mexico,North and Central America,2,Cajanus acutifolius,851.880,24.763,11.691,0.919,True
+g36245,23.025,-104.975,Mexico,North and Central America,4,Cajanus acutifolius,1010.286,29.242,15.180,0.905,True
+g1908,-24.325,150.675,Australia,Oceania,1,Cajanus reticulatus,567.545,28.598,16.337,0.904,True
+g12152,1.475,124.875,Indonesia,Southeast Asia,3,Cajanus scarabaeoides,3310.278,33.035,28.000,0.866,True
+g33883,21.025,-101.975,Mexico,North and Central America,4,Cajanus acutifolius,732.108,27.007,13.363,0.852,True
+g21624,12.625,-87.125,Nicaragua,North and Central America,1,Cajanus acutifolius,1883.347,35.159,27.933,0.840,True
+g44798,31.725,76.925,India,South Asia,2,Cajanus scarabaeoides,2059.922,24.354,12.380,0.818,True
+g39435,26.025,-107.975,Mexico,North and Central America,24,Cajanus acutifolius,908.457,33.155,18.998,0.732,True
+g32255,20.025,-103.975,Mexico,North and Central America,2,Cajanus acutifolius,892.387,28.995,15.442,0.732,True
+g3187,-19.475,132.575,Australia,Oceania,1,Cajanus scarabaeoides,441.656,33.719,20.525,0.720,True
+g2776,-20.825,139.925,Australia,Oceania,2,Cajanus acutifolius,538.574,32.394,19.395,0.708,True
+g3977,-17.375,133.425,Australia,Oceania,1,Cajanus cinereus,557.308,34.479,21.473,0.700,True
+g703,-31.475,116.025,Australia,Oceania,1,Cajanus lanceolatus,670.208,24.969,13.373,0.699,True
+g11995,1.025,99.025,Indonesia,Southeast Asia,2,Cajanus scarabaeoides,3256.252,33.214,27.212,0.692,True
+g26464,15.425,-92.925,Mexico,North and Central America,1,Cajanus acutifolius,2287.308,35.069,27.004,0.692,True
+g14223,6.925,80.825,Sri Lanka,South Asia,2,Cajanus trinervius,2223.084,21.885,14.767,0.685,True
+g9994,-2.975,102.025,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,3433.289,29.018,21.536,0.677,True
+g29366,18.025,-98.975,Mexico,North and Central America,2,Cajanus acutifolius,809.934,30.462,17.259,0.675,True
+g2777,-20.825,139.975,Australia,Oceania,3,Cajanus acutifolius,544.046,32.494,19.473,0.671,True
+g11434,0.025,100.025,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,4020.397,30.017,22.483,0.669,True
+g39981,26.525,90.575,India,South Asia,1,Cajanus scarabaeoides,3416.337,28.884,20.067,0.666,True
+g4124,-17.075,125.175,Australia,Oceania,1,Cajanus lanceolatus,1000.076,34.242,20.585,0.649,True
+g44883,31.825,76.125,India,South Asia,2,Cajanus scarabaeoides,3278.681,26.415,16.356,0.646,True
+g4941,-15.575,131.075,Australia,Oceania,1,Cajanus acutifolius,875.812,35.580,22.120,0.616,True
+g7611,-8.825,120.875,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,1832.359,28.647,22.398,0.596,True
+g17758,10.225,77.475,India,South Asia,2,Cajanus albicans,1706.320,22.941,14.875,0.595,True
+g3911,-17.475,140.825,Australia,Oceania,1,Cajanus lanceolatus,732.124,32.680,26.659,0.593,True
+g38445,25.025,-106.975,Mexico,North and Central America,8,Cajanus acutifolius,971.561,32.269,18.861,0.581,True
+g30570,19.025,-99.975,Mexico,North and Central America,6,Cajanus acutifolius,1316.849,25.884,13.238,0.575,True
+g14500,7.225,80.775,Sri Lanka,South Asia,2,Cajanus albicans,3364.306,27.865,20.819,0.575,True
+g37427,24.025,-105.975,Mexico,North and Central America,8,Cajanus acutifolius,1047.987,28.340,14.860,0.564,True
+g21622,12.575,108.975,Vietnam,Southeast Asia,1,Cajanus scarabaeoides,1922.809,30.109,23.875,0.564,True
+g2877,-20.425,144.425,Australia,Oceania,1,Cajanus acutifolius,570.032,30.994,18.021,0.562,True
+g38442,25.025,-107.975,Mexico,North and Central America,6,Cajanus acutifolius,508.154,32.072,22.832,0.549,True
+g12771,4.025,97.025,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,2792.074,25.141,16.630,0.543,True
+g33876,21.025,-102.975,Mexico,North and Central America,4,Cajanus acutifolius,861.172,27.942,14.521,0.538,True
+g9553,-3.725,102.425,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,3433.478,32.896,26.699,0.532,True
+g34146,21.125,110.225,China,East Asia,1,Cajanus scarabaeoides,1880.883,26.658,20.693,0.522,True
+g14458,7.175,80.775,Sri Lanka,South Asia,2,Cajanus scarabaeoides,2604.147,26.097,19.100,0.521,True
+g31210,19.375,109.075,China,East Asia,1,Cajanus scarabaeoides,1765.516,28.863,22.719,0.519,True
+g19900,11.475,76.375,India,South Asia,2,Cajanus lineatus,3971.007,27.105,19.081,0.517,True
+g31109,19.325,109.025,China,East Asia,2,Cajanus scarabaeoides,1737.652,28.755,22.462,0.511,True
+g25885,15.025,-91.975,Guatemala,North and Central America,4,Cajanus acutifolius,3834.542,27.593,18.533,0.506,True
+g31110,19.325,110.325,China,East Asia,1,Cajanus scarabaeoides,2469.973,28.613,22.715,0.504,True
+g27163,16.025,108.025,Vietnam,Southeast Asia,1,Cajanus scarabaeoides,3317.164,30.231,24.300,0.502,True
+g14556,7.275,80.675,Sri Lanka,South Asia,3,Cajanus albicans; Cajanus scarabaeoides,2451.082,28.135,21.186,0.500,True
+g4702,-16.025,130.725,Australia,Oceania,1,Cajanus latisepalus,849.213,35.335,22.355,0.496,True
+g14557,7.275,80.775,Sri Lanka,South Asia,1,Cajanus albicans,3119.870,28.207,21.090,0.491,True
+g4915,-15.625,130.475,Australia,Oceania,1,Cajanus cinereus,1030.458,35.617,22.988,0.490,True
+g3336,-19.025,144.125,Australia,Oceania,1,Cajanus acutifolius,713.778,30.232,17.555,0.476,True
+g4835,-15.775,130.525,Australia,Oceania,1,Cajanus cinereus,975.818,35.438,22.810,0.474,True
+g20262,11.725,109.075,Vietnam,Southeast Asia,1,Cajanus scarabaeoides,1132.380,29.408,24.391,0.473,True
+g4914,-15.625,130.425,Australia,Oceania,1,Cajanus acutifolius,1040.090,35.591,23.026,0.468,True
+g4729,-15.975,129.425,Australia,Oceania,1,Cajanus latisepalus,978.670,34.657,21.958,0.465,True
+g30645,19.025,109.025,China,East Asia,3,Cajanus scarabaeoides,1782.930,29.079,22.252,0.460,True
+g16742,9.425,99.175,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1573.663,32.512,27.489,0.451,True
+g4913,-15.625,130.375,Australia,Oceania,1,Cajanus cinereus,1043.541,35.559,23.055,0.450,True
+g7875,-7.925,113.675,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,3088.888,24.005,16.615,0.447,True
+g20743,12.025,109.025,Vietnam,Southeast Asia,1,Cajanus scarabaeoides,1774.420,27.436,21.710,0.443,True
+g30646,19.025,110.025,China,East Asia,1,Cajanus scarabaeoides,2474.195,28.768,22.473,0.443,True
+g4665,-16.075,129.375,Australia,Oceania,1,Cajanus latisepalus,886.210,34.912,22.291,0.442,True
+g3487,-18.475,133.475,Australia,Oceania,5,Cajanus lanceolatus; Cajanus scarabaeoides; Cajanus sericeus,527.925,33.893,21.037,0.432,True
+g3337,-19.025,144.675,Australia,Oceania,1,Cajanus scarabaeoides,685.485,30.014,17.684,0.432,True
+g29392,18.025,74.025,India,South Asia,2,Cajanus lineatus,665.956,29.503,19.214,0.430,True
+g33989,21.025,110.025,China,East Asia,1,Cajanus scarabaeoides,1908.688,26.898,20.882,0.429,True
+g15367,8.275,77.275,India,South Asia,4,Cajanus albicans; Cajanus scarabaeoides,1609.032,31.664,26.177,0.428,True
+g24115,14.025,-11.725,Mali,West Africa,1,Cajanus scarabaeoides,864.937,36.799,25.187,0.425,True
+g14156,6.825,80.825,Sri Lanka,South Asia,2,Cajanus trinervius,2108.467,21.348,14.142,0.422,True
+g4802,-15.825,129.075,Australia,Oceania,1,Cajanus latisepalus,1013.911,35.109,22.718,0.418,True
+g7422,-9.325,147.125,Papua New Guinea,Oceania,1,Cajanus scarabaeoides,1228.253,31.487,26.158,0.417,True
+g32552,20.175,-97.925,Mexico,North and Central America,3,Cajanus acutifolius,2150.835,26.343,17.385,0.401,True
+g7420,-9.325,124.425,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,1332.467,28.444,21.963,0.401,True
+g2968,-20.125,139.625,Australia,Oceania,1,Cajanus acutifolius,534.191,33.078,20.143,0.400,True
+g14647,7.375,80.625,Sri Lanka,South Asia,3,Cajanus albicans,2368.666,27.975,20.852,0.399,True
+g2936,-20.275,146.175,Australia,Oceania,1,Cajanus scarabaeoides,651.701,31.525,19.117,0.397,True
+g20742,12.025,108.025,Vietnam,Southeast Asia,1,Cajanus scarabaeoides,2491.630,28.308,19.381,0.395,True
+g19797,11.425,76.725,India,South Asia,2,Cajanus trinervius,1277.021,21.800,13.863,0.388,True
+g36879,23.475,84.275,India,South Asia,1,Cajanus scarabaeoides,1738.457,28.910,18.532,0.377,True
+g36042,22.875,71.525,India,South Asia,1,Cajanus scarabaeoides,664.063,34.935,23.749,0.368,True
+g7421,-9.325,124.475,Indonesia,Southeast Asia,2,Cajanus scarabaeoides,1350.841,28.563,21.993,0.364,False
+g3030,-19.925,145.725,Australia,Oceania,1,Cajanus acutifolius,607.890,31.022,18.635,0.355,False
+g30561,19.025,-102.975,Mexico,North and Central America,2,Cajanus acutifolius,1058.027,31.992,19.707,0.352,False
+g8713,-5.975,146.025,Papua New Guinea,Oceania,1,Cajanus scarabaeoides,2464.804,28.218,19.886,0.347,False
+g6159,-13.175,130.725,Australia,Oceania,2,Cajanus acutifolius,1739.442,34.364,23.497,0.334,False
+g3221,-19.375,146.825,Australia,Oceania,1,Cajanus reticulatus,1187.265,29.524,21.539,0.334,False
+g21713,12.625,102.475,Thailand,Southeast Asia,1,Cajanus scarabaeoides,2839.806,32.122,24.706,0.331,False
+g9394,-4.125,104.775,Indonesia,Southeast Asia,4,Cajanus scarabaeoides,2798.550,32.133,24.309,0.326,False
+g36979,23.525,91.675,India,South Asia,2,Cajanus cajanifolius,2701.658,30.992,22.727,0.318,False
+g25054,14.525,-90.275,Guatemala,North and Central America,1,Cajanus acutifolius,1769.175,24.971,13.722,0.309,False
+g3041,-19.875,146.175,Australia,Oceania,1,Cajanus acutifolius,622.602,31.277,19.405,0.308,False
+g23927,13.875,108.975,Vietnam,Southeast Asia,1,Cajanus scarabaeoides,2291.761,31.159,24.930,0.298,False
+g7679,-8.575,121.275,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,1407.240,31.670,25.369,0.298,False
+g14806,7.575,99.925,Thailand,Southeast Asia,1,Cajanus scarabaeoides,2548.868,32.438,24.872,0.295,False
+g13270,5.375,95.725,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,2329.182,31.039,25.052,0.295,False
+g16925,9.575,77.175,India,South Asia,1,Cajanus albicans,1241.491,26.527,18.694,0.291,False
+g7566,-8.975,147.025,Papua New Guinea,Oceania,4,Cajanus reticulatus; Cajanus scarabaeoides,2080.299,31.167,24.860,0.291,False
+g3355,-18.975,144.925,Australia,Oceania,2,Cajanus acutifolius,716.625,30.017,18.053,0.290,False
+g22179,12.925,102.275,Thailand,Southeast Asia,1,Cajanus scarabaeoides,2314.960,31.829,24.050,0.288,False
+g25026,14.475,74.875,India,South Asia,2,Cajanus lineatus,3033.902,30.339,21.483,0.286,False
+g8436,-6.575,146.725,Papua New Guinea,Oceania,1,Cajanus scarabaeoides,1539.435,30.702,24.313,0.282,False
+g30597,19.025,-96.975,Mexico,North and Central America,2,Cajanus acutifolius,2157.451,26.827,17.652,0.277,False
+g12130,1.425,99.275,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,2205.400,30.092,21.756,0.273,False
+g3237,-19.325,146.775,Australia,Oceania,1,Cajanus confertiflorus,1165.987,29.629,21.556,0.273,False
+g4381,-16.525,143.675,Australia,Oceania,1,Cajanus acutifolius,979.551,33.972,21.907,0.271,False
+g2981,-20.075,146.275,Australia,Oceania,1,Cajanus reticulatus,648.072,31.507,19.450,0.269,False
+g5832,-13.675,132.175,Australia,Oceania,2,Cajanus acutifolius,1110.410,34.386,22.473,0.261,False
+g19796,11.425,76.675,India,South Asia,2,Cajanus albicans; Cajanus scarabaeoides,1269.835,22.131,14.165,0.260,False
+g39826,26.375,92.675,India,South Asia,1,Cajanus scarabaeoides,1962.270,29.880,21.289,0.259,False
+g25900,15.025,-88.975,Honduras,North and Central America,1,Cajanus acutifolius,1574.680,29.906,21.677,0.257,False
+g24554,14.225,99.525,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1123.050,33.130,23.977,0.256,False
+g7216,-9.925,123.825,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,2130.192,29.165,20.595,0.256,False
+g19161,11.025,78.025,India,South Asia,2,Cajanus albicans,642.457,34.906,25.364,0.251,False
+g24218,14.025,108.025,Vietnam,Southeast Asia,1,Cajanus scarabaeoides,2306.916,29.910,21.915,0.245,False
+g19315,11.125,99.375,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1987.561,31.734,26.172,0.244,False
+g6352,-12.675,132.475,Australia,Oceania,1,Cajanus acutifolius,1316.883,35.379,24.487,0.244,False
+g23010,13.375,100.975,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1304.751,32.927,26.032,0.240,False
+g25718,14.875,74.775,India,South Asia,2,Cajanus lineatus,2705.416,31.176,21.727,0.239,False
+g22291,13.025,-84.975,Nicaragua,North and Central America,2,Cajanus acutifolius,3157.936,32.989,25.752,0.237,False
+g10811,-1.075,121.375,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,2210.869,31.508,26.504,0.236,False
+g15088,7.925,81.025,Sri Lanka,South Asia,2,Cajanus scarabaeoides,1802.812,33.367,25.044,0.236,False
+g44064,30.925,76.925,India,South Asia,1,Cajanus scarabaeoides,1639.530,25.377,14.945,0.234,False
+g4101,-17.125,145.425,Australia,Oceania,1,Cajanus scarabaeoides,1185.856,27.386,18.593,0.232,False
+g32264,20.025,-102.975,Mexico,North and Central America,8,Cajanus acutifolius,778.307,27.684,15.685,0.231,False
+g6422,-12.425,130.975,Australia,Oceania,1,Cajanus scarabaeoides,1700.680,34.091,24.595,0.231,False
+g24206,14.025,100.025,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1089.931,33.577,24.731,0.229,False
+g4172,-16.975,145.425,Australia,Oceania,2,Cajanus acutifolius; Cajanus reticulatus,984.531,27.974,19.294,0.226,False
+g22889,13.325,75.775,India,South Asia,4,Cajanus albicans; Cajanus lineatus,1149.538,26.531,17.930,0.226,False
+g24100,14.025,-88.975,El Salvador,North and Central America,6,Cajanus acutifolius,2046.630,33.748,22.643,0.222,False
+g25973,15.025,100.025,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1283.118,33.641,23.996,0.220,False
+g25717,14.875,74.425,India,South Asia,2,Cajanus lineatus,3482.865,32.645,24.592,0.217,False
+g9555,-3.725,103.725,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,3289.118,32.081,24.197,0.217,False
+g44065,30.925,76.975,India,South Asia,1,Cajanus scarabaeoides,1772.947,23.847,13.613,0.209,False
+g13292,5.425,95.475,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,2041.721,32.527,25.794,0.209,False
+g23989,13.975,-89.675,El Salvador,North and Central America,2,Cajanus acutifolius,1955.279,31.093,20.515,0.208,False
+g29376,18.025,-95.975,Mexico,North and Central America,2,Cajanus acutifolius,1882.080,32.463,23.665,0.207,False
+g4001,-17.325,144.675,Australia,Oceania,1,Cajanus acutifolius,919.079,30.315,18.595,0.204,False
+g43083,29.975,78.725,India,South Asia,1,Cajanus scarabaeoides,1447.770,24.349,14.091,0.203,False
+g22303,13.025,-9.525,Mali,West Africa,1,Cajanus scarabaeoides,945.912,35.346,23.850,0.203,False
+g21712,12.625,102.175,Thailand,Southeast Asia,1,Cajanus scarabaeoides,3366.641,32.131,25.785,0.199,False
+g23490,13.675,-89.275,El Salvador,North and Central America,2,Cajanus acutifolius,2187.125,30.128,21.239,0.198,False
+g25736,14.925,-92.275,Mexico,North and Central America,14,Cajanus acutifolius,2727.352,34.003,24.201,0.197,False
+g2910,-20.325,147.275,Australia,Oceania,1,Cajanus reticulatus,775.958,31.632,20.131,0.197,False
+g27515,16.375,107.675,Vietnam,Southeast Asia,1,Cajanus scarabaeoides,3625.809,30.806,25.408,0.191,False
+g3980,-17.375,145.275,Australia,Oceania,2,Cajanus reticulatus,1043.517,27.099,17.544,0.191,False
+g16156,9.025,99.025,Thailand,Southeast Asia,1,Cajanus scarabaeoides,2034.051,32.439,23.742,0.191,False
+g7195,-9.975,123.825,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,1942.125,30.399,21.759,0.190,False
+g3979,-17.375,145.225,Australia,Oceania,1,Cajanus reticulatus,965.005,27.316,17.463,0.189,False
+g9995,-2.975,103.025,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,3035.986,32.539,24.939,0.187,False
+g3553,-18.225,144.575,Australia,Oceania,1,Cajanus reticulatus,844.132,29.508,18.162,0.186,False
+g3070,-19.775,45.525,Madagascar,East Africa,1,Cajanus scarabaeoides,1574.495,32.796,21.935,0.185,False
+g43681,30.525,77.825,India,South Asia,2,Cajanus scarabaeoides,2086.716,27.185,16.382,0.185,False
+g17686,10.225,-85.675,Costa Rica,North and Central America,1,Cajanus acutifolius,1997.622,32.747,25.512,0.183,False
+g26519,15.425,100.125,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1306.346,33.751,24.166,0.179,False
+g3356,-18.975,146.025,Australia,Oceania,1,Cajanus reticulatus,898.460,28.302,19.368,0.179,False
+g7138,-10.125,123.825,Indonesia,Southeast Asia,3,Cajanus scarabaeoides,1557.665,32.096,25.113,0.174,False
+g24205,14.025,99.575,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1085.302,33.164,23.904,0.172,False
+g28290,17.025,-98.975,Mexico,North and Central America,4,Cajanus acutifolius,1955.232,30.340,19.172,0.172,False
+g15413,8.325,80.425,Sri Lanka,South Asia,4,Cajanus scarabaeoides,1458.848,32.823,25.273,0.171,False
+g20162,11.675,76.625,India,South Asia,2,Cajanus albicans,1377.344,26.986,18.018,0.169,False
+g22288,13.025,-85.975,Nicaragua,North and Central America,2,Cajanus acutifolius,1485.435,28.329,20.084,0.167,False
+g15448,8.375,80.425,Sri Lanka,South Asia,1,Cajanus scarabaeoides,1439.610,32.871,25.284,0.166,False
+g17690,10.225,-84.375,Costa Rica,North and Central America,1,Cajanus acutifolius,2727.572,23.524,16.855,0.164,False
+g5663,-13.975,31.025,Zambia,East Africa,4,Cajanus acutifolius,937.568,31.791,21.224,0.164,False
+g3978,-17.375,144.725,Australia,Oceania,2,Cajanus acutifolius; Cajanus reticulatus,939.500,30.060,18.500,0.162,False
+g33188,20.525,78.625,India,South Asia,2,Cajanus scarabaeoides; Cajanus sericeus,1229.922,34.451,23.874,0.162,False
+g23491,13.675,-89.225,El Salvador,North and Central America,2,Cajanus acutifolius,1903.040,30.844,21.902,0.158,False
+g24211,14.025,102.025,Thailand,Southeast Asia,3,Cajanus scarabaeoides,1788.324,32.891,24.167,0.158,False
+g23027,13.425,-88.325,El Salvador,North and Central America,4,Cajanus acutifolius,1803.598,33.159,23.597,0.156,False
+g12091,1.275,99.725,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,2389.388,32.735,24.016,0.153,False
+g37847,24.425,100.825,China,East Asia,1,Cajanus scarabaeoides,1197.627,25.547,15.267,0.153,False
+g15415,8.325,80.525,Sri Lanka,South Asia,2,Cajanus scarabaeoides,1583.640,32.687,25.112,0.147,False
+g27182,16.075,78.875,India,South Asia,2,Cajanus scarabaeoides,1012.374,33.672,24.223,0.147,False
+g30635,19.025,82.725,India,South Asia,1,Cajanus scarabaeoides,1918.449,29.675,19.929,0.144,False
+g15414,8.325,80.475,Sri Lanka,South Asia,2,Cajanus scarabaeoides,1498.914,32.812,25.253,0.144,False
+g40371,26.975,94.225,India,South Asia,1,Cajanus scarabaeoides,2531.623,29.722,21.101,0.144,False
+g25333,14.675,-89.825,Guatemala,North and Central America,1,Cajanus acutifolius,1113.800,28.496,17.734,0.143,False
+g38475,25.025,80.275,India,South Asia,3,Cajanus scarabaeoides,1188.890,33.114,22.104,0.140,False
+g27145,16.025,102.025,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1380.107,31.749,22.554,0.140,False
+g23558,13.725,-88.925,El Salvador,North and Central America,2,Cajanus acutifolius,1838.557,31.688,21.268,0.139,False
+g15447,8.375,80.175,Sri Lanka,South Asia,2,Cajanus scarabaeoides,1408.846,32.483,25.711,0.138,False
+g22401,13.025,108.025,Vietnam,Southeast Asia,1,Cajanus scarabaeoides,1879.665,31.600,23.966,0.138,False
+g3055,-19.825,146.825,Australia,Oceania,1,Cajanus reticulatus,790.913,30.953,20.207,0.137,False
+g3203,-19.425,146.425,Australia,Oceania,2,Cajanus reticulatus; Cajanus scarabaeoides,1193.865,29.552,19.657,0.137,False
+g23476,13.625,79.425,India,South Asia,2,Cajanus albicans,1031.679,34.716,25.756,0.136,False
+g37327,23.875,91.275,India,South Asia,2,Cajanus scarabaeoides,2206.454,31.148,22.169,0.136,False
+g15449,8.375,80.475,Sri Lanka,South Asia,1,Cajanus scarabaeoides,1509.560,32.804,25.193,0.133,False
+g15208,8.075,80.375,Sri Lanka,South Asia,2,Cajanus scarabaeoides,1584.571,32.586,25.150,0.133,False
+g36244,23.025,-105.975,Mexico,North and Central America,4,Cajanus acutifolius,884.515,30.457,19.869,0.131,False
+g3202,-19.425,146.375,Australia,Oceania,1,Cajanus reticulatus,1107.944,29.840,19.755,0.131,False
+g28373,17.025,104.025,Thailand,Southeast Asia,2,Cajanus scarabaeoides,1783.911,31.409,22.468,0.129,False
+g28926,17.525,78.275,India,South Asia,2,Cajanus scarabaeoides,986.421,32.758,22.861,0.127,False
+g24394,14.125,101.875,Thailand,Southeast Asia,1,Cajanus scarabaeoides,2001.640,32.944,24.295,0.127,False
+g11141,-0.475,100.625,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,2725.117,29.783,21.428,0.125,False
+g25648,14.825,103.075,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1485.215,32.736,23.161,0.125,False
+g27165,16.025,120.475,Philippines,Southeast Asia,1,Cajanus scarabaeoides,2539.666,32.758,25.430,0.123,False
+g27265,16.225,-97.275,Mexico,North and Central America,1,Cajanus acutifolius,1406.285,30.249,19.217,0.122,False
+g4150,-17.025,145.425,Australia,Oceania,2,Cajanus reticulatus,1045.511,27.740,18.835,0.121,False
+g13140,5.075,96.725,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,1805.195,32.109,25.178,0.121,False
+g37476,24.025,88.025,India,South Asia,5,Cajanus scarabaeoides; Cajanus sericeus,1473.914,32.414,23.115,0.120,False
+g22019,12.825,77.575,India,South Asia,2,Cajanus albicans,1205.954,28.585,19.654,0.120,False
+g27049,15.925,99.925,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1197.523,33.829,24.051,0.119,False
+g29427,18.025,98.025,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1184.888,30.785,20.713,0.114,False
+g15288,8.175,80.475,Sri Lanka,South Asia,1,Cajanus scarabaeoides,1576.480,32.528,25.041,0.111,False
+g7234,-9.875,123.775,Indonesia,Southeast Asia,1,Cajanus scarabaeoides,1895.413,30.781,22.508,0.110,False
+g36949,23.525,78.525,India,South Asia,1,Cajanus cajanifolius,1361.592,31.424,20.557,0.110,False
+g36823,23.425,85.675,India,South Asia,1,Cajanus scarabaeoides,1563.165,30.920,20.624,0.107,False
+g38471,25.025,78.775,India,South Asia,1,Cajanus scarabaeoides,982.582,32.739,21.562,0.107,False
+g24937,14.425,102.775,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1442.724,32.363,23.038,0.106,False
+g21174,12.325,76.625,India,South Asia,1,Cajanus scarabaeoides,828.886,28.625,19.739,0.105,False
+g25801,14.925,100.925,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1308.995,33.387,24.476,0.103,False
+g27148,16.025,103.025,Thailand,Southeast Asia,2,Cajanus scarabaeoides,1454.080,32.762,23.177,0.103,False
+g3054,-19.825,146.675,Australia,Oceania,1,Cajanus reticulatus,746.591,30.831,20.054,0.101,False
+g35026,21.925,86.725,India,South Asia,1,Cajanus scarabaeoides,1951.044,32.783,23.171,0.101,False
+g36700,23.325,85.325,India,South Asia,2,Cajanus scarabaeoides,1546.299,30.360,20.393,0.100,False
+g24209,14.025,101.025,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1180.576,33.379,24.777,0.099,False
+g43317,30.225,78.775,India,South Asia,2,Cajanus scarabaeoides,1059.908,26.692,16.898,0.097,False
+g23008,13.375,77.675,India,South Asia,2,Cajanus albicans,967.615,28.128,18.896,0.096,False
+g39310,25.875,85.675,India,South Asia,1,Cajanus scarabaeoides,1207.369,31.912,21.723,0.096,False
+g27187,16.075,102.725,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1358.723,32.768,23.039,0.091,False
+g27118,16.025,75.025,India,South Asia,3,Cajanus albicans; Cajanus lineatus,666.771,31.401,21.078,0.091,False
+g27185,16.075,101.075,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1335.477,33.006,23.654,0.089,False
+g32574,20.175,84.425,India,South Asia,1,Cajanus scarabaeoides,1563.264,30.571,21.268,0.089,False
+g35453,22.325,87.325,India,South Asia,1,Cajanus sericeus,1709.746,32.380,23.196,0.087,False
+g15286,8.175,80.375,Sri Lanka,South Asia,2,Cajanus scarabaeoides,1538.995,32.502,25.035,0.087,False
+g36951,23.525,78.675,India,South Asia,1,Cajanus cajanifolius,1308.060,31.428,20.473,0.086,False
+g27134,16.025,79.025,India,South Asia,7,Cajanus albicans; Cajanus cajanifolius; Cajanus scarabaeoides,901.519,32.827,23.419,0.084,False
+g28532,17.175,104.075,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1738.341,31.787,22.784,0.084,False
+g28057,16.825,101.275,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1120.844,32.198,21.809,0.080,False
+g5665,-13.975,32.025,Zambia,East Africa,2,Cajanus acutifolius,1033.050,28.477,18.392,0.075,False
+g27144,16.025,101.025,Thailand,Southeast Asia,2,Cajanus scarabaeoides,1344.796,33.011,23.631,0.073,False
+g27429,16.325,103.325,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1515.290,32.730,23.167,0.072,False
+g39248,25.825,85.675,India,South Asia,1,Cajanus scarabaeoides,1189.935,31.958,21.829,0.072,False
+g25218,14.575,103.075,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1505.251,32.706,23.282,0.072,False
+g33198,20.525,84.425,India,South Asia,3,Cajanus cajanifolius; Cajanus scarabaeoides,1503.980,31.872,22.575,0.071,False
+g15287,8.175,80.425,Sri Lanka,South Asia,1,Cajanus scarabaeoides,1598.831,32.493,25.016,0.071,False
+g32299,20.025,-88.975,Mexico,North and Central America,2,Cajanus acutifolius,1200.726,31.889,21.301,0.069,False
+g25983,15.025,103.075,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1510.564,32.810,23.235,0.069,False
+g25173,14.575,-89.675,Guatemala,North and Central America,1,Cajanus acutifolius,978.874,30.166,19.623,0.068,False
+g23367,13.575,75.725,India,South Asia,2,Cajanus lineatus,1310.343,26.915,18.376,0.067,False
+g38625,25.175,83.325,India,South Asia,2,Cajanus scarabaeoides,1154.865,32.762,22.503,0.067,False
+g25646,14.825,102.025,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1194.072,32.206,22.815,0.064,False
+g32296,20.025,-89.975,Mexico,North and Central America,2,Cajanus acutifolius,1242.079,30.493,19.611,0.063,False
+g30075,18.525,98.825,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1127.923,32.716,21.648,0.060,False
+g34919,21.825,86.325,India,South Asia,1,Cajanus scarabaeoides,1726.875,29.754,20.987,0.059,False
+g34250,21.225,86.125,India,South Asia,2,Cajanus scarabaeoides,1561.253,32.954,23.901,0.059,False
+g30939,19.225,81.925,India,South Asia,1,Cajanus cajanifolius,1673.934,30.779,20.603,0.056,False
+g39249,25.825,85.775,India,South Asia,1,Cajanus scarabaeoides,1270.722,31.942,21.753,0.052,False
+g30870,19.175,97.975,Thailand,Southeast Asia,2,Cajanus scarabaeoides,1255.160,32.738,21.674,0.052,False
+g40648,27.275,80.775,India,South Asia,2,Cajanus scarabaeoides,1064.040,31.614,20.825,0.045,False
+g24199,14.025,75.575,India,South Asia,2,Cajanus scarabaeoides; Cajanus sericeus,975.064,29.535,20.431,0.045,False
+g39250,25.825,85.825,India,South Asia,1,Cajanus scarabaeoides,1287.258,31.931,21.724,0.038,False
+g25971,15.025,99.025,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1593.749,32.051,22.830,0.033,False
+g19736,11.375,76.725,India,South Asia,1,Cajanus albicans,1346.352,22.302,14.481,0.032,False
+g35344,22.225,84.875,India,South Asia,1,Cajanus scarabaeoides,1712.383,32.834,22.512,0.026,False
+g33388,20.675,76.975,India,South Asia,1,Cajanus scarabaeoides,901.429,34.472,23.489,0.025,False
+g36560,23.225,79.875,India,South Asia,2,Cajanus scarabaeoides,1313.327,32.279,21.187,0.025,False
+g25385,14.675,102.625,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1332.886,32.408,22.835,0.025,False
+g30860,19.175,81.925,India,South Asia,1,Cajanus cajanifolius,1678.606,30.901,20.758,0.022,False
+g28676,17.275,104.275,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1908.529,31.767,22.607,0.021,False
+g27554,16.425,103.025,Thailand,Southeast Asia,1,Cajanus scarabaeoides,1415.755,32.720,23.073,0.017,False
+g29459,18.075,82.675,India,South Asia,2,Cajanus albicans,1558.705,29.053,20.424,0.000,False
+g30033,18.525,73.825,India,South Asia,6,Cajanus scarabaeoides; Cajanus sericeus,981.125,29.647,19.265,0.000,False
+g30378,18.825,82.725,India,South Asia,1,Cajanus scarabaeoides,1892.158,29.380,20.089,0.000,False
+g29080,17.675,75.925,India,South Asia,1,Cajanus cajanifolius,867.780,33.872,23.460,0.000,False
+g14714,7.475,80.625,Sri Lanka,South Asia,2,Cajanus scarabaeoides,2093.078,28.398,21.079,0.000,False
+g18733,10.775,76.675,India,South Asia,4,Cajanus lineatus,2234.953,32.459,24.498,0.000,False
+g14612,7.325,80.375,Sri Lanka,South Asia,2,Cajanus scarabaeoides,2457.218,30.964,23.819,0.000,False
+g14555,7.275,80.625,Sri Lanka,South Asia,4,Cajanus albicans,2112.894,27.566,20.638,0.000,False
+g14275,6.975,80.775,Sri Lanka,South Asia,1,Cajanus albicans,2081.424,20.456,13.605,0.000,False
+g29082,17.675,81.975,India,South Asia,5,Cajanus albicans; Cajanus cajanifolius; Cajanus sericeus,1481.425,32.167,23.268,0.000,False
+g18737,10.775,79.125,India,South Asia,1,Cajanus scarabaeoides,1110.590,35.725,27.063,0.000,False
+g33449,20.725,76.975,India,South Asia,1,Cajanus scarabaeoides,896.628,34.512,23.468,0.000,False
+g33917,21.025,75.575,India,South Asia,2,Cajanus scarabaeoides; Cajanus sericeus,828.124,35.056,23.610,0.000,False
+g35190,22.075,78.925,India,South Asia,2,Cajanus scarabaeoides,1235.467,30.695,20.210,0.000,False
+g27387,16.275,121.075,Philippines,Southeast Asia,2,Cajanus scarabaeoides,1711.916,28.244,21.026,0.000,False
+g26933,15.775,121.075,Philippines,Southeast Asia,1,Cajanus sericeus,2184.660,30.912,23.291,0.000,False
+g38367,24.925,79.575,India,South Asia,2,Cajanus scarabaeoides,1148.796,32.537,21.524,0.000,False
+g35174,22.025,96.475,Myanmar,Southeast Asia,2,Cajanus scarabaeoides,1507.084,26.911,16.517,0.000,False
+g39625,26.175,90.625,India,South Asia,1,Cajanus sericeus,2794.850,29.507,21.206,0.000,False
+g39312,25.875,85.775,India,South Asia,1,Cajanus scarabaeoides,1280.129,31.893,21.645,0.000,False
+g39311,25.875,85.725,India,South Asia,1,Cajanus scarabaeoides,1244.882,31.902,21.676,0.000,False
+g39172,25.775,75.375,India,South Asia,2,Cajanus scarabaeoides,823.339,32.900,21.283,0.000,False
+g22272,12.975,77.575,India,South Asia,2,Cajanus scarabaeoides,1241.270,28.467,19.490,0.000,False
+g20164,11.675,78.175,India,South Asia,1,Cajanus albicans,1196.108,33.570,24.668,0.000,False
+g19156,11.025,76.975,India,South Asia,2,Cajanus scarabaeoides,789.404,31.013,22.727,0.000,False
+g19735,11.375,76.675,India,South Asia,1,Cajanus albicans,1356.056,22.346,14.517,0.000,False
+g18800,10.825,78.675,India,South Asia,2,Cajanus scarabaeoides,965.358,35.671,26.328,0.000,False
+g43289,30.175,78.775,India,South Asia,2,Cajanus scarabaeoides,1224.413,24.188,14.309,0.000,False
+g43514,30.375,79.325,India,South Asia,4,Cajanus scarabaeoides,1663.884,24.027,13.589,0.000,False
+g45464,32.525,75.975,India,South Asia,2,Cajanus scarabaeoides,3095.592,22.139,10.920,0.000,False

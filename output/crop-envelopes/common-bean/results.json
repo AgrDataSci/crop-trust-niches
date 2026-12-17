@@ -1,0 +1,440 @@
+{
+ "crop": {
+  "slug": "common-bean",
+  "name": "Common bean",
+  "species": "Phaseolus vulgaris",
+  "wild_level": "primary",
+  "has_production": true
+ },
+ "pca": {
+  "variance_share": [
+   0.702,
+   0.262,
+   0.036
+  ],
+  "standardised_with": {
+   "log_rain": {
+    "mean": 3.03,
+    "sd": 0.234
+   },
+   "tmax_c": {
+    "mean": 27.935,
+    "sd": 3.325
+   },
+   "tmin_c": {
+    "mean": 17.0,
+    "sd": 4.215
+   }
+  }
+ },
+ "counts": {
+  "landrace records in file": 19834,
+  "landrace coordinates with 10 or more accessions": 429,
+  "landrace records on those coordinates, dropped": 11077,
+  "landrace records kept": 8757,
+  "wild relative records in file": 10204,
+  "wild relative records outside the primary genepool, left out": 10111,
+  "wild relative records kept (primary genepool, with coordinates)": 52,
+  "production pixels (MapSPAM 2010, 500 ha or more, all systems)": 2000,
+  "cells with landrace": 2857,
+  "cells with wild": 28,
+  "cells with production": 2000,
+  "cells of the crop": 4849,
+  "cells usable": 4792,
+  "cells dropped as water-like": 56,
+  "cells without all climate values": 1,
+  "landrace cells usable": 2834,
+  "wild cells usable": 28,
+  "production cells usable": 1966,
+  "landrace accessions in usable cells": 8704,
+  "wild accessions in usable cells": 52,
+  "landrace cells under 250 mm per year": 17
+ },
+ "landrace_countries": {
+  "Mexico": 1655,
+  "Honduras": 204,
+  "Brazil": 169,
+  "Colombia": 166,
+  "Guatemala": 142,
+  "Peru": 117
+ },
+ "wild_taxa": {
+  "Phaseolus vulgaris var. aborigineus": 52
+ },
+ "envelope": {
+  "landrace": {
+   "rain_mm_year": {
+    "min": 50.58,
+    "p05": 464.67,
+    "median": 1089.66,
+    "p95": 2569.3,
+    "max": 5378.79
+   },
+   "tmax_c": {
+    "min": 16.31,
+    "p05": 21.98,
+    "median": 28.08,
+    "p95": 32.93,
+    "max": 35.66
+   },
+   "tmin_c": {
+    "min": 4.93,
+    "p05": 11.01,
+    "median": 16.36,
+    "p95": 24.42,
+    "max": 29.09
+   },
+   "season_rain_mm": {
+    "min": 37.31,
+    "p05": 299.47,
+    "median": 716.49,
+    "p95": 1452.83,
+    "max": 2556.08
+   },
+   "season_rain_share_pct": {
+    "min": 37.18,
+    "p05": 44.44,
+    "median": 66.11,
+    "p95": 80.35,
+    "max": 94.52
+   }
+  },
+  "wild": {
+   "rain_mm_year": {
+    "min": 420.76,
+    "p05": 573.65,
+    "median": 1002.81,
+    "p95": 1278.84,
+    "max": 1444.63
+   },
+   "tmax_c": {
+    "min": 20.64,
+    "p05": 23.71,
+    "median": 26.79,
+    "p95": 28.59,
+    "max": 30.56
+   },
+   "tmin_c": {
+    "min": 1.66,
+    "p05": 11.39,
+    "median": 14.4,
+    "p95": 17.03,
+    "max": 17.8
+   },
+   "season_rain_mm": {
+    "min": 338.93,
+    "p05": 387.45,
+    "median": 746.61,
+    "p95": 998.88,
+    "max": 1122.41
+   },
+   "season_rain_share_pct": {
+    "min": 55.51,
+    "p05": 63.16,
+    "median": 77.21,
+    "p95": 79.49,
+    "max": 80.55
+   }
+  },
+  "production": {
+   "rain_mm_year": {
+    "min": 2.15,
+    "p05": 382.13,
+    "median": 1018.08,
+    "p95": 2341.21,
+    "max": 5577.82
+   },
+   "tmax_c": {
+    "min": 11.79,
+    "p05": 24.04,
+    "median": 32.03,
+    "p95": 34.46,
+    "max": 36.1
+   },
+   "tmin_c": {
+    "min": 1.23,
+    "p05": 13.25,
+    "median": 21.25,
+    "p95": 24.49,
+    "max": 29.44
+   },
+   "season_rain_mm": {
+    "min": 1.74,
+    "p05": 308.78,
+    "median": 695.42,
+    "p95": 1685.99,
+    "max": 3060.21
+   },
+   "season_rain_share_pct": {
+    "min": 35.49,
+    "p05": 43.62,
+    "median": 72.15,
+    "p95": 92.35,
+    "max": 98.36
+   }
+  }
+ },
+ "threshold": 0.243,
+ "gaps": {
+  "production_cells": 1966,
+  "gap_cells": 426,
+  "gap_share_pct": 21.7,
+  "gap_share_ci95_pct": [
+   19.8,
+   23.5
+  ],
+  "sensitivity": {
+   "p90": 31.9,
+   "p95": 21.7,
+   "p99": 12.4
+  },
+  "gap_cells_with_wild": 424,
+  "gaps_closed_by_wild": 2,
+  "outside_range_cells": 21,
+  "median_distance": 0.142,
+  "share_within_half_threshold_pct": 41.8,
+  "drivers": {
+   "higher night temperature": 138,
+   "lower rainfall": 114,
+   "higher day temperature": 85,
+   "lower day temperature": 41,
+   "lower night temperature": 30,
+   "higher rainfall": 18
+  },
+  "gap_countries": {
+   "India": 300,
+   "North Korea": 32,
+   "Brazil": 21,
+   "Togo": 11,
+   "Mexico": 10,
+   "Mozambique": 10
+  },
+  "gap_country_shares": {
+   "India": [
+    300,
+    751
+   ],
+   "North Korea": [
+    32,
+    40
+   ],
+   "Brazil": [
+    21,
+    228
+   ],
+   "Togo": [
+    11,
+    16
+   ],
+   "Mozambique": [
+    10,
+    54
+   ],
+   "Mexico": [
+    10,
+    79
+   ]
+  },
+  "by_region": {
+   "South Asia": {
+    "production_cells": 778,
+    "gaps": 302,
+    "gap_share_pct": 38.8
+   },
+   "East Africa": {
+    "production_cells": 347,
+    "gaps": 22,
+    "gap_share_pct": 6.3
+   },
+   "South America": {
+    "production_cells": 254,
+    "gaps": 24,
+    "gap_share_pct": 9.4
+   },
+   "Southeast Asia": {
+    "production_cells": 240,
+    "gaps": 5,
+    "gap_share_pct": 2.1
+   },
+   "North and Central America": {
+    "production_cells": 148,
+    "gaps": 12,
+    "gap_share_pct": 8.1
+   },
+   "Central Africa": {
+    "production_cells": 109,
+    "gaps": 4,
+    "gap_share_pct": 3.7
+   },
+   "East Asia": {
+    "production_cells": 44,
+    "gaps": 32,
+    "gap_share_pct": 72.7
+   },
+   "West Africa": {
+    "production_cells": 38,
+    "gaps": 17,
+    "gap_share_pct": 44.7
+   },
+   "Central Asia": {
+    "production_cells": 5,
+    "gaps": 5,
+    "gap_share_pct": 100.0
+   },
+   "North Africa": {
+    "production_cells": 3,
+    "gaps": 3,
+    "gap_share_pct": 100.0
+   }
+  },
+  "gap_climate": {
+   "rain_mm_year": [
+    2.151,
+    489.802,
+    5577.82
+   ],
+   "tmax_c": [
+    11.791,
+    33.319,
+    35.969
+   ],
+   "tmin_c": [
+    1.225,
+    21.297,
+    27.117
+   ]
+  },
+  "season": {
+   "months": 4,
+   "threshold": 0.232,
+   "gap_share_pct": 26.4
+  },
+  "local": {
+   "median_km_to_matching_accession": 12742.193,
+   "share_matching_within_100km_pct": 6.7,
+   "share_matching_within_500km_pct": 10.1,
+   "share_matching_only_beyond_500km_pct": 68.3,
+   "far_match_countries": {
+    "India": 451,
+    "Myanmar": 216,
+    "Brazil": 142,
+    "Kenya": 89,
+    "Tanzania": 67,
+    "Uganda": 61
+   }
+  }
+ },
+ "production_countries": {
+  "India": 751,
+  "Brazil": 228,
+  "Myanmar": 219,
+  "Kenya": 93,
+  "Mexico": 79,
+  "Tanzania": 69,
+  "Uganda": 61,
+  "Mozambique": 54
+ },
+ "collection_beyond_production": {
+  "threshold": 0.207,
+  "landrace_cells": 1094,
+  "share_pct": 38.6,
+  "accessions": 3461,
+  "colder_nights_than_any_production_cell": 0,
+  "wetter_than_any_production_cell": 0,
+  "drier_than_any_production_cell": 0,
+  "hotter_days_than_any_production_cell": 0
+ },
+ "wild": {
+  "cells": 28,
+  "cells_beyond_landrace_envelope": 2,
+  "share_beyond_pct": 7.1,
+  "beyond_countries": {
+   "Argentina": 2
+  },
+  "range": {
+   "rain_mm_year": [
+    420.758,
+    1444.633
+   ],
+   "tmax_c": [
+    20.644,
+    30.559
+   ],
+   "tmin_c": [
+    1.662,
+    17.798
+   ]
+  }
+ },
+ "landrace_range": {
+  "rain_mm_year": [
+   50.584,
+   5378.794
+  ],
+  "tmax_c": [
+   16.314,
+   35.664
+  ],
+  "tmin_c": [
+   4.929,
+   29.095
+  ]
+ },
+ "isolated": {
+  "accessions": 63,
+  "countries": {
+   "Mexico": 22,
+   "Colombia": 16,
+   "Costa Rica": 5,
+   "Ecuador": 3,
+   "Argentina": 3,
+   "Chile": 3
+  }
+ },
+ "shortlist": {
+  "n": 50,
+  "roles": {
+   "edge of the envelope": 23,
+   "inside the envelope": 16,
+   "faces a gap": 10,
+   "centre of the envelope": 1
+  },
+  "regions": {
+   "North and Central America": 35,
+   "South America": 15
+  },
+  "countries": 10,
+  "sources": {
+   "CIAT": 29,
+   "GBIF": 10,
+   "WIEWS": 8,
+   "USDA": 3
+  },
+  "range": {
+   "rain_mm_year": [
+    284.392,
+    4240.912
+   ],
+   "tmax_c": [
+    16.849,
+    34.513
+   ],
+   "tmin_c": [
+    7.015,
+    28.975
+   ]
+  },
+  "max_distance_to_a_selected_cell": 0.862
+ },
+ "settings": {
+  "arid_mm_per_year": 250,
+  "gap_quantile": 0.95,
+  "seed": 20261217,
+  "variables": [
+   "log_rain",
+   "tmax_c",
+   "tmin_c"
+  ],
+  "season_months": 4
+ }
+}

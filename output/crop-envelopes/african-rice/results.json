@@ -1,0 +1,242 @@
+{
+ "crop": {
+  "slug": "african-rice",
+  "name": "African rice",
+  "species": "Oryza glaberrima",
+  "wild_level": "primary",
+  "has_production": true
+ },
+ "pca": {
+  "variance_share": [
+   0.59,
+   0.354,
+   0.056
+  ],
+  "standardised_with": {
+   "log_rain": {
+    "mean": 3.074,
+    "sd": 0.262
+   },
+   "tmax_c": {
+    "mean": 34.037,
+    "sd": 1.948
+   },
+   "tmin_c": {
+    "mean": 23.531,
+    "sd": 1.596
+   }
+  }
+ },
+ "counts": {
+  "landrace records in file": 3144,
+  "landrace coordinates with 10 or more accessions": 47,
+  "landrace records on those coordinates, dropped": 1836,
+  "landrace records kept": 1308,
+  "wild relative records in file": 28271,
+  "wild relative records outside the primary genepool, left out": 2248,
+  "records of cultivated taxa in the wild relative file, left out": 15524,
+  "wild relative records kept (primary genepool, with coordinates)": 7573,
+  "production pixels (MapSPAM 2010, 500 ha or more, all systems)": 0,
+  "cells with landrace": 431,
+  "cells with wild": 2211,
+  "cells with production": 0,
+  "cells of the crop": 2608,
+  "cells usable": 2551,
+  "cells dropped as water-like": 57,
+  "cells without all climate values": 0,
+  "landrace cells usable": 426,
+  "wild cells usable": 2159,
+  "production cells usable": 0,
+  "landrace accessions in usable cells": 1296,
+  "wild accessions in usable cells": 7450,
+  "landrace cells under 250 mm per year": 11
+ },
+ "landrace_countries": {
+  "Nigeria": 71,
+  "Guinea": 69,
+  "Mali": 54,
+  "Burkina Faso": 48,
+  "Ghana": 28,
+  "Senegal": 24
+ },
+ "wild_taxa": {
+  "Oryza nivara": 3084,
+  "Oryza rufipogon": 2662,
+  "Oryza longistaminata": 793,
+  "Oryza barthii": 725,
+  "Oryza meridionalis": 103,
+  "Oryza glumipatula": 83
+ },
+ "envelope": {
+  "landrace": {
+   "rain_mm_year": {
+    "min": 42.64,
+    "p05": 476.29,
+    "median": 1213.37,
+    "p95": 2956.92,
+    "max": 3938.02
+   },
+   "tmax_c": {
+    "min": 24.2,
+    "p05": 31.16,
+    "median": 34.04,
+    "p95": 36.7,
+    "max": 38.63
+   },
+   "tmin_c": {
+    "min": 15.28,
+    "p05": 20.53,
+    "median": 23.7,
+    "p95": 25.51,
+    "max": 27.43
+   },
+   "season_rain_mm": {
+    "min": 31.47,
+    "p05": 438.71,
+    "median": 911.75,
+    "p95": 1771.77,
+    "max": 2998.69
+   },
+   "season_rain_share_pct": {
+    "min": 38.77,
+    "p05": 52.16,
+    "median": 78.24,
+    "p95": 93.72,
+    "max": 99.48
+   }
+  },
+  "wild": {
+   "rain_mm_year": {
+    "min": 5.9,
+    "p05": 497.07,
+    "median": 1477.84,
+    "p95": 3006.59,
+    "max": 5702.51
+   },
+   "tmax_c": {
+    "min": 12.94,
+    "p05": 29.51,
+    "median": 32.58,
+    "p95": 36.72,
+    "max": 38.75
+   },
+   "tmin_c": {
+    "min": 2.13,
+    "p05": 19.0,
+    "median": 23.46,
+    "p95": 25.83,
+    "max": 28.24
+   },
+   "season_rain_mm": {
+    "min": 4.92,
+    "p05": 440.57,
+    "median": 1016.67,
+    "p95": 1850.55,
+    "max": 4416.66
+   },
+   "season_rain_share_pct": {
+    "min": 37.34,
+    "p05": 51.37,
+    "median": 72.04,
+    "p95": 93.05,
+    "max": 97.78
+   }
+  }
+ },
+ "threshold": 0.509,
+ "wild": {
+  "cells": 2159,
+  "cells_beyond_landrace_envelope": 373,
+  "share_beyond_pct": 17.3,
+  "beyond_countries": {
+   "Vietnam": 43,
+   "Zambia": 37,
+   "India": 31,
+   "Indonesia": 25,
+   "Tanzania": 22,
+   "Namibia": 19
+  },
+  "range": {
+   "rain_mm_year": [
+    5.901,
+    5702.511
+   ],
+   "tmax_c": [
+    12.94,
+    38.748
+   ],
+   "tmin_c": [
+    2.128,
+    28.244
+   ]
+  }
+ },
+ "landrace_range": {
+  "rain_mm_year": [
+   42.644,
+   3938.024
+  ],
+  "tmax_c": [
+   24.199,
+   38.633
+  ],
+  "tmin_c": [
+   15.276,
+   27.425
+  ]
+ },
+ "isolated": {
+  "accessions": 4,
+  "countries": {
+   "Nigeria": 2,
+   "Mali": 1,
+   "Congo": 1
+  }
+ },
+ "shortlist": {
+  "n": 50,
+  "roles": {
+   "inside the envelope": 27,
+   "edge of the envelope": 22,
+   "centre of the envelope": 1
+  },
+  "regions": {
+   "West Africa": 41,
+   "East Africa": 5,
+   "Central Africa": 3,
+   "Southern Africa": 1
+  },
+  "countries": 20,
+  "sources": {
+   "africe": 33,
+   "genesys": 11,
+   "gbif": 6
+  },
+  "range": {
+   "rain_mm_year": [
+    417.619,
+    3938.024
+   ],
+   "tmax_c": [
+    24.199,
+    38.633
+   ],
+   "tmin_c": [
+    15.276,
+    27.425
+   ]
+  },
+  "max_distance_to_a_selected_cell": 0.584
+ },
+ "settings": {
+  "arid_mm_per_year": 250,
+  "gap_quantile": 0.95,
+  "seed": 20261217,
+  "variables": [
+   "log_rain",
+   "tmax_c",
+   "tmin_c"
+  ],
+  "season_months": 4
+ }
+}

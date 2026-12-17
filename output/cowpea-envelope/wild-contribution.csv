@@ -1,0 +1,665 @@
+id,lat,lon,country,region,n_wild,taxa,rain_mm_year,tmax_c,tmin_c,d_landrace,beyond_landraces
+c4053,18.425,21.925,Chad,Central Africa,1,Vigna unguiculata subsp. dekindtiana,15.251,36.509,22.090,1.756,True
+c4113,23.175,15.125,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,2.250,33.126,20.398,0.829,True
+c4142,24.625,17.275,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,1.557,33.420,19.659,0.792,True
+c4145,24.775,17.325,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,1.621,33.413,19.660,0.791,True
+c730,-14.275,12.375,Angola,Central Africa,1,Vigna unguiculata subsp. alba,113.445,27.174,20.496,0.764,True
+c4135,24.375,17.375,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,1.625,33.241,19.463,0.740,True
+c4111,23.125,15.225,Libya,North Africa,2,Vigna unguiculata subsp. dekindtiana,2.121,32.746,20.165,0.739,True
+c95,-24.325,18.275,Namibia,Southern Africa,4,Vigna unguiculata subsp. dekindtiana,200.731,30.407,14.866,0.722,True
+c4131,24.275,17.475,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,1.727,33.178,19.376,0.721,True
+c4130,24.225,17.275,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,1.839,33.018,19.234,0.679,True
+c4396,35.325,66.375,Afghanistan,Asia,2,Vigna unguiculata subsp. unguiculata var. spontanea,356.670,14.923,3.738,0.668,True
+c139,-23.425,20.025,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,255.571,29.456,14.528,0.659,True
+c4314,32.775,13.475,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,329.502,26.567,18.275,0.645,True
+c4304,32.525,13.525,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,282.744,27.124,17.527,0.598,True
+c4357,33.775,9.825,Tunisia,North Africa,1,Vigna unguiculata subsp. dekindtiana,267.895,28.080,18.242,0.598,True
+c158,-23.075,15.175,Namibia,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,28.631,29.530,15.233,0.593,True
+c4123,23.625,16.675,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,2.088,32.678,18.870,0.585,True
+c4346,33.375,9.675,Tunisia,North Africa,1,Vigna unguiculata subsp. dekindtiana,152.514,28.540,17.965,0.558,True
+c14,-28.025,32.375,South Africa,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,837.548,27.633,22.499,0.555,True
+c149,-23.175,20.225,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,227.051,29.363,14.734,0.544,True
+c4196,28.075,12.525,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,27.494,31.206,16.985,0.540,True
+c4165,25.775,17.775,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,1.366,32.343,18.933,0.529,True
+c54,-25.275,23.275,South Africa,Southern Africa,3,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. stenophylla; Vigna unguiculata subsp. unguiculata var. spontanea,366.063,30.975,14.892,0.508,True
+c4339,33.275,9.675,Tunisia,North Africa,1,Vigna unguiculata subsp. dekindtiana,136.057,28.552,17.927,0.507,True
+c150,-23.175,20.875,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,298.313,29.428,14.759,0.506,True
+c55,-25.275,23.325,Botswana,Southern Africa,4,Vigna unguiculata subsp. dekindtiana,370.448,30.966,14.817,0.506,True
+c4365,34.175,70.975,Afghanistan,Asia,1,Vigna unguiculata subsp. unguiculata var. spontanea,366.500,26.988,17.249,0.502,True
+c57,-25.225,23.325,Botswana,Southern Africa,4,Vigna unguiculata subsp. dekindtiana,370.170,30.918,14.828,0.501,True
+c4117,23.275,16.075,Chad,Central Africa,1,Vigna unguiculata subsp. dekindtiana,2.423,32.417,18.176,0.495,True
+c4363,33.975,9.925,Tunisia,North Africa,2,Vigna unguiculata subsp. dekindtiana,190.911,27.916,19.320,0.486,True
+c48,-25.475,17.075,Namibia,Southern Africa,34,Vigna unguiculata subsp. dekindtiana,143.756,27.564,13.062,0.482,True
+c9,-28.775,22.775,South Africa,Southern Africa,2,Vigna unguiculata subsp. tenuis; Vigna unguiculata subsp. unguiculata var. spontanea,310.731,28.698,12.851,0.474,True
+c38,-25.775,22.325,Botswana,Southern Africa,4,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. stenophylla,315.156,31.005,15.517,0.463,True
+c6,-29.675,31.125,South Africa,Southern Africa,1,Vigna unguiculata subsp. tenuis,953.322,26.775,21.369,0.461,True
+c64,-24.975,44.075,Madagascar,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,333.393,30.291,23.653,0.429,True
+c192,-22.025,20.325,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,350.695,29.165,14.835,0.418,True
+c193,-22.025,20.975,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,360.418,29.862,14.924,0.416,True
+c167,-22.725,21.875,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,374.920,30.287,15.058,0.414,True
+c61,-24.975,22.025,Botswana,Southern Africa,7,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. stenophylla,329.655,30.761,15.685,0.381,True
+c4179,26.625,14.975,Libya,North Africa,2,Vigna unguiculata subsp. dekindtiana,2.481,31.744,18.459,0.378,True
+c4038,17.025,-3.975,Mali,West Africa,2,Vigna unguiculata subsp. dekindtiana,163.301,36.191,22.612,0.376,True
+c59,-25.175,28.375,South Africa,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,592.812,28.154,14.628,0.376,True
+c5,-30.075,30.875,South Africa,Southern Africa,1,Vigna unguiculata subsp. tenuis,969.956,26.451,20.448,0.369,True
+c4180,26.725,14.975,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,2.591,31.664,18.411,0.359,True
+c243,-20.275,22.525,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,360.767,31.920,17.392,0.359,True
+c244,-20.275,22.575,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,360.048,31.884,17.373,0.356,True
+c159,-23.075,22.125,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,387.849,30.047,15.197,0.346,True
+c226,-20.975,29.075,Zimbabwe,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,571.780,28.661,15.544,0.343,True
+c111,-24.075,23.425,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,450.022,30.405,14.920,0.339,True
+c263,-19.975,23.675,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,382.844,32.005,17.917,0.336,True
+c1036,-10.575,34.125,Malawi,East Africa,2,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,1816.056,28.842,23.477,0.335,True
+c8,-28.975,31.775,South Africa,Southern Africa,1,Vigna unguiculata subsp. tenuis,1076.499,27.588,21.835,0.332,True
+c191,-22.125,20.575,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,343.878,29.500,15.283,0.325,True
+c264,-19.975,23.775,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,387.809,31.995,17.900,0.323,True
+c257,-20.075,23.375,Botswana,Southern Africa,3,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,380.053,31.912,17.849,0.322,True
+c4838,54.025,17.525,Poland,Europe,1,Vigna unguiculata subsp. dekindtiana,686.391,16.625,9.464,0.319,True
+c250,-20.175,24.575,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,415.709,32.021,18.037,0.315,True
+c262,-19.975,23.425,Botswana,Southern Africa,5,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. stenophylla; Vigna unguiculata subsp. unguiculata var. spontanea,389.513,31.966,17.878,0.313,True
+c285,-19.525,23.875,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,432.720,32.099,17.999,0.307,True
+c4004,16.025,8.025,Niger,West Africa,3,Vigna unguiculata subsp. dekindtiana,169.877,36.020,21.993,0.304,True
+c1169,-7.925,13.875,Angola,Central Africa,1,Vigna unguiculata subsp. alba,754.907,29.286,21.907,0.303,True
+c258,-20.025,23.325,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,391.925,31.943,17.853,0.303,True
+c265,-19.975,25.325,Botswana,Southern Africa,3,Vigna unguiculata subsp. dekindtiana,438.453,32.009,18.203,0.303,True
+c4839,54.025,18.325,Poland,Europe,1,Vigna unguiculata subsp. dekindtiana,574.072,16.748,9.389,0.302,True
+c252,-20.175,25.225,Botswana,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,399.526,31.960,18.501,0.301,True
+c321,-18.675,22.125,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,420.450,31.834,18.513,0.300,True
+c251,-20.175,25.075,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,457.414,31.964,18.404,0.299,True
+c3952,15.075,9.175,Niger,West Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,217.753,35.767,21.506,0.294,True
+c248,-20.175,23.175,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,382.602,31.822,17.745,0.294,True
+c249,-20.175,23.225,Botswana,Southern Africa,8,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,383.981,31.821,17.768,0.292,True
+c288,-19.475,22.525,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,429.206,32.040,17.805,0.291,True
+c195,-21.975,24.025,Botswana,Southern Africa,5,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. stenophylla,369.551,31.458,16.663,0.290,True
+c175,-22.425,22.125,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,403.442,30.789,15.664,0.290,True
+c289,-19.475,28.275,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,661.995,29.701,16.058,0.287,True
+c270,-19.875,32.725,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,1478.534,22.783,12.620,0.286,True
+c290,-19.425,22.525,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,431.015,32.031,17.776,0.283,True
+c930,-12.025,33.825,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,2006.395,24.422,16.956,0.281,True
+c259,-20.025,24.775,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,444.851,32.065,18.011,0.280,True
+c287,-19.475,22.275,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,422.431,31.950,17.754,0.278,True
+c1,-31.175,28.575,South Africa,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1202.934,24.169,10.992,0.277,True
+c298,-19.225,23.425,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,470.827,32.036,18.174,0.273,True
+c245,-20.275,23.075,Botswana,Southern Africa,5,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,385.445,31.765,17.650,0.271,True
+c81,-24.675,24.275,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,477.791,29.983,15.030,0.269,True
+c116,-23.975,29.025,South Africa,Southern Africa,49,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. stenophylla; Vigna unguiculata subsp. tenuis,527.272,25.992,12.784,0.267,True
+c305,-19.025,22.325,Botswana,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,423.594,31.873,17.769,0.265,True
+c318,-18.825,22.425,Botswana,Southern Africa,4,Vigna unguiculata subsp. dekindtiana,458.669,31.868,18.654,0.265,True
+c4837,52.025,17.625,Poland,Europe,1,Vigna unguiculata subsp. dekindtiana,557.639,17.791,9.462,0.263,True
+c4186,27.275,15.175,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,4.340,31.298,17.935,0.263,True
+c297,-19.225,22.275,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,420.673,31.912,17.642,0.262,True
+c232,-20.475,26.475,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,462.450,31.812,18.313,0.261,True
+c327,-18.475,21.925,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,454.425,31.660,18.594,0.260,True
+c240,-20.325,23.075,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,387.464,31.725,17.619,0.258,True
+c680,-14.675,15.025,Angola,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,876.263,29.428,15.981,0.258,True
+c1483,-3.175,39.725,Kenya,East Africa,1,Vigna unguiculata subsp. pubescens,877.594,34.280,26.441,0.255,True
+c303,-19.075,22.175,Botswana,Southern Africa,3,Vigna unguiculata subsp. dekindtiana,430.934,31.869,17.709,0.255,True
+c304,-19.075,22.425,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,434.450,31.896,17.702,0.250,True
+c184,-22.325,22.125,Botswana,Southern Africa,2,Vigna unguiculata subsp. stenophylla,402.225,30.779,15.900,0.248,True
+c368,-17.725,31.125,Zimbabwe,East Africa,1,Vigna unguiculata subsp. tenuis,937.413,26.374,14.593,0.245,True
+c292,-19.375,30.075,Zimbabwe,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,834.260,27.081,14.530,0.244,True
+c330,-18.425,21.925,Botswana,Southern Africa,4,Vigna unguiculata subsp. dekindtiana,463.372,31.660,18.660,0.240,True
+c176,-22.425,31.325,Mozambique,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,474.976,32.613,21.147,0.239,True
+c332,-18.375,21.875,Botswana,Southern Africa,3,Vigna unguiculata subsp. dekindtiana,477.507,31.631,18.578,0.238,True
+c335,-18.325,21.825,Botswana,Southern Africa,3,Vigna unguiculata subsp. dekindtiana,494.099,31.590,18.473,0.237,True
+c282,-19.625,32.125,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,584.609,29.651,17.680,0.234,True
+c320,-18.825,29.625,Zimbabwe,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,741.497,29.155,16.326,0.232,True
+c291,-19.425,32.525,Zimbabwe,East Africa,1,Vigna unguiculata subsp. stenophylla,585.856,29.669,18.138,0.232,True
+c313,-18.975,22.675,Botswana,Southern Africa,4,Vigna unguiculata subsp. dekindtiana,474.482,31.891,18.026,0.231,True
+c278,-19.675,26.025,Botswana,Southern Africa,7,Vigna unguiculata subsp. dekindtiana,504.644,31.772,18.178,0.228,True
+c235,-20.375,22.625,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,400.306,31.757,17.248,0.228,True
+c4381,34.975,70.875,Afghanistan,Asia,1,Vigna unguiculata subsp. tenuis,371.105,22.659,10.739,0.227,True
+c296,-19.225,22.175,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,443.074,31.896,17.616,0.227,True
+c266,-19.975,28.375,Zimbabwe,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,660.698,28.517,14.840,0.226,True
+c312,-18.975,22.425,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,446.949,31.846,17.838,0.226,True
+c1032,-10.625,33.825,Malawi,East Africa,1,Vigna unguiculata subsp. pawekiae,1491.340,23.438,13.697,0.226,True
+c230,-20.475,22.525,Botswana,Southern Africa,7,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,407.232,31.771,17.183,0.224,True
+c41,-25.775,29.125,South Africa,Southern Africa,1,Vigna unguiculata subsp. tenuis,713.137,25.511,12.484,0.223,True
+c233,-20.425,22.575,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,409.018,31.760,17.216,0.221,True
+c25,-26.625,31.425,eSwatini,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,539.078,29.164,18.022,0.220,True
+c1360,-4.475,11.775,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1518.904,29.880,24.763,0.220,True
+c300,-19.175,22.775,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,474.632,31.926,17.814,0.216,True
+c188,-22.225,26.575,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,520.027,28.949,15.207,0.215,True
+c225,-20.975,28.975,Zimbabwe,East Africa,1,Vigna unguiculata subsp. pawekiae,539.739,29.051,15.829,0.214,True
+c1534,-2.525,32.875,Tanzania,East Africa,3,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,1522.401,29.732,24.617,0.213,True
+c322,-18.675,22.825,Botswana,Southern Africa,3,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,514.834,31.893,18.969,0.212,True
+c237,-20.375,22.875,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,401.530,31.672,17.373,0.212,True
+c236,-20.375,22.675,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,410.499,31.719,17.234,0.211,True
+c295,-19.225,22.125,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,450.684,31.890,17.598,0.211,True
+c4836,50.025,18.425,Poland,Europe,1,Vigna unguiculata subsp. dekindtiana,736.592,16.079,7.785,0.210,True
+c964,-11.425,34.025,Malawi,East Africa,1,Vigna unguiculata subsp. pawekiae,1096.754,26.453,18.563,0.210,True
+c301,-19.175,26.525,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,569.528,31.150,17.306,0.209,True
+c281,-19.625,26.125,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,510.750,31.727,18.446,0.209,True
+c336,-18.325,21.925,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,501.098,31.596,18.729,0.209,True
+c279,-19.675,30.875,Zimbabwe,East Africa,1,Vigna unguiculata subsp. tenuis,800.869,26.821,14.858,0.209,True
+c13,-28.425,32.225,South Africa,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,969.067,27.187,19.708,0.209,True
+c30,-26.325,31.125,eSwatini,Southern Africa,6,Vigna unguiculata subsp. stenophylla,1456.854,24.820,13.701,0.207,True
+c1356,-4.525,11.825,Congo,Central Africa,2,Vigna unguiculata subsp. alba; Vigna unguiculata subsp. dekindtiana,1535.819,29.749,24.588,0.206,True
+c53,-25.325,30.175,South Africa,Southern Africa,1,Vigna unguiculata subsp. tenuis,906.369,21.784,9.233,0.205,True
+c267,-19.975,30.025,Zimbabwe,East Africa,19,Vigna unguiculata subsp. alba; Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. pawekiae; Vigna unguiculata subsp. tenuis,732.072,29.010,16.280,0.204,True
+c234,-20.425,26.325,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,445.875,32.066,21.166,0.203,True
+c231,-20.475,22.725,Botswana,Southern Africa,2,Vigna unguiculata subsp. unguiculata var. spontanea,418.089,31.670,17.214,0.200,True
+c339,-18.225,24.325,Botswana,Southern Africa,3,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,503.121,32.117,19.249,0.200,True
+c1188,-7.125,37.675,Tanzania,East Africa,2,Vigna unguiculata subsp. unguiculata var. spontanea,2343.534,27.691,19.337,0.197,True
+c3570,13.425,-16.625,Gambia,West Africa,1,Vigna unguiculata subsp. dekindtiana,1041.896,33.797,28.232,0.195,True
+c306,-19.025,32.225,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,854.045,27.338,15.315,0.195,True
+c177,-22.375,23.175,Botswana,Southern Africa,2,Vigna unguiculata subsp. stenophylla,393.831,31.094,16.539,0.194,True
+c414,-17.175,30.525,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,878.305,28.457,16.642,0.193,True
+c268,-19.925,32.125,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,572.035,30.125,18.002,0.192,True
+c254,-20.175,26.175,Botswana,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,399.526,32.058,20.940,0.187,True
+c196,-21.975,26.025,Botswana,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,463.700,30.037,15.724,0.184,False
+c229,-20.525,22.775,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,417.322,31.590,17.200,0.184,False
+c72,-24.775,25.575,Botswana,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,443.437,29.221,15.326,0.183,False
+c1726,0.925,14.775,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1837.620,29.979,21.570,0.182,False
+c1724,0.875,14.775,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1837.338,29.970,21.569,0.181,False
+c372,-17.625,31.075,Zimbabwe,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,852.300,26.975,15.187,0.181,False
+c334,-18.325,21.075,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,534.820,31.079,17.257,0.180,False
+c905,-12.475,18.525,Angola,Central Africa,4,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. tenuis,1256.032,28.591,16.380,0.178,False
+c337,-18.325,22.025,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,508.790,31.668,18.999,0.178,False
+c87,-24.525,30.425,South Africa,Southern Africa,1,Vigna unguiculata subsp. stenophylla,688.275,27.567,15.695,0.175,False
+c371,-17.625,24.175,Namibia,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,555.864,32.092,19.590,0.174,False
+c1620,-0.975,15.025,Congo,Central Africa,10,Vigna unguiculata subsp. alba; Vigna unguiculata subsp. dekindtiana,1848.904,29.928,21.524,0.173,False
+c26,-26.575,31.125,eSwatini,Southern Africa,4,Vigna unguiculata subsp. dekindtiana,1031.546,26.162,14.891,0.172,False
+c255,-20.175,32.625,Zimbabwe,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1132.142,25.432,14.823,0.171,False
+c86,-24.525,25.925,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,487.248,30.453,16.569,0.171,False
+c71,-24.825,26.725,South Africa,Southern Africa,1,Vigna unguiculata subsp. tenuis,571.043,29.776,16.476,0.170,False
+c33,-26.175,31.075,eSwatini,Southern Africa,15,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. stenophylla,1141.062,23.932,12.479,0.169,False
+c58,-25.225,25.675,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,512.186,28.454,14.748,0.169,False
+c241,-20.325,26.325,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,453.564,32.032,21.065,0.168,False
+c272,-19.775,30.025,Zimbabwe,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,798.094,28.337,15.733,0.167,False
+c391,-17.375,31.075,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,825.365,28.752,16.939,0.164,False
+c362,-17.775,30.975,Zimbabwe,East Africa,1,Vigna unguiculata subsp. tenuis,872.430,26.632,14.885,0.164,False
+c97,-24.275,27.425,South Africa,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,479.899,29.736,16.577,0.161,False
+c178,-22.375,26.875,Botswana,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,478.003,29.825,16.171,0.161,False
+c113,-24.025,31.175,South Africa,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,477.343,30.866,18.978,0.159,False
+c85,-24.575,25.975,Botswana,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,499.426,30.499,16.644,0.156,False
+c22,-26.725,31.475,eSwatini,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,797.610,28.066,16.933,0.156,False
+c363,-17.775,31.425,Zimbabwe,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,931.956,27.502,15.530,0.154,False
+c3451,13.025,6.525,Nigeria,West Africa,2,Vigna unguiculata subsp. dekindtiana,626.434,35.152,22.951,0.153,False
+c815,-13.775,34.375,Malawi,East Africa,3,Vigna unguiculata subsp. dekindtiana,1034.277,30.153,23.842,0.153,False
+c3830,14.275,7.275,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,358.183,35.467,22.378,0.151,False
+c2729,10.125,9.275,Nigeria,West Africa,2,Vigna unguiculata subsp. dekindtiana,1394.470,31.858,19.656,0.151,False
+c340,-18.225,32.525,Zimbabwe,East Africa,2,Vigna unguiculata subsp. dekindtiana,843.238,25.142,14.062,0.150,False
+c4205,28.775,13.825,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,43.243,29.538,16.512,0.149,False
+c331,-18.425,24.925,Botswana,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,530.726,31.492,19.023,0.149,False
+c353,-17.875,31.825,Zimbabwe,East Africa,1,Vigna unguiculata subsp. tenuis,877.960,26.483,14.892,0.149,False
+c1535,-2.525,32.925,Tanzania,East Africa,2,Vigna unguiculata subsp. dekindtiana,1304.169,29.352,24.260,0.148,False
+c1607,-1.325,15.075,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1777.713,30.015,21.510,0.147,False
+c3908,14.775,1.225,Niger,West Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,322.058,37.432,24.212,0.147,False
+c1264,-5.975,35.025,Tanzania,East Africa,7,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. pubescens,672.012,31.311,22.266,0.144,False
+c222,-20.975,26.525,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,462.232,31.297,17.961,0.143,False
+c387,-17.425,31.075,Zimbabwe,East Africa,4,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. tenuis,883.320,27.705,15.892,0.143,False
+c1740,1.525,35.475,Kenya,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,738.259,32.917,21.583,0.141,False
+c454,-16.575,47.125,Madagascar,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1781.596,33.036,21.939,0.140,False
+c1266,-5.975,37.525,Tanzania,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1424.442,25.847,17.042,0.140,False
+c390,-17.375,30.875,Zimbabwe,East Africa,2,Vigna unguiculata subsp. unguiculata var. spontanea,971.522,27.636,15.920,0.140,False
+c1998,6.375,11.575,Cameroon,Central Africa,3,Vigna unguiculata subsp. baoulensis,1920.579,28.463,17.922,0.139,False
+c96,-24.325,25.375,Botswana,Southern Africa,4,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. stenophylla,451.077,29.193,15.111,0.139,False
+c1614,-1.225,15.075,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1764.403,30.011,21.501,0.139,False
+c70,-24.825,25.925,South Africa,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,429.978,29.665,15.886,0.138,False
+c939,-11.925,33.525,Malawi,East Africa,3,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,865.711,25.991,17.362,0.136,False
+c35,-26.125,31.125,eSwatini,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,1140.962,24.390,13.010,0.136,False
+c4,-30.275,29.925,South Africa,Southern Africa,1,Vigna unguiculata subsp. tenuis,774.413,23.649,11.315,0.135,False
+c1427,-3.775,15.475,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1902.479,29.141,21.500,0.134,False
+c357,-17.825,25.225,Botswana,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,575.683,32.243,19.654,0.134,False
+c153,-23.125,27.175,Botswana,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,467.508,30.059,16.820,0.133,False
+c3986,15.525,5.525,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,313.292,36.041,22.485,0.132,False
+c938,-11.925,33.475,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,830.942,26.334,17.614,0.132,False
+c3748,13.925,9.525,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,361.904,35.434,22.277,0.131,False
+c84,-24.575,25.925,Botswana,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,494.118,30.338,16.463,0.131,False
+c20,-26.775,31.325,eSwatini,Southern Africa,4,Vigna unguiculata subsp. dekindtiana,834.442,27.398,16.189,0.131,False
+c260,-20.025,31.125,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,845.493,27.512,16.139,0.129,False
+c275,-19.725,32.975,Mozambique,East Africa,1,Vigna unguiculata subsp. dekindtiana,1423.126,23.889,14.089,0.128,False
+c345,-18.125,31.925,Zimbabwe,East Africa,2,Vigna unguiculata subsp. dekindtiana,868.213,25.810,14.344,0.127,False
+c847,-13.475,34.025,Malawi,East Africa,12,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. pawekiae,1043.524,27.460,18.860,0.126,False
+c853,-13.375,27.375,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,1169.144,29.702,17.872,0.126,False
+c3769,14.025,-13.975,Senegal,West Africa,2,Vigna unguiculata subsp. dekindtiana,767.920,37.867,24.876,0.125,False
+c341,-18.175,31.825,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,854.771,25.590,14.104,0.125,False
+c445,-16.675,23.625,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,828.073,31.863,20.123,0.124,False
+c4203,28.725,14.025,Libya,North Africa,1,Vigna unguiculata subsp. dekindtiana,39.447,29.662,16.716,0.124,False
+c1196,-6.975,39.275,Tanzania,East Africa,1,Vigna unguiculata subsp. dekindtiana,1457.923,31.357,25.398,0.122,False
+c378,-17.475,24.675,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,596.928,32.447,19.505,0.121,False
+c1144,-8.725,29.125,Zambia,East Africa,1,Vigna unguiculata subsp. baoulensis,1352.127,30.170,22.928,0.118,False
+c28,-26.475,31.375,eSwatini,Southern Africa,4,Vigna unguiculata subsp. dekindtiana,834.054,27.298,16.248,0.117,False
+c573,-15.625,34.925,Malawi,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,899.596,29.588,19.844,0.117,False
+c2578,9.325,8.075,Nigeria,West Africa,2,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,1770.054,32.224,22.343,0.117,False
+c1193,-7.025,39.275,Tanzania,East Africa,2,Vigna unguiculata subsp. dekindtiana,1430.194,31.258,25.102,0.116,False
+c968,-11.375,33.925,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,863.893,26.442,17.691,0.116,False
+c401,-17.275,24.225,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,644.578,31.965,19.841,0.116,False
+c21,-26.725,31.375,eSwatini,Southern Africa,4,Vigna unguiculata subsp. dekindtiana,765.755,28.156,16.973,0.116,False
+c256,-20.125,32.525,Zimbabwe,East Africa,2,Vigna unguiculata subsp. dekindtiana,768.282,27.983,16.899,0.116,False
+c1505,-2.875,15.475,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1993.775,29.089,20.413,0.113,False
+c1727,0.925,15.225,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1807.766,30.154,21.871,0.113,False
+c3866,14.475,1.425,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,402.329,37.177,24.157,0.112,False
+c329,-18.475,25.675,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,587.439,30.956,18.369,0.112,False
+c3944,15.025,19.025,Chad,Central Africa,3,Vigna unguiculata subsp. dekindtiana,151.487,38.538,25.967,0.112,False
+c347,-18.025,26.625,Zambia,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,579.520,33.031,20.300,0.112,False
+c1844,4.975,7.675,Nigeria,West Africa,2,Vigna unguiculata subsp. baoulensis,2574.566,32.321,24.565,0.112,False
+c198,-21.975,28.325,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,453.908,31.069,17.783,0.111,False
+c338,-18.275,29.775,Zimbabwe,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,818.062,29.639,17.279,0.111,False
+c1729,1.125,15.825,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1783.565,30.679,22.092,0.109,False
+c3389,12.825,6.775,Nigeria,West Africa,2,Vigna unguiculata subsp. dekindtiana,641.014,34.632,22.516,0.109,False
+c1756,2.425,31.425,Uganda,East Africa,3,Vigna unguiculata subsp. unguiculata var. spontanea,1034.496,33.116,23.525,0.108,False
+c342,-18.125,21.575,Namibia,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,553.872,31.421,17.995,0.108,False
+c2054,6.625,10.675,Cameroon,Central Africa,1,Vigna unguiculata subsp. baoulensis,2434.849,27.199,16.439,0.107,False
+c253,-20.175,25.825,Botswana,Southern Africa,3,Vigna unguiculata subsp. dekindtiana,427.607,32.025,19.659,0.106,False
+c967,-11.375,33.875,Malawi,East Africa,5,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,786.270,26.356,17.418,0.105,False
+c751,-14.175,28.575,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,1010.314,28.944,18.166,0.105,False
+c1103,-9.725,33.375,Malawi,East Africa,2,Vigna unguiculata subsp. dekindtiana,1150.594,27.599,18.615,0.104,False
+c1735,1.375,15.075,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1746.613,30.529,21.974,0.104,False
+c382,-17.425,23.275,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,680.477,31.642,19.305,0.104,False
+c1890,5.475,17.625,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1554.511,31.598,21.372,0.104,False
+c1339,-4.725,14.325,Dem. Rep. Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1538.859,29.526,22.177,0.103,False
+c343,-18.125,21.625,Namibia,Southern Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,552.283,31.449,18.098,0.103,False
+c1170,-7.925,26.775,Dem. Rep. Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1150.340,32.099,22.452,0.103,False
+c1754,2.375,15.775,Cameroon,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1614.688,30.479,21.741,0.102,False
+c416,-17.125,30.675,Zimbabwe,East Africa,1,Vigna unguiculata subsp. tenuis,926.361,27.327,15.739,0.102,False
+c344,-18.125,21.675,Namibia,Southern Africa,3,Vigna unguiculata subsp. unguiculata var. spontanea,552.660,31.461,18.184,0.101,False
+c2708,10.025,8.025,Nigeria,West Africa,34,Vigna unguiculata subsp. baoulensis; Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. pubescens,1685.506,31.493,20.957,0.100,False
+c383,-17.425,24.325,Zambia,East Africa,2,Vigna unguiculata subsp. dekindtiana,612.892,32.130,19.762,0.100,False
+c1165,-8.125,39.175,Tanzania,East Africa,2,Vigna unguiculata subsp. pubescens,1477.708,31.198,25.145,0.100,False
+c3998,15.925,27.575,Sudan,North Africa,1,Vigna unguiculata subsp. dekindtiana,225.666,34.712,21.569,0.099,False
+c646,-14.975,30.025,Zambia,East Africa,6,Vigna unguiculata subsp. dekindtiana,820.490,32.252,21.712,0.099,False
+c1106,-9.675,33.425,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,1558.283,25.967,17.219,0.099,False
+c825,-13.725,34.125,Malawi,East Africa,2,Vigna unguiculata subsp. dekindtiana,1078.881,27.994,19.297,0.099,False
+c3977,15.425,-15.475,Senegal,West Africa,1,Vigna unguiculata subsp. dekindtiana,389.938,37.290,23.862,0.098,False
+c1632,-0.825,15.825,Congo,Central Africa,2,Vigna unguiculata subsp. alba; Vigna unguiculata subsp. dekindtiana,1664.612,30.642,22.008,0.098,False
+c1078,-9.975,33.425,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,1197.532,27.452,18.412,0.098,False
+c1310,-5.125,38.475,Tanzania,East Africa,1,Vigna unguiculata subsp. pubescens,1599.332,30.517,22.421,0.098,False
+c537,-15.925,35.125,Malawi,East Africa,2,Vigna unguiculata subsp. unguiculata var. spontanea,1192.828,27.325,18.104,0.098,False
+c1956,6.075,10.275,Cameroon,Central Africa,1,Vigna unguiculata subsp. dekindtiana,2262.148,25.647,14.633,0.098,False
+c1417,-3.975,39.625,Kenya,East Africa,2,Vigna unguiculata subsp. dekindtiana,1525.092,34.472,28.995,0.097,False
+c274,-19.725,32.925,Zimbabwe,East Africa,5,Vigna unguiculata subsp. dekindtiana,1323.191,24.317,14.423,0.096,False
+c1725,0.875,15.875,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1771.741,30.696,22.171,0.096,False
+c3576,13.425,16.625,Chad,Central Africa,1,Vigna unguiculata subsp. dekindtiana,365.887,38.277,25.445,0.096,False
+c1082,-9.925,33.725,Malawi,East Africa,2,Vigna unguiculata subsp. dekindtiana,1106.510,29.147,20.599,0.095,False
+c2678,9.825,21.525,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,886.503,36.415,24.720,0.094,False
+c1835,4.775,9.425,Cameroon,Central Africa,1,Vigna unguiculata subsp. dekindtiana,2873.988,30.110,22.606,0.094,False
+c2240,7.575,-8.525,Liberia,West Africa,1,Vigna unguiculata subsp. baoulensis,2183.511,32.170,23.297,0.094,False
+c963,-11.425,33.875,Malawi,East Africa,2,Vigna unguiculata subsp. dekindtiana,841.705,26.160,17.311,0.094,False
+c1749,2.225,32.925,Uganda,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1506.836,31.310,21.238,0.093,False
+c43,-25.725,24.425,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,486.340,29.991,13.438,0.093,False
+c1560,-2.275,22.775,Dem. Rep. Congo,Central Africa,5,Vigna unguiculata subsp. dekindtiana,1909.412,31.129,22.180,0.093,False
+c365,-17.725,25.225,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,600.876,32.218,19.590,0.092,False
+c1884,5.425,17.525,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1568.426,31.498,21.340,0.091,False
+c3664,13.675,2.925,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,433.911,36.900,24.668,0.090,False
+c814,-13.775,34.025,Malawi,East Africa,2,Vigna unguiculata subsp. dekindtiana,993.823,27.312,18.101,0.090,False
+c165,-22.975,27.725,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,396.926,30.575,17.169,0.090,False
+c3602,13.525,2.125,Niger,West Africa,8,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,627.841,36.839,24.688,0.089,False
+c519,-16.025,35.225,Malawi,East Africa,2,Vigna unguiculata subsp. dekindtiana,1144.807,28.528,19.450,0.089,False
+c3315,12.525,1.925,Burkina Faso,West Africa,1,Vigna unguiculata subsp. dekindtiana,822.716,36.148,24.800,0.089,False
+c601,-15.325,35.325,Malawi,East Africa,1,Vigna unguiculata subsp. tenuis,1358.002,25.201,15.906,0.089,False
+c1677,0.025,15.675,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1717.693,30.642,22.341,0.089,False
+c1748,2.225,32.325,Uganda,East Africa,2,Vigna unguiculata subsp. unguiculata var. spontanea,1375.893,31.363,21.645,0.089,False
+c3795,14.125,5.275,Niger,West Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,445.686,36.678,24.294,0.088,False
+c1422,-3.875,30.175,Burundi,East Africa,1,Vigna unguiculata subsp. burundiensis,1482.320,28.159,18.095,0.087,False
+c830,-13.675,34.275,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,1048.575,29.926,22.472,0.087,False
+c3270,12.325,9.025,Nigeria,West Africa,1,Vigna unguiculata subsp. dekindtiana,620.026,35.128,21.820,0.087,False
+c3499,13.175,7.175,Niger,West Africa,3,Vigna unguiculata subsp. dekindtiana,530.218,34.821,22.252,0.086,False
+c813,-13.775,33.975,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,962.009,27.147,17.798,0.085,False
+c3741,13.925,5.525,Niger,West Africa,3,Vigna unguiculata subsp. dekindtiana,477.380,36.491,24.120,0.085,False
+c1878,5.375,17.625,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1562.267,31.495,21.396,0.084,False
+c39,-25.775,24.375,South Africa,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,482.382,30.023,13.383,0.084,False
+c1942,5.975,10.175,Cameroon,Central Africa,1,Vigna unguiculata subsp. baoulensis,2330.089,26.111,15.666,0.084,False
+c1730,1.125,15.875,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1784.006,30.748,22.200,0.084,False
+c119,-23.925,26.325,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,489.806,30.793,17.181,0.084,False
+c782,-13.975,29.025,Zambia,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1059.487,28.546,17.341,0.084,False
+c1957,6.125,10.125,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,2503.953,27.365,16.773,0.083,False
+c452,-16.575,27.025,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,755.191,28.804,17.134,0.083,False
+c273,-19.775,32.875,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,1233.173,21.228,11.324,0.082,False
+c2877,10.725,15.575,Chad,Central Africa,2,Vigna unguiculata subsp. dekindtiana,880.286,37.123,24.474,0.082,False
+c1679,0.025,25.025,Dem. Rep. Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1788.272,31.282,23.067,0.082,False
+c3452,13.025,6.775,Nigeria,West Africa,1,Vigna unguiculata subsp. dekindtiana,589.404,34.651,22.590,0.082,False
+c2370,8.225,18.425,Chad,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1208.355,35.664,24.416,0.081,False
+c614,-15.225,35.125,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,880.844,30.555,20.670,0.081,False
+c2114,6.925,18.675,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1344.713,33.800,23.121,0.081,False
+c2009,6.425,17.875,Central African Rep.,Central Africa,4,Vigna unguiculata subsp. dekindtiana,1368.937,33.347,22.706,0.080,False
+c1865,5.225,17.625,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1536.621,31.285,21.367,0.080,False
+c510,-16.025,23.275,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,735.462,31.861,19.468,0.080,False
+c734,-14.275,34.175,Malawi,East Africa,1,Vigna unguiculata subsp. tenuis,1063.509,25.673,16.704,0.079,False
+c1736,1.425,16.175,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1726.436,31.134,22.860,0.079,False
+c771,-14.075,34.075,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,1020.752,25.712,16.346,0.079,False
+c1968,6.175,10.075,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,2632.644,27.943,17.447,0.079,False
+c2026,6.475,18.125,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1326.622,33.480,22.822,0.079,False
+c535,-15.925,28.925,Zambia,East Africa,1,Vigna unguiculata subsp. tenuis,721.467,34.118,22.405,0.079,False
+c1426,-3.775,15.225,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1974.122,29.091,21.345,0.079,False
+c2008,6.425,17.825,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1362.412,33.383,22.728,0.079,False
+c1786,3.825,11.775,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1521.636,29.294,20.930,0.079,False
+c1759,2.525,20.075,Dem. Rep. Congo,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1896.087,31.050,22.418,0.079,False
+c3627,13.575,2.125,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,580.109,36.862,24.687,0.078,False
+c2371,8.225,18.475,Chad,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1205.899,35.652,24.410,0.078,False
+c1102,-9.725,33.275,Malawi,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,928.319,27.483,18.156,0.078,False
+c2926,10.925,15.575,Chad,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,728.245,37.215,24.520,0.078,False
+c3180,11.925,3.275,Benin,West Africa,1,Vigna unguiculata subsp. dekindtiana,842.825,36.481,25.187,0.077,False
+c1779,3.625,15.575,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1660.160,30.014,20.857,0.077,False
+c1658,-0.525,15.925,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1659.093,30.847,22.443,0.077,False
+c269,-19.925,32.175,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,545.938,30.632,18.400,0.077,False
+c1958,6.125,10.225,Cameroon,Central Africa,1,Vigna unguiculata subsp. dekindtiana,2434.555,27.011,15.998,0.076,False
+c1773,3.375,11.275,Cameroon,Central Africa,1,Vigna unguiculata subsp. letouzeyi,1733.392,29.141,21.363,0.076,False
+c2668,9.775,9.575,Nigeria,West Africa,2,Vigna unguiculata subsp. dekindtiana,1321.418,32.186,20.473,0.076,False
+c2186,7.325,-2.325,Ghana,West Africa,2,Vigna unguiculata subsp. dekindtiana,1229.150,32.088,23.251,0.075,False
+c896,-12.675,28.075,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,1239.906,28.891,18.096,0.075,False
+c604,-15.275,35.275,Malawi,East Africa,2,Vigna unguiculata subsp. tenuis,1216.992,26.870,17.129,0.075,False
+c2027,6.475,18.325,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1331.699,33.506,22.890,0.075,False
+c1166,-8.125,39.225,Tanzania,East Africa,2,Vigna unguiculata subsp. pubescens,1505.547,31.067,25.670,0.075,False
+c1678,0.025,15.875,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1635.483,30.844,22.513,0.074,False
+c1438,-3.625,15.575,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1968.199,29.190,21.247,0.074,False
+c1915,5.725,14.275,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1606.253,29.153,19.243,0.074,False
+c3709,13.825,1.675,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,373.853,37.011,24.584,0.074,False
+c1611,-1.275,15.775,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1687.033,30.581,22.142,0.073,False
+c855,-13.375,35.575,Mozambique,East Africa,4,Vigna unguiculata subsp. dekindtiana,1260.703,27.221,18.273,0.073,False
+c2549,9.175,18.475,Chad,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1158.714,36.333,24.859,0.073,False
+c1549,-2.425,15.025,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1989.124,29.036,20.927,0.073,False
+c999,-11.075,33.875,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,765.819,26.363,16.814,0.073,False
+c1509,-2.775,12.325,Congo,Central Africa,2,Vigna unguiculata subsp. alba; Vigna unguiculata subsp. dekindtiana,1732.015,28.052,20.532,0.073,False
+c3730,13.875,9.325,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,400.900,35.273,22.006,0.073,False
+c2010,6.425,18.325,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1351.650,33.403,22.805,0.072,False
+c1501,-2.925,15.625,Congo,Central Africa,1,Vigna unguiculata subsp. alba,2077.874,29.759,20.860,0.072,False
+c3807,14.225,1.475,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,475.582,37.120,24.326,0.072,False
+c3759,13.975,5.625,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,484.713,36.513,24.060,0.072,False
+c3603,13.525,2.225,Niger,West Africa,4,Vigna unguiculata subsp. dekindtiana,575.836,36.912,24.748,0.072,False
+c3703,13.775,9.725,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,379.461,35.594,22.447,0.071,False
+c1774,3.375,31.825,Uganda,East Africa,4,Vigna unguiculata subsp. unguiculata var. spontanea,1306.482,33.621,24.451,0.071,False
+c1624,-0.975,38.025,Kenya,East Africa,2,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. tenuis,776.962,30.875,21.389,0.071,False
+c1105,-9.675,33.275,Malawi,East Africa,4,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,955.982,27.064,17.821,0.071,False
+c2936,10.975,14.175,Cameroon,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,804.082,36.027,23.857,0.071,False
+c284,-19.575,32.025,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,643.106,28.856,17.069,0.070,False
+c877,-13.125,28.425,Zambia,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1235.274,28.880,17.977,0.070,False
+c1988,6.275,18.375,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1381.174,33.237,22.726,0.070,False
+c950,-11.675,33.875,Malawi,East Africa,2,Vigna unguiculata subsp. dekindtiana,1262.167,25.663,17.407,0.069,False
+c3732,13.875,9.875,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,381.448,35.658,22.392,0.069,False
+c824,-13.725,34.075,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,1048.877,27.226,18.323,0.069,False
+c50,-25.425,31.925,South Africa,Southern Africa,4,Vigna unguiculata subsp. dekindtiana,633.497,30.585,19.671,0.069,False
+c1978,6.225,18.225,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1400.689,33.126,22.570,0.068,False
+c644,-14.975,26.625,Zambia,East Africa,3,Vigna unguiculata subsp. dekindtiana,928.135,29.929,18.694,0.068,False
+c2721,10.075,8.625,Nigeria,West Africa,3,Vigna unguiculata subsp. dekindtiana,1483.901,30.888,19.950,0.068,False
+c1979,6.225,18.375,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1396.267,33.117,22.636,0.068,False
+c2937,10.975,14.525,Cameroon,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,759.484,36.897,24.024,0.068,False
+c3760,13.975,5.725,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,501.167,36.337,23.850,0.068,False
+c1909,5.675,9.275,Cameroon,Central Africa,4,Vigna unguiculata subsp. dekindtiana,2965.850,30.561,21.517,0.067,False
+c3447,13.025,3.025,Niger,West Africa,4,Vigna unguiculata subsp. dekindtiana,583.437,36.515,24.719,0.067,False
+c3074,11.425,15.375,Chad,Central Africa,4,Vigna unguiculata subsp. dekindtiana,744.587,37.484,24.733,0.067,False
+c3757,13.975,3.325,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,366.129,36.951,24.388,0.066,False
+c928,-12.025,33.325,Malawi,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,845.728,26.911,17.648,0.066,False
+c2709,10.025,8.625,Nigeria,West Africa,24,Vigna unguiculata subsp. dekindtiana,1494.717,30.732,19.905,0.066,False
+c1590,-1.675,37.925,Kenya,East Africa,1,Vigna unguiculata subsp. pubescens,880.804,32.727,22.809,0.065,False
+c3758,13.975,5.525,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,464.857,36.473,24.054,0.065,False
+c2047,6.575,8.825,Nigeria,West Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,2146.972,32.240,23.414,0.065,False
+c884,-12.925,33.075,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,1144.047,27.426,17.106,0.065,False
+c3449,13.025,5.325,Nigeria,West Africa,4,Vigna unguiculata subsp. dekindtiana,710.040,36.105,24.740,0.065,False
+c2035,6.525,12.425,Cameroon,Central Africa,1,Vigna unguiculata subsp. pubescens,1802.803,29.176,18.424,0.065,False
+c2711,10.025,13.525,Cameroon,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1101.219,34.018,22.612,0.064,False
+c3460,13.025,9.525,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,475.011,35.322,22.884,0.064,False
+c1312,-5.125,38.875,Tanzania,East Africa,2,Vigna unguiculata subsp. pubescens,1449.636,31.761,24.166,0.064,False
+c1322,-4.975,14.825,Dem. Rep. Congo,Central Africa,5,Vigna unguiculata subsp. dekindtiana,1542.792,29.532,21.936,0.063,False
+c3324,12.575,-16.275,Senegal,West Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1457.797,34.465,22.531,0.063,False
+c1486,-3.075,15.625,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,2250.044,29.280,20.476,0.063,False
+c1921,5.775,18.325,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1463.815,32.354,22.287,0.063,False
+c610,-15.225,27.625,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,878.348,30.210,18.385,0.063,False
+c197,-21.975,27.375,Botswana,Southern Africa,3,Vigna unguiculata subsp. dekindtiana,450.473,30.095,16.597,0.063,False
+c3484,13.125,1.775,Niger,West Africa,5,Vigna unguiculata subsp. dekindtiana,583.937,36.603,24.867,0.062,False
+c1790,3.875,11.675,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1548.416,29.194,20.994,0.061,False
+c1922,5.775,18.425,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1458.935,32.381,22.345,0.061,False
+c1885,5.425,18.325,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1506.063,31.760,21.849,0.061,False
+c3463,13.075,1.625,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,605.907,36.559,24.847,0.060,False
+c891,-12.775,28.225,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,1283.619,29.085,18.113,0.060,False
+c1737,1.475,33.475,Uganda,East Africa,3,Vigna unguiculata subsp. unguiculata var. spontanea,1476.730,31.441,22.657,0.060,False
+c1898,5.525,14.225,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1645.219,29.469,19.725,0.060,False
+c468,-16.475,35.025,Malawi,East Africa,10,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. pubescens; Vigna unguiculata subsp. tenuis,938.689,33.789,23.548,0.059,False
+c2917,10.875,13.775,Cameroon,Central Africa,3,Vigna unguiculata subsp. unguiculata var. spontanea,1102.845,33.835,22.580,0.059,False
+c1194,-6.975,37.725,Tanzania,East Africa,2,Vigna unguiculata subsp. pubescens,2949.083,30.688,22.155,0.059,False
+c1411,-3.975,14.575,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1883.574,29.209,21.058,0.059,False
+c384,-17.425,24.475,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,606.177,32.132,19.476,0.059,False
+c1935,5.875,14.575,Cameroon,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1575.589,29.221,19.210,0.059,False
+c3485,13.125,1.875,Niger,West Africa,3,Vigna unguiculata subsp. dekindtiana,582.938,36.625,24.877,0.059,False
+c3761,13.975,6.775,Niger,West Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,421.512,35.608,22.672,0.058,False
+c3464,13.075,1.675,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,610.045,36.548,24.860,0.058,False
+c2727,10.125,-3.425,Burkina Faso,West Africa,2,Vigna unguiculata subsp. dekindtiana,1135.150,33.522,23.280,0.058,False
+c352,-17.925,19.725,Namibia,Southern Africa,3,Vigna unguiculata subsp. unguiculata var. spontanea,485.401,30.952,17.520,0.058,False
+c2810,10.475,16.875,Chad,Central Africa,2,Vigna unguiculata subsp. dekindtiana,900.153,37.337,25.130,0.057,False
+c277,-19.675,-55.975,Brazil,Americas,1,Vigna unguiculata subsp. dekindtiana,1277.287,32.723,22.714,0.057,False
+c618,-15.175,27.275,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,896.379,30.055,18.508,0.057,False
+c2229,7.525,0.575,Togo,West Africa,2,Vigna unguiculata subsp. baoulensis,1518.535,31.452,24.155,0.057,False
+c2726,10.125,-3.475,Burkina Faso,West Africa,2,Vigna unguiculata subsp. dekindtiana,1125.245,33.384,23.163,0.057,False
+c36,-26.025,31.275,eSwatini,Southern Africa,4,Vigna unguiculata subsp. stenophylla,1148.358,26.993,15.880,0.057,False
+c3088,11.475,15.325,Chad,Central Africa,4,Vigna unguiculata subsp. dekindtiana,734.188,37.508,24.731,0.056,False
+c1146,-8.675,15.825,Angola,Central Africa,1,Vigna unguiculata subsp. alba,1135.699,27.967,18.125,0.056,False
+c1975,6.225,16.975,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1421.238,32.673,22.051,0.056,False
+c194,-21.975,22.025,Botswana,Southern Africa,4,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. stenophylla,415.408,30.665,16.937,0.056,False
+c2317,7.875,-2.225,Ghana,West Africa,1,Vigna unguiculata subsp. dekindtiana,1158.401,33.016,23.384,0.056,False
+c3825,14.275,2.125,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,383.352,37.200,24.425,0.056,False
+c3483,13.125,1.525,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,597.250,36.515,24.687,0.055,False
+c1879,5.375,21.025,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1591.638,31.809,22.117,0.055,False
+c1785,3.825,11.725,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1529.764,29.362,21.072,0.055,False
+c214,-21.325,28.875,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,536.337,30.047,17.035,0.055,False
+c1734,1.325,16.075,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1765.569,31.055,22.688,0.054,False
+c2273,7.725,-2.225,Ghana,West Africa,2,Vigna unguiculata subsp. dekindtiana,1202.760,32.849,23.640,0.054,False
+c2000,6.375,18.125,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1355.832,33.220,22.625,0.054,False
+c283,-19.575,31.625,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,656.374,28.089,16.592,0.054,False
+c1265,-5.975,36.025,Tanzania,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,928.295,29.323,17.750,0.053,False
+c112,-24.025,26.325,Botswana,Southern Africa,1,Vigna unguiculata subsp. stenophylla,433.877,30.767,17.112,0.053,False
+c595,-15.375,35.375,Malawi,East Africa,3,Vigna unguiculata subsp. dekindtiana,1060.806,28.590,19.706,0.053,False
+c3031,11.275,3.275,Benin,West Africa,2,Vigna unguiculata subsp. dekindtiana,1073.904,35.672,24.930,0.053,False
+c2990,11.125,15.325,Chad,Central Africa,4,Vigna unguiculata subsp. dekindtiana,707.756,37.336,24.775,0.053,False
+c2385,8.325,15.125,Cameroon,Central Africa,2,Vigna unguiculata subsp. baoulensis; Vigna unguiculata subsp. letouzeyi,1287.808,34.017,22.179,0.053,False
+c2490,8.975,11.425,Nigeria,West Africa,2,Vigna unguiculata subsp. dekindtiana,1233.102,32.709,22.318,0.052,False
+c1846,4.975,9.425,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,2863.815,28.798,21.235,0.052,False
+c871,-13.225,28.125,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,1187.318,29.299,17.963,0.052,False
+c3386,12.825,1.425,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,672.909,36.179,24.542,0.052,False
+c29,-26.425,31.975,eSwatini,Southern Africa,2,Vigna unguiculata subsp. stenophylla,1015.515,27.804,17.086,0.052,False
+c1255,-6.125,35.025,Tanzania,East Africa,25,Vigna unguiculata subsp. alba; Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. pubescens; Vigna unguiculata subsp. unguiculata var. spontanea,687.006,31.190,21.598,0.051,False
+c1342,-4.725,30.525,Tanzania,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1411.493,29.640,18.816,0.051,False
+c1780,3.675,11.575,Cameroon,Central Africa,2,Vigna unguiculata subsp. letouzeyi,1569.550,29.548,21.463,0.051,False
+c24,-26.675,31.475,eSwatini,Southern Africa,3,Vigna unguiculata subsp. dekindtiana,707.532,28.633,17.495,0.051,False
+c3558,13.375,1.575,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,537.020,36.715,24.600,0.050,False
+c1916,5.725,20.425,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1518.264,32.277,22.416,0.050,False
+c3444,13.025,1.775,Niger,West Africa,6,Vigna unguiculata subsp. dekindtiana,630.422,36.509,24.933,0.050,False
+c1393,-4.175,13.575,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1296.697,29.948,22.051,0.050,False
+c2808,10.475,13.675,Cameroon,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1159.201,33.346,22.213,0.050,False
+c603,-15.275,28.225,Zambia,East Africa,2,Vigna unguiculata subsp. dekindtiana,811.757,29.184,18.428,0.049,False
+c1925,5.775,20.925,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1487.848,32.304,22.387,0.049,False
+c1553,-2.375,15.725,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1831.323,29.468,20.587,0.049,False
+c2202,7.325,18.275,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. unguiculata var. spontanea,1357.717,34.492,23.581,0.049,False
+c1976,6.225,17.825,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1442.066,32.917,22.455,0.049,False
+c1871,5.275,21.125,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1601.806,31.973,22.313,0.048,False
+c398,-17.325,24.775,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,620.475,32.052,19.079,0.048,False
+c1851,5.025,21.225,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1641.445,31.974,22.403,0.048,False
+c1732,1.175,16.175,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1770.922,31.055,22.643,0.047,False
+c323,-18.675,25.675,Botswana,Southern Africa,3,Vigna unguiculata subsp. dekindtiana,537.751,30.972,18.236,0.047,False
+c1949,6.025,12.025,Cameroon,Central Africa,12,Vigna unguiculata subsp. dekindtiana,1910.788,29.073,18.687,0.047,False
+c3865,14.475,0.775,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,364.117,37.084,24.252,0.046,False
+c1544,-2.475,15.725,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1831.918,29.381,20.523,0.046,False
+c635,-15.025,28.225,Zambia,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,844.067,29.367,18.422,0.046,False
+c900,-12.575,28.025,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,1219.593,28.631,18.021,0.046,False
+c3718,13.875,1.575,Niger,West Africa,3,Vigna unguiculata subsp. dekindtiana,267.212,37.095,24.572,0.046,False
+c1164,-8.125,39.125,Tanzania,East Africa,3,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. pubescens,1467.037,31.308,24.599,0.045,False
+c852,-13.425,33.075,Malawi,East Africa,2,Vigna unguiculata subsp. dekindtiana,1043.244,27.542,17.064,0.045,False
+c2101,6.825,19.275,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1241.520,33.530,22.929,0.045,False
+c2848,10.625,13.975,Cameroon,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1041.097,34.566,23.424,0.045,False
+c2475,8.925,2.225,Benin,West Africa,1,Vigna unguiculata subsp. baoulensis,1218.821,33.456,23.118,0.045,False
+c2203,7.325,18.375,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1331.858,34.413,23.526,0.044,False
+c3601,13.525,1.675,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,518.221,36.845,24.606,0.044,False
+c324,-18.525,25.625,Botswana,Southern Africa,1,Vigna unguiculata subsp. dekindtiana,541.481,30.848,18.224,0.044,False
+c2252,7.625,-2.125,Ghana,West Africa,1,Vigna unguiculata subsp. dekindtiana,1237.602,32.486,23.472,0.044,False
+c3497,13.175,2.125,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,618.409,36.590,24.654,0.044,False
+c2746,10.175,14.525,Cameroon,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,909.975,35.660,24.125,0.044,False
+c1870,5.275,13.925,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1608.368,29.892,20.264,0.044,False
+c1627,-0.875,14.825,Congo,Central Africa,1,Vigna unguiculata subsp. alba,2027.232,29.637,21.292,0.044,False
+c1929,5.825,18.325,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1447.425,32.481,22.352,0.043,False
+c1345,-4.675,13.725,Dem. Rep. Congo,Central Africa,3,Vigna unguiculata subsp. dekindtiana,1463.775,29.363,21.585,0.043,False
+c2113,6.925,18.375,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1368.860,33.938,23.202,0.043,False
+c1162,-8.125,38.975,Tanzania,East Africa,4,Vigna unguiculata subsp. pubescens,1331.970,31.859,23.436,0.043,False
+c504,-16.125,27.525,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,708.206,29.627,18.386,0.043,False
+c1750,2.275,31.675,Uganda,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1420.805,32.814,23.093,0.042,False
+c1987,6.275,14.375,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1567.498,29.397,19.081,0.042,False
+c1446,-3.575,15.525,Congo,Central Africa,2,Vigna unguiculata subsp. alba; Vigna unguiculata subsp. dekindtiana,2004.783,29.171,21.165,0.041,False
+c2100,6.825,19.175,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1225.408,33.663,23.039,0.041,False
+c3468,13.075,5.525,Nigeria,West Africa,2,Vigna unguiculata subsp. dekindtiana,667.424,36.026,24.437,0.041,False
+c1540,-2.475,14.875,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,2064.172,28.840,20.790,0.041,False
+c3237,12.175,22.675,Sudan,North Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,632.384,36.447,23.064,0.041,False
+c1461,-3.425,15.475,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,2065.100,28.945,20.697,0.041,False
+c3415,12.925,0.025,Burkina Faso,West Africa,1,Vigna unguiculata subsp. dekindtiana,714.281,36.166,24.063,0.040,False
+c1850,5.025,18.425,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1476.722,32.324,22.463,0.040,False
+c528,-15.975,34.525,Malawi,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,967.933,31.712,21.766,0.040,False
+c1792,3.875,12.575,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1631.359,29.280,20.093,0.040,False
+c3170,11.875,3.475,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,878.736,36.368,25.181,0.040,False
+c3515,13.225,7.275,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,517.275,34.856,22.157,0.039,False
+c1999,6.375,16.925,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1361.800,32.779,22.138,0.039,False
+c1930,5.825,20.875,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1479.041,32.418,22.442,0.039,False
+c1420,-3.925,39.525,Kenya,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1407.818,34.172,27.527,0.039,False
+c645,-14.975,26.725,Zambia,East Africa,2,Vigna unguiculata subsp. dekindtiana,920.334,29.807,18.567,0.039,False
+c2754,10.225,10.175,Nigeria,West Africa,1,Vigna unguiculata subsp. dekindtiana,1241.623,33.779,21.583,0.038,False
+c3600,13.525,0.675,Burkina Faso,West Africa,1,Vigna unguiculata subsp. dekindtiana,571.900,36.511,24.216,0.038,False
+c3159,11.825,15.175,Chad,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,605.459,37.579,24.884,0.037,False
+c1977,6.225,17.925,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1425.677,32.922,22.490,0.037,False
+c1877,5.375,14.025,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1636.262,29.814,20.137,0.037,False
+c2809,10.475,15.525,Chad,Central Africa,4,Vigna unguiculata subsp. dekindtiana,850.194,36.868,24.438,0.036,False
+c2431,8.575,17.075,Chad,Central Africa,4,Vigna unguiculata subsp. dekindtiana,1146.898,35.573,24.107,0.036,False
+c2011,6.425,19.175,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1367.313,33.094,22.818,0.036,False
+c2669,9.775,17.675,Chad,Central Africa,2,Vigna unguiculata subsp. dekindtiana,963.779,36.563,24.465,0.036,False
+c974,-11.325,33.875,Malawi,East Africa,3,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,754.824,26.485,17.459,0.036,False
+c506,-16.075,23.275,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,719.367,31.893,19.593,0.036,False
+c308,-19.025,32.725,Mozambique,East Africa,2,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. pawekiae,1016.347,26.848,16.370,0.036,False
+c3542,13.325,5.425,Nigeria,West Africa,2,Vigna unguiculata subsp. dekindtiana,617.706,36.390,25.067,0.035,False
+c1980,6.275,-5.075,Côte d'Ivoire,West Africa,1,Vigna unguiculata subsp. baoulensis,1307.023,32.638,23.627,0.035,False
+c1842,4.875,11.875,Cameroon,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1567.130,29.837,20.532,0.034,False
+c3193,11.975,3.275,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,788.772,36.488,25.162,0.034,False
+c2023,6.475,14.225,Cameroon,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1604.878,29.225,18.842,0.034,False
+c1826,4.575,13.475,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1526.111,29.882,20.646,0.033,False
+c3267,12.325,2.925,Benin,West Africa,1,Vigna unguiculata subsp. dekindtiana,666.698,36.417,24.985,0.033,False
+c2745,10.175,14.175,Cameroon,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,919.866,35.122,23.683,0.033,False
+c3573,13.425,5.625,Nigeria,West Africa,2,Vigna unguiculata subsp. dekindtiana,565.549,36.228,24.458,0.033,False
+c880,-13.075,33.625,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,907.463,27.365,17.645,0.033,False
+c1847,4.975,18.725,Central African Rep.,Central Africa,3,Vigna unguiculata subsp. unguiculata var. spontanea,1502.925,32.597,22.809,0.033,False
+c2115,6.925,19.825,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1284.228,33.439,23.006,0.033,False
+c1741,1.775,31.725,Uganda,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1488.425,30.468,21.007,0.033,False
+c3611,13.525,7.125,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,470.481,35.007,22.064,0.033,False
+c1866,5.225,18.375,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1488.742,31.920,22.032,0.032,False
+c1481,-3.175,15.625,Congo,Central Africa,1,Vigna unguiculata subsp. alba,2232.476,29.234,20.638,0.032,False
+c627,-15.125,35.175,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,945.086,30.544,20.782,0.032,False
+c1768,2.975,24.125,Dem. Rep. Congo,Central Africa,2,Vigna unguiculata subsp. unguiculata var. spontanea,1662.909,31.873,22.428,0.032,False
+c1515,-2.725,30.175,Burundi,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1254.226,27.206,17.367,0.031,False
+c2646,9.675,-0.975,Ghana,West Africa,2,Vigna unguiculata subsp. baoulensis,1073.289,34.449,24.617,0.031,False
+c1904,5.575,14.075,Cameroon,Central Africa,1,Vigna unguiculata subsp. baoulensis,1639.581,29.711,19.859,0.031,False
+c3531,13.275,1.875,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,565.654,36.588,24.626,0.031,False
+c1387,-4.225,11.825,Congo,Central Africa,3,Vigna unguiculata subsp. dekindtiana,1529.938,29.772,23.470,0.031,False
+c3726,13.875,6.025,Niger,West Africa,4,Vigna unguiculata subsp. dekindtiana,479.303,36.051,23.410,0.030,False
+c319,-18.825,25.675,Botswana,Southern Africa,3,Vigna unguiculata subsp. dekindtiana,551.091,31.119,18.260,0.030,False
+c769,-14.075,33.875,Malawi,East Africa,3,Vigna unguiculata subsp. dekindtiana,966.567,27.158,17.069,0.029,False
+c3540,13.325,1.525,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,548.605,36.718,24.642,0.029,False
+c1940,5.925,20.925,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1470.561,32.492,22.446,0.029,False
+c2619,9.525,-1.725,Ghana,West Africa,10,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. pubescens,1075.514,34.035,23.843,0.029,False
+c2561,9.225,15.175,Chad,Central Africa,4,Vigna unguiculata subsp. dekindtiana,1126.334,35.006,23.551,0.029,False
+c3775,14.025,5.675,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,492.393,36.177,23.672,0.029,False
+c358,-17.825,25.875,Zambia,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,637.083,31.570,19.093,0.029,False
+c307,-19.025,32.425,Zimbabwe,East Africa,1,Vigna unguiculata subsp. stenophylla,701.831,28.180,16.759,0.028,False
+c1211,-6.775,38.625,Tanzania,East Africa,2,Vigna unguiculata subsp. dekindtiana,1308.962,32.998,24.137,0.028,False
+c1787,3.825,12.025,Cameroon,Central Africa,6,Vigna unguiculata subsp. letouzeyi,1520.739,29.181,20.523,0.028,False
+c1226,-6.575,38.375,Tanzania,East Africa,2,Vigna unguiculata subsp. pubescens,1278.671,32.525,23.366,0.028,False
+c507,-16.075,28.875,Zimbabwe,East Africa,1,Vigna unguiculata subsp. dekindtiana,694.612,33.877,22.089,0.028,False
+c1781,3.725,11.525,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1551.019,29.457,21.476,0.028,False
+c2007,6.425,17.375,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1436.747,33.317,22.614,0.027,False
+c841,-13.525,28.175,Zambia,East Africa,1,Vigna unguiculata subsp. tenuis,1129.295,29.106,17.892,0.027,False
+c1478,-3.225,29.325,Burundi,East Africa,1,Vigna unguiculata subsp. pubescens,1058.303,31.206,21.181,0.027,False
+c1863,5.175,14.025,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1612.059,29.867,20.369,0.027,False
+c851,-13.425,32.475,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,1112.370,29.821,19.546,0.027,False
+c1195,-6.975,38.275,Tanzania,East Africa,8,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. pubescens,1243.175,32.976,23.134,0.027,False
+c3616,13.525,9.675,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,479.877,35.617,22.857,0.027,False
+c3446,13.025,2.775,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,619.047,36.486,24.599,0.027,False
+c1204,-6.825,38.475,Tanzania,East Africa,1,Vigna unguiculata subsp. pubescens,1344.233,32.971,23.885,0.027,False
+c3541,13.325,1.675,Niger,West Africa,4,Vigna unguiculata subsp. dekindtiana,554.688,36.678,24.642,0.026,False
+c1163,-8.125,39.075,Tanzania,East Africa,1,Vigna unguiculata subsp. pubescens,1433.557,31.401,24.038,0.026,False
+c1824,4.575,13.225,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1522.134,29.860,20.603,0.026,False
+c3737,13.925,1.425,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,464.511,37.062,24.446,0.026,False
+c1550,-2.425,15.525,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1858.828,29.223,20.600,0.024,False
+c1784,3.775,11.575,Cameroon,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1536.817,29.355,21.310,0.024,False
+c3563,13.375,9.175,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,492.319,35.362,22.663,0.024,False
+c1459,-3.425,12.275,Congo,Central Africa,2,Vigna unguiculata subsp. alba; Vigna unguiculata subsp. dekindtiana,1292.107,29.674,21.965,0.024,False
+c3593,13.475,7.125,Niger,West Africa,6,Vigna unguiculata subsp. dekindtiana,511.959,35.184,22.275,0.024,False
+c1825,4.575,13.275,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1520.364,29.861,20.587,0.024,False
+c1542,-2.475,15.525,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1871.468,29.234,20.636,0.023,False
+c1810,4.325,12.275,Cameroon,Central Africa,1,Vigna unguiculata subsp. baoulensis,1531.452,29.613,20.765,0.023,False
+c224,-20.975,27.425,Botswana,Southern Africa,5,Vigna unguiculata subsp. dekindtiana,523.018,29.901,16.342,0.023,False
+c3465,13.075,2.925,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,557.371,36.641,24.778,0.022,False
+c3450,13.025,5.675,Nigeria,West Africa,1,Vigna unguiculata subsp. dekindtiana,663.715,35.913,24.033,0.022,False
+c3119,11.625,6.625,Nigeria,West Africa,11,Vigna unguiculata subsp. dekindtiana,1134.835,32.712,22.103,0.022,False
+c2863,10.675,14.325,Cameroon,Central Africa,2,Vigna unguiculata subsp. unguiculata var. spontanea,951.166,35.496,23.663,0.021,False
+c1528,-2.575,15.675,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1855.189,29.302,20.495,0.021,False
+c2478,8.925,7.925,Nigeria,West Africa,3,Vigna unguiculata subsp. dekindtiana,1523.201,32.892,23.344,0.020,False
+c2757,10.225,14.825,Cameroon,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,912.974,36.139,24.243,0.020,False
+c2085,6.825,-1.125,Ghana,West Africa,1,Vigna unguiculata subsp. baoulensis,1572.691,31.804,23.421,0.020,False
+c1210,-6.775,38.475,Tanzania,East Africa,1,Vigna unguiculata subsp. pubescens,1331.517,32.922,23.871,0.019,False
+c2414,8.525,4.525,Nigeria,West Africa,1,Vigna unguiculata subsp. baoulensis,1523.915,32.997,22.683,0.019,False
+c1368,-4.375,14.725,Congo,Central Africa,1,Vigna unguiculata subsp. dekindtiana,1600.060,29.943,22.068,0.018,False
+c1936,5.875,20.525,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1462.763,32.533,22.512,0.018,False
+c1747,2.225,31.925,Uganda,East Africa,2,Vigna unguiculata subsp. unguiculata var. spontanea,1546.334,31.983,22.282,0.018,False
+c131,-23.675,26.525,Botswana,Southern Africa,2,Vigna unguiculata subsp. stenophylla,424.783,30.403,16.951,0.018,False
+c1860,5.125,14.025,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1594.025,29.886,20.428,0.017,False
+c2251,7.575,18.425,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1297.979,34.813,23.843,0.016,False
+c3509,13.225,1.875,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,558.996,36.621,24.718,0.016,False
+c770,-14.075,33.925,Malawi,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,975.773,27.094,17.161,0.016,False
+c1838,4.775,13.125,Cameroon,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1526.416,29.878,20.816,0.014,False
+c1993,6.325,16.375,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1355.866,31.507,20.966,0.014,False
+c617,-15.175,23.075,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,886.072,31.573,19.709,0.014,False
+c1889,5.475,14.025,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1634.729,29.789,20.016,0.013,False
+c2465,8.825,7.875,Nigeria,West Africa,9,Vigna unguiculata subsp. dekindtiana,1492.281,33.021,23.480,0.013,False
+c385,-17.425,25.225,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,627.775,31.882,19.355,0.013,False
+c1831,4.675,13.475,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1508.144,29.901,20.663,0.013,False
+c1924,5.775,20.725,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1479.180,32.520,22.540,0.012,False
+c780,-13.975,28.725,Zambia,East Africa,2,Vigna unguiculata subsp. baoulensis; Vigna unguiculata subsp. dekindtiana,1150.535,28.506,17.580,0.012,False
+c2890,10.775,-0.125,Ghana,West Africa,4,Vigna unguiculata subsp. dekindtiana,1011.095,34.518,24.497,0.011,False
+c1087,-9.875,32.625,Zambia,East Africa,2,Vigna unguiculata subsp. unguiculata var. spontanea,945.928,27.672,17.006,0.011,False
+c2862,10.675,13.575,Cameroon,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1125.022,33.743,22.178,0.011,False
+c1859,5.125,13.975,Cameroon,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1594.042,29.923,20.457,0.011,False
+c2758,10.225,15.325,Cameroon,Central Africa,1,Vigna unguiculata subsp. dekindtiana,864.350,36.635,24.372,0.010,False
+c440,-16.725,27.075,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,747.244,28.526,17.386,0.010,False
+c2822,10.525,16.675,Chad,Central Africa,4,Vigna unguiculata subsp. dekindtiana,838.870,37.407,25.148,0.010,False
+c602,-15.275,23.125,Zambia,East Africa,3,Vigna unguiculata subsp. dekindtiana,878.500,31.530,19.712,0.009,False
+c2024,6.475,17.425,Central African Rep.,Central Africa,2,Vigna unguiculata subsp. dekindtiana,1436.256,33.407,22.667,0.008,False
+c3536,13.275,9.325,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,491.748,35.369,22.868,0.007,False
+c2780,10.275,15.375,Chad,Central Africa,1,Vigna unguiculata subsp. dekindtiana,865.848,36.707,24.408,0.007,False
+c3609,13.525,5.575,Nigeria,West Africa,2,Vigna unguiculata subsp. dekindtiana,558.648,36.127,24.370,0.006,False
+c2736,10.125,15.525,Chad,Central Africa,1,Vigna unguiculata subsp. dekindtiana,864.768,36.661,24.382,0.005,False
+c2125,6.975,19.175,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1215.074,33.864,23.150,0.004,False
+c2786,10.325,9.825,Nigeria,West Africa,2,Vigna unguiculata subsp. dekindtiana,1412.236,33.210,20.879,0.000,False
+c511,-16.025,27.525,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,688.515,29.828,18.467,0.000,False
+c377,-17.475,24.325,Zambia,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,595.595,32.562,20.143,0.000,False
+c509,-16.075,35.125,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,1261.944,27.786,18.375,0.000,False
+c3738,13.925,1.525,Niger,West Africa,4,Vigna unguiculata subsp. dekindtiana,260.713,37.104,24.512,0.000,False
+c563,-15.675,35.175,Malawi,East Africa,1,Vigna unguiculata subsp. tenuis,1056.739,26.669,17.410,0.000,False
+c3742,13.925,5.775,Niger,West Africa,1,Vigna unguiculata subsp. dekindtiana,506.113,36.103,23.633,0.000,False
+c3743,13.925,5.975,Niger,West Africa,4,Vigna unguiculata subsp. dekindtiana,486.770,36.264,23.624,0.000,False
+c3777,14.025,5.975,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,473.792,36.152,23.443,0.000,False
+c3857,14.425,5.975,Niger,West Africa,2,Vigna unguiculata subsp. dekindtiana,475.374,35.638,22.756,0.000,False
+c1789,3.875,11.525,Cameroon,Central Africa,1,Vigna unguiculata subsp. baoulensis,1542.103,29.221,21.289,0.000,False
+c1805,4.275,11.025,Cameroon,Central Africa,1,Vigna unguiculata subsp. baoulensis,1673.753,30.270,22.311,0.000,False
+c3195,11.975,8.525,Nigeria,West Africa,2,Vigna unguiculata subsp. dekindtiana,1099.270,34.499,21.508,0.000,False
+c2971,11.075,7.725,Nigeria,West Africa,3,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. unguiculata var. spontanea,1182.118,31.812,20.660,0.000,False
+c2956,11.025,7.725,Nigeria,West Africa,1,Vigna unguiculata subsp. dekindtiana,1236.830,31.776,20.624,0.000,False
+c1923,5.775,20.675,Central African Rep.,Central Africa,3,Vigna unguiculata subsp. unguiculata var. spontanea,1472.726,32.549,22.576,0.000,False
+c2059,6.675,-1.625,Ghana,West Africa,2,Vigna unguiculata subsp. baoulensis,1447.529,32.000,23.820,0.000,False
+c2025,6.475,17.475,Central African Rep.,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1431.060,33.433,22.674,0.000,False
+c2274,7.725,-2.125,Ghana,West Africa,1,Vigna unguiculata subsp. baoulensis,1221.692,32.669,23.502,0.000,False
+c2399,8.475,4.525,Nigeria,West Africa,2,Vigna unguiculata subsp. baoulensis,1536.101,32.942,22.706,0.000,False
+c2907,10.825,15.575,Chad,Central Africa,4,Vigna unguiculata subsp. dekindtiana,796.661,37.138,24.455,0.000,False
+c2206,7.375,3.875,Nigeria,West Africa,1,Vigna unguiculata subsp. baoulensis,1521.397,32.365,24.235,0.000,False
+c2565,9.275,5.025,Nigeria,West Africa,2,Vigna unguiculata subsp. baoulensis,1285.862,34.904,23.903,0.000,False
+c1369,-4.375,14.775,Congo,Central Africa,1,Vigna unguiculata subsp. alba,1584.313,29.965,22.059,0.000,False
+c1329,-4.875,29.675,Tanzania,East Africa,2,Vigna unguiculata subsp. dekindtiana,1104.654,31.772,26.357,0.000,False
+c1718,0.475,34.275,Kenya,East Africa,1,Vigna unguiculata subsp. dekindtiana,2135.584,31.269,21.224,0.000,False
+c1093,-9.825,33.775,Malawi,East Africa,1,Vigna unguiculata subsp. dekindtiana,1233.927,29.941,22.102,0.000,False
+c842,-13.525,32.525,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,1168.462,29.107,18.913,0.000,False
+c360,-17.775,25.775,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,643.168,31.560,19.205,0.000,False
+c1222,-6.625,38.325,Tanzania,East Africa,4,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. pubescens,1356.938,32.606,23.363,0.000,False
+c1198,-6.925,38.675,Tanzania,East Africa,1,Vigna unguiculata subsp. dekindtiana,1378.092,32.974,24.229,0.000,False
+c1215,-6.725,23.925,Dem. Rep. Congo,Central Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1436.468,31.155,20.796,0.000,False
+c1394,-4.175,39.475,Kenya,East Africa,1,Vigna unguiculata subsp. unguiculata var. spontanea,1332.837,32.998,26.903,0.000,False
+c1499,-2.975,32.025,Tanzania,East Africa,1,Vigna unguiculata subsp. dekindtiana,1278.348,29.637,20.194,0.000,False
+c831,-13.625,32.625,Zambia,East Africa,2,Vigna unguiculata subsp. dekindtiana,1133.311,28.211,17.997,0.000,False
+c810,-13.775,28.775,Zambia,East Africa,1,Vigna unguiculata subsp. dekindtiana,1145.176,28.617,17.599,0.000,False
+c580,-15.575,35.175,Malawi,East Africa,3,Vigna unguiculata subsp. dekindtiana,1039.548,27.449,17.956,0.000,False
+c607,-15.225,23.125,Zambia,East Africa,4,Vigna unguiculata subsp. dekindtiana; Vigna unguiculata subsp. tenuis,880.977,31.542,19.745,0.000,False
+c3594,13.475,7.175,Niger,West Africa,6,Vigna unguiculata subsp. dekindtiana,487.083,35.072,22.158,0.000,False
+c838,-13.575,32.575,Zambia,East Africa,2,Vigna unguiculata subsp. dekindtiana,1235.757,28.205,17.999,0.000,False
+c161,-23.075,27.775,Botswana,Southern Africa,2,Vigna unguiculata subsp. dekindtiana,418.319,30.616,17.199,0.000,False
+c223,-20.975,27.275,Botswana,Southern Africa,3,Vigna unguiculata subsp. dekindtiana,522.111,29.966,16.254,0.000,False

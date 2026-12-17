@@ -1,0 +1,36 @@
+database_id,source_db,lat,lon,country,region,rain_mm_year,tmax_c,tmin_c,mahalanobis
+ICP_5707,icrisat,7.08,80.67,Sri Lanka,South Asia,3681.67,24.29,17.59,4.28
+ICP_6855,icrisat,-4.17,39.58,Kenya,East Africa,1551.11,34.02,28.92,4.23
+ICP_5104,icrisat,27.27,88.58,India,South Asia,1975.22,22.82,15.87,4.10
+ICP_6924,icrisat,12.07,79.72,India,South Asia,1284.15,34.30,28.62,3.99
+ICP_5501,icrisat,16.52,120.62,Philippines,Southeast Asia,2920.11,25.04,18.93,3.96
+ICP_5441,icrisat,30.38,78.08,India,South Asia,2815.49,25.99,15.31,3.94
+ICP_3360,icrisat,15.47,80.08,India,South Asia,1022.27,34.98,28.64,3.89
+ICP_6159,icrisat,29.62,79.67,India,South Asia,1204.28,22.36,12.35,3.89
+ICP_7959,icrisat,0.28,32.48,Uganda,East Africa,1509.45,28.63,23.15,3.84
+ICP_7837,icrisat,1.68,32.73,Uganda,East Africa,1334.91,31.07,25.44,3.73
+ICP_5262,icrisat,21.18,92.17,Bangladesh,South Asia,3861.59,31.04,24.25,3.57
+gbif_4597,gbif1,8.68,-11.88,Sierra Leone,West Africa,3440.28,34.19,25.61,3.54
+ICP_3815,icrisat,21.73,72.58,India,South Asia,849.97,33.57,26.53,3.51
+ICP_3132,icrisat,18.43,83.92,India,South Asia,1149.47,32.83,26.53,3.44
+ICP_6071,icrisat,17.07,120.97,Philippines,Southeast Asia,2380.66,24.80,17.36,3.36
+gbif_4268,gbif1,11.72,-13.38,Guinea,West Africa,2190.57,33.93,22.63,3.19
+ICP_3113,icrisat,14.57,76.08,India,South Asia,522.29,31.26,21.62,3.16
+ICP_6818,icrisat,8.62,39.12,Ethiopia,East Africa,983.15,27.10,14.57,3.08
+ICP_3405,icrisat,9.03,78.08,India,South Asia,715.14,34.38,25.99,3.01
+GNS_8392,genesys,23.18,92.08,Bangladesh,South Asia,2894.79,30.90,21.69,2.75
+ICP_4473,icrisat,9.57,77.08,India,South Asia,1527.79,26.47,19.01,2.74
+ICP_5298,icrisat,7.28,80.62,Sri Lanka,South Asia,2112.89,27.57,20.64,2.73
+ICP_3880,icrisat,26.62,74.28,India,South Asia,532.69,32.86,21.15,2.66
+ICP_6927,icrisat,14.82,78.67,India,South Asia,696.50,36.28,26.10,2.60
+ICP_6874,icrisat,7.17,38.02,Ethiopia,East Africa,1176.87,26.77,15.41,2.51
+ICP_5300,icrisat,7.33,80.38,Sri Lanka,South Asia,2457.22,30.96,23.82,2.43
+ICP_8292,icrisat,-15.18,40.48,Mozambique,East Africa,1048.57,31.44,23.81,2.35
+ICP_5705,icrisat,7.42,80.53,Sri Lanka,South Asia,2265.68,29.61,22.44,2.34
+ICP_5302,icrisat,7.47,80.62,Sri Lanka,South Asia,2093.08,28.40,21.08,2.34
+ICP_6515,icrisat,-0.07,37.62,Kenya,East Africa,2023.28,26.80,18.15,2.31
+ICP_5291,icrisat,-16.82,27.07,Zambia,East Africa,742.07,28.33,17.25,2.29
+ICP_5731,icrisat,18.82,74.22,India,South Asia,656.97,30.39,18.66,2.26
+ICP_5129,icrisat,30.98,76.47,India,South Asia,960.83,29.39,17.47,2.06
+GNS_8387,genesys,15.57,120.67,Philippines,Southeast Asia,2047.82,33.87,25.41,1.98
+ICP_8029,icrisat,16.38,74.08,India,South Asia,2264.72,30.53,21.28,1.91
