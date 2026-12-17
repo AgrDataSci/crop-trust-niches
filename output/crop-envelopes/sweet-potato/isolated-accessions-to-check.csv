@@ -1,0 +1,14 @@
+database_id,source_db,lat,lon,country,region,rain_mm_year,tmax_c,tmin_c,mahalanobis
+CIP_1052,cip,-17.38,-69.47,Bolivia,South America,338.89,15.71,0.03,5.31
+CIP_30,cip,-16.77,-68.78,Bolivia,South America,609.68,17.14,3.59,3.97
+CIP_1684,cip,-14.62,-73.28,Peru,South America,923.37,16.38,3.60,3.78
+CIP_1,cip,-0.93,-80.62,Ecuador,South America,296.00,30.43,25.23,2.74
+CIP_406,cip,11.28,-73.38,Colombia,South America,1352.71,33.56,28.14,2.61
+CIP_760,cip,11.43,-84.78,Nicaragua,North and Central America,2183.41,32.69,27.31,2.56
+CIP_461,cip,0.12,-78.67,Ecuador,South America,1647.00,22.37,16.20,2.36
+CIP_1025,cip,-3.42,-79.97,Ecuador,South America,746.50,31.56,25.70,2.17
+CIP_830,cip,-1.57,-77.97,Ecuador,South America,5344.04,24.76,16.50,2.05
+CIP_917,cip,-24.68,-65.03,Argentina,South America,521.37,28.42,16.96,2.04
+CIP_1906,cip,-13.62,-70.47,Peru,South America,3647.72,23.51,14.24,1.87
+CIP_650,cip,14.93,-89.88,Guatemala,North and Central America,2169.91,33.20,22.98,1.84
+CIP_1550,cip,-7.53,-78.83,Peru,South America,279.69,26.86,16.35,1.81

@@ -1,0 +1,51 @@
+order,database_id,source_db,lat,lon,country,region,role,rain_mm_year,tmax_c,tmin_c,tmean_c,season_rain_mm,mahalanobis,others_in_cell,cell_id
+1,views_4529,views,-16.78,-68.15,Bolivia,South America,faces a gap (253 production cells),521.02,16.87,3.75,10.31,364.50,1.87,0,g4235
+2,cip_2106,cip,-17.98,-68.67,Bolivia,South America,faces a gap (110 production cells),350.23,16.37,2.23,9.30,275.44,2.35,2,g3629
+3,cip_2142,cip,-17.40,-69.07,Bolivia,South America,faces a gap (100 production cells),508.52,16.34,0.57,8.45,396.07,3.19,6,g3944
+4,views_5733,views,-17.85,-60.75,Bolivia,South America,faces a gap (80 production cells),718.67,31.58,21.41,26.49,418.45,2.60,0,g3707
+5,genesys_840,genesys,21.00,-99.13,Mexico,North and Central America,faces a gap (71 production cells),818.65,26.74,16.55,21.64,493.73,1.26,0,g33899
+6,cip_1603,cip,-0.37,-78.52,Ecuador,South America,faces a gap (66 production cells),1630.30,20.55,12.79,16.67,811.23,1.52,5,g11165
+7,cip_975,cip,4.52,-75.68,Colombia,South America,faces a gap (62 production cells),2384.92,26.85,18.35,22.60,1021.19,2.10,5,g12908
+8,genesys_522,genesys,-19.23,-66.33,Bolivia,South America,faces a gap (57 production cells),250.30,18.82,5.77,12.30,171.73,2.29,1,g3257
+9,cip_1219,cip,-10.75,-77.26,Peru,South America,faces a gap (48 production cells),256.86,21.27,14.36,17.81,221.80,4.00,1,g6940
+10,views_12659,views,-45.58,-72.13,Chile,South America,faces a gap (31 production cells),941.32,13.19,5.28,9.23,492.19,2.36,0,g5
+11,cip_2765,cip,-13.09,-73.72,Peru,South America,centre of the envelope,824.62,21.86,11.86,16.86,545.34,0.10,3,g6195
+12,views_6148,views,2.64,-76.99,Colombia,South America,edge of the envelope,3911.04,17.55,10.69,14.12,1770.79,3.49,1,g12457
+13,views_5631,views,-11.00,-66.07,Bolivia,South America,edge of the envelope,1743.02,31.91,24.00,27.95,1048.77,2.65,0,g6888
+14,views_12653,views,-44.87,-72.68,Chile,South America,edge of the envelope,2341.39,12.93,5.97,9.45,1118.86,3.40,3,g8
+15,genesys_215,genesys,25.47,-105.25,Mexico,North and Central America,edge of the envelope,441.26,27.73,11.64,19.68,329.21,3.25,1,g38852
+16,views_5170,views,-16.93,-65.38,Bolivia,South America,edge of the envelope,3666.45,30.46,22.37,26.41,2201.91,3.11,0,g4180
+17,cip_1220,cip,-11.76,-76.30,Peru,South America,inside the envelope,435.52,18.92,10.21,14.57,327.41,1.97,1,g6634
+18,cip_3720,cip,-13.91,-72.23,Peru,South America,inside the envelope,982.43,18.78,6.39,12.58,724.55,1.86,0,g5680
+19,genesys_953,genesys,4.68,-74.52,Colombia,South America,inside the envelope,1356.40,28.04,20.98,24.51,560.00,2.12,0,g12951
+20,cip_1354,cip,-13.66,-70.95,Peru,South America,edge of the envelope,2024.55,17.75,7.40,12.57,1023.48,2.64,3,g5817
+21,genesys_870,genesys,-21.00,-65.58,Bolivia,South America,edge of the envelope,424.41,23.58,8.26,15.92,327.21,2.57,0,g2723
+22,cip_2962,cip,-5.34,-79.49,Peru,South America,inside the envelope,491.81,23.45,14.34,18.90,357.05,1.79,0,g8905
+23,cip_3372,cip,7.51,-72.48,Venezuela,South America,inside the envelope,1430.55,24.13,16.33,20.23,645.82,1.31,1,g14720
+24,genesys_649,genesys,2.77,-76.58,Colombia,South America,inside the envelope,2380.09,23.25,14.82,19.04,1034.27,2.00,1,g12489
+25,views_4300,views,-16.18,-69.08,Bolivia,South America,edge of the envelope,854.03,16.16,9.93,13.05,583.56,2.44,7,g4588
+26,cip_3120,cip,-22.72,-65.70,Argentina,South America,edge of the envelope,404.85,21.34,4.36,12.85,318.50,3.37,3,g2270
+27,cip_2292,cip,-19.47,-65.80,Bolivia,South America,inside the envelope,650.06,20.88,7.43,14.15,484.97,1.70,0,g3169
+28,cip_1978,cip,-15.28,-73.35,Peru,South America,inside the envelope,290.47,21.12,9.21,15.17,230.35,2.04,0,g5060
+29,cip_2314,cip,-34.92,-71.28,Chile,South America,inside the envelope,331.74,24.27,11.96,18.12,232.72,2.07,1,g304
+30,genesys_202,genesys,1.22,-77.20,Colombia,South America,inside the envelope,1311.09,15.95,7.69,11.82,510.80,1.93,0,g12060
+31,views_5358,views,-18.63,-65.18,Bolivia,South America,inside the envelope,777.89,25.60,12.19,18.89,556.39,1.93,0,g3443
+32,cip_2644,cip,-0.75,-78.68,Ecuador,South America,inside the envelope,1166.59,18.91,10.15,14.53,512.69,1.14,0,g10965
+33,views_5140,views,-22.75,-64.33,Bolivia,South America,inside the envelope,682.72,29.80,17.86,23.83,478.16,2.19,2,g2274
+34,views_5317,views,-18.47,-64.12,Bolivia,South America,inside the envelope,418.10,26.46,15.93,21.20,300.39,2.17,1,g3478
+35,genesys_207,genesys,19.17,-99.80,Mexico,North and Central America,inside the envelope,1217.01,23.37,10.85,17.11,862.11,1.93,0,g30814
+36,views_5290,views,-17.18,-62.93,Bolivia,South America,inside the envelope,1114.16,31.08,21.86,26.47,561.12,2.29,1,g4069
+37,views_5401,views,-15.27,-67.07,Bolivia,South America,inside the envelope,1968.30,29.90,21.05,25.47,1122.72,2.24,0,g5065
+38,views_5543,views,-21.92,-63.67,Bolivia,South America,inside the envelope,1149.95,28.70,17.51,23.10,780.05,1.81,3,g2519
+39,cip_2877,cip,-12.73,-75.21,Peru,South America,inside the envelope,716.03,16.54,6.45,11.49,483.82,1.26,0,g6321
+40,cip_2537,cip,-2.57,-79.15,Ecuador,South America,inside the envelope,1053.58,21.46,14.90,18.18,658.85,1.82,0,g10156
+41,views_6805,views,5.97,-75.36,Colombia,South America,edge of the envelope,2404.05,21.72,11.54,16.63,960.91,2.48,1,g13536
+42,views_4778,views,-19.30,-65.55,Bolivia,South America,inside the envelope,572.38,22.43,10.47,16.45,406.49,0.98,0,g3238
+43,cip_2933,cip,-9.69,-77.62,Peru,South America,inside the envelope,728.92,18.98,10.95,14.96,530.98,1.43,0,g7297
+44,genesys_329,genesys,-17.38,-67.47,Bolivia,South America,inside the envelope,380.71,17.95,5.27,11.61,274.30,1.70,2,g3947
+45,genesys_638,genesys,-35.97,-72.35,Chile,South America,inside the envelope,390.87,21.57,11.29,16.43,277.02,1.69,1,g229
+46,cip_569,cip,-17.43,-65.58,Bolivia,South America,inside the envelope,573.40,20.78,13.17,16.97,379.25,2.00,0,g3923
+47,views_6599,views,1.80,-77.16,Colombia,South America,inside the envelope,1607.84,27.22,18.21,22.72,734.64,1.59,2,g12204
+48,cip_3899,cip,-3.35,-79.43,Ecuador,South America,inside the envelope,584.87,25.43,16.66,21.04,394.58,1.88,0,g9770
+49,cip_2520,cip,-3.55,-79.32,Ecuador,South America,inside the envelope,818.49,23.58,14.76,19.17,472.17,0.96,0,g9632
+50,views_7001,views,4.26,-74.00,Colombia,South America,inside the envelope,1651.96,18.21,10.80,14.51,861.17,1.90,0,g12828

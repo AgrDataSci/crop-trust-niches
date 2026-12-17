@@ -1,0 +1,51 @@
+order,database_id,source_db,lat,lon,country,region,role,rain_mm_year,tmax_c,tmin_c,tmean_c,season_rain_mm,mahalanobis,others_in_cell,cell_id
+1,CIP_362,cip,7.50,-72.58,Colombia,South America,faces a gap (68 production cells),1451.93,23.28,15.48,19.38,691.99,1.42,2,g14719
+2,CIP_1310,cip,-6.92,-76.33,Peru,South America,faces a gap (55 production cells),929.02,33.37,24.16,28.76,396.50,1.71,4,g8268
+3,CIP_33,cip,-16.95,-67.90,Bolivia,South America,faces a gap (43 production cells),465.61,18.28,5.54,11.91,313.14,3.41,0,g4173
+4,CIP_509,cip,-0.28,-78.58,Ecuador,South America,faces a gap (26 production cells),1735.17,19.19,11.96,15.57,928.05,2.66,1,g11219
+5,CIP_424,cip,18.65,-70.53,Dominican Rep.,North and Central America,faces a gap (19 production cells),1052.30,27.90,20.90,24.40,450.54,1.12,0,g30209
+6,CIP_1053,cip,-16.33,-68.02,Bolivia,South America,faces a gap (19 production cells),883.05,16.73,7.47,12.10,581.20,2.79,0,g4482
+7,CIP_1689,cip,-8.00,-78.74,Peru,South America,faces a gap (5 production cells),289.82,24.86,15.79,20.32,196.94,1.29,5,g7829
+8,CIP_761,cip,12.30,-84.33,Nicaragua,North and Central America,faces a gap (1 production cells),3617.15,32.68,25.84,29.26,1994.04,2.02,0,g21136
+9,CIP_2194,cip,-5.73,-78.83,Peru,South America,centre of the envelope,1125.95,26.94,18.25,22.59,560.64,0.16,0,g8787
+10,CIP_1907,cip,-13.45,-70.33,Peru,South America,inside the envelope,5132.66,28.96,20.62,24.79,2731.66,1.59,0,g6003
+11,CIP_2799,cip,-4.89,-80.30,Peru,South America,edge of the envelope,271.26,30.77,20.15,25.46,252.17,2.34,0,g9086
+12,CIP_201,cip,-17.73,-66.23,Bolivia,South America,edge of the envelope,434.26,22.90,9.58,16.24,310.77,3.24,6,g3750
+13,CIP_585,cip,-1.54,-78.03,Ecuador,South America,edge of the envelope,5710.49,23.88,15.68,19.78,2312.79,2.26,1,g10580
+14,CIP_114,cip,-10.67,-62.30,Brazil,South America,inside the envelope,2112.66,31.19,22.10,26.64,1283.02,1.10,2,g6977
+15,CIP_1593,cip,-11.85,-76.40,Peru,South America,edge of the envelope,295.11,19.37,11.49,15.43,235.12,2.20,7,g6617
+16,CIP_1863,cip,-9.75,-76.16,Peru,South America,inside the envelope,568.66,22.03,13.89,17.96,348.08,1.42,0,g7278
+17,CIP_2513,cip,-3.61,-80.45,Peru,South America,inside the envelope,439.31,30.64,23.90,27.27,400.60,1.83,1,g9582
+18,CIP_211,cip,-18.66,-64.83,Bolivia,South America,edge of the envelope,620.05,26.10,13.38,19.74,440.24,2.68,1,g3426
+19,CIP_1007,cip,14.71,-91.53,Guatemala,North and Central America,inside the envelope,3393.97,26.07,18.56,22.32,1991.32,1.63,0,g25394
+20,CIP_1927,cip,-9.87,-75.01,Peru,South America,inside the envelope,1867.48,35.19,26.35,30.77,898.61,2.01,0,g7226
+21,CIP_1934,cip,-7.75,-78.10,Peru,South America,edge of the envelope,1030.92,21.73,10.25,15.99,624.83,2.26,0,g7935
+22,CIP_1904,cip,-4.90,-80.10,Peru,South America,inside the envelope,458.24,27.75,18.50,23.13,410.14,0.96,3,g9088
+23,CIP_988,cip,-24.50,-61.58,Argentina,South America,edge of the envelope,760.03,30.73,19.12,24.92,438.45,2.24,3,g1885
+24,CIP_695,cip,8.63,-79.83,Panama,North and Central America,edge of the envelope,1650.35,30.68,25.58,28.13,960.71,2.50,0,g15642
+25,CIP_618,cip,-1.10,-78.49,Ecuador,South America,edge of the envelope,746.18,18.77,10.19,14.48,306.60,2.22,0,g10803
+26,CIP_1040,cip,14.39,-90.69,Guatemala,North and Central America,inside the envelope,2344.29,28.90,18.90,23.90,1540.82,1.14,0,g24769
+27,CIP_800,cip,8.51,-81.08,Panama,North and Central America,edge of the envelope,2227.65,27.50,22.14,24.82,1190.38,2.38,1,g15546
+28,CIP_1675,cip,-9.11,-77.95,Peru,South America,inside the envelope,260.09,21.94,13.89,17.91,195.21,1.72,4,g7499
+29,CIP_138,cip,-27.38,-54.77,Argentina,South America,inside the envelope,2132.06,25.86,16.04,20.95,869.36,1.12,2,g1218
+30,CIP_1043,cip,14.31,-90.95,Guatemala,North and Central America,inside the envelope,4429.81,32.65,22.80,27.73,2679.99,1.86,0,g24701
+31,GNS_49,genesys,19.42,-96.42,Mexico,North and Central America,inside the envelope,906.56,30.22,22.68,26.45,701.96,1.09,7,g31256
+32,CIP_642,cip,-3.33,-79.41,Ecuador,South America,inside the envelope,584.87,25.43,16.66,21.04,394.58,0.64,0,g9770
+33,CIP_319,cip,1.56,-76.93,Colombia,South America,edge of the envelope,1599.13,17.86,9.27,13.57,803.04,2.71,0,g12179
+34,CIP_587,cip,-1.40,-78.22,Ecuador,South America,edge of the envelope,3554.47,19.33,11.28,15.30,1491.78,2.87,2,g10639
+35,CIP_1804,cip,-7.50,-78.50,Peru,South America,inside the envelope,798.51,23.91,12.13,18.02,559.19,2.13,2,g8018
+36,CIP_808,cip,8.23,-81.68,Panama,North and Central America,inside the envelope,3604.73,30.41,24.07,27.24,2089.78,2.05,0,g15292
+37,CIP_542,cip,14.81,-90.90,Guatemala,North and Central America,inside the envelope,1077.67,25.93,15.54,20.73,724.03,1.13,3,g25604
+38,CIP_325,cip,1.46,-77.58,Colombia,South America,edge of the envelope,1956.19,20.85,14.02,17.43,950.62,2.47,3,g12131
+39,CIP_1669,cip,-9.12,-77.74,Peru,South America,inside the envelope,547.09,20.61,11.59,16.10,377.61,1.71,7,g7501
+40,CIP_573,cip,-0.60,-77.87,Ecuador,South America,inside the envelope,3028.29,23.30,15.26,19.28,1267.32,1.85,1,g11055
+41,CIP_531,cip,17.02,-89.33,Guatemala,North and Central America,inside the envelope,1448.52,30.45,19.68,25.06,697.29,1.59,1,g28317
+42,CIP_26,cip,-33.33,-68.03,Argentina,South America,edge of the envelope,330.54,26.61,13.02,19.81,213.70,3.44,1,g485
+43,CIP_1021,cip,4.32,-74.34,Colombia,South America,inside the envelope,1049.59,21.23,13.51,17.37,408.94,1.80,0,g12847
+44,GNS_345,genesys,14.73,-90.12,Guatemala,North and Central America,inside the envelope,880.68,28.86,17.14,23.00,560.50,2.05,1,g25401
+45,CIP_536,cip,15.53,-88.70,Guatemala,North and Central America,inside the envelope,1893.97,32.95,25.36,29.16,894.36,1.60,2,g26611
+46,CIP_590,cip,-2.40,-79.33,Ecuador,South America,inside the envelope,1857.75,29.31,23.60,26.46,1482.05,2.09,0,g10231
+47,CIP_58,cip,-15.91,-52.75,Brazil,South America,edge of the envelope,1382.78,32.55,21.07,26.80,922.48,2.31,0,g4739
+48,CIP_1840,cip,-12.00,-76.30,Peru,South America,edge of the envelope,420.12,18.25,9.65,13.95,327.61,2.32,3,g6564
+49,CIP_2168,cip,-5.22,-80.01,Peru,South America,inside the envelope,481.09,30.56,20.86,25.71,449.59,1.53,0,g8931
+50,CIP_1801,cip,-7.58,-78.75,Peru,South America,inside the envelope,378.00,27.14,16.27,21.70,279.69,1.79,2,g7986

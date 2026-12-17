@@ -1,0 +1,12 @@
+crop,slug,landrace_accessions,landrace_cells,wild_cells,production_cells,gap_cells,gap_share_pct,gap_share_ci_low,gap_share_ci_high,gap_share_season_pct,gaps_closed_by_wild,outside_range_cells,match_within_100km_pct,main_gap_country,main_gap_driver,wild_cells_beyond_landraces_pct,collection_beyond_production_pct,threshold,isolated_accessions
+African rice,african-rice,1296,426,2159,,,,,,,,,,,,17.3,,0.509,4
+Chickpea,chickpea,21367,3806,26,2000.0,65.0,3.2,2.5,4.0,2.9,0.0,14.0,82.0,India,lower night temperature,7.7,72.2,0.155,17
+Common bean,common-bean,8704,2834,28,1966.0,426.0,21.7,19.8,23.5,26.4,2.0,21.0,6.7,India,higher night temperature,7.1,38.6,0.243,63
+Cowpea,cowpea,7515,3122,664,1998.0,37.0,1.9,1.3,2.5,5.5,8.0,0.0,83.1,Niger,lower night temperature,22.3,80.0,0.186,97
+Maize,maize,17487,6878,352,1963.0,311.0,15.8,14.3,17.4,6.1,0.0,8.0,27.0,China,lower day temperature,1.1,22.0,0.17,114
+Pigeonpea,pigeonpea,2560,1216,339,1978.0,35.0,1.8,1.2,2.4,3.0,3.0,3.0,70.1,India,lower day temperature,37.8,55.4,0.366,35
+Potato,potato,3318,1096,1326,1981.0,878.0,44.3,42.1,46.4,43.4,96.0,253.0,6.3,China,lower day temperature,15.2,30.5,0.261,21
+Rice,rice,17057,3289,2159,1906.0,331.0,17.4,15.7,19.2,9.9,95.0,30.0,34.8,China,lower day temperature,19.3,12.3,0.175,40
+Sorghum,sorghum,13908,4992,127,1992.0,252.0,12.7,11.2,14.1,10.8,4.0,4.0,62.2,United States of America,lower night temperature,24.4,17.9,0.167,110
+Sweet potato,sweet-potato,2610,988,1335,1912.0,270.0,14.1,12.5,15.7,3.8,128.0,95.0,0.5,China,lower day temperature,6.2,57.0,0.253,13
+Wheat,wheat,27683,9538,1216,1979.0,179.0,9.0,7.8,10.3,13.9,10.0,7.0,41.1,United States of America,lower night temperature,4.2,27.1,0.132,162

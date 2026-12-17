@@ -1,0 +1,463 @@
+{
+ "crop": {
+  "slug": "wheat",
+  "name": "Wheat",
+  "species": "Triticum aestivum and T. durum",
+  "wild_level": "primary",
+  "has_production": true
+ },
+ "pca": {
+  "variance_share": [
+   0.682,
+   0.302,
+   0.015
+  ],
+  "standardised_with": {
+   "log_rain": {
+    "mean": 2.726,
+    "sd": 0.328
+   },
+   "tmax_c": {
+    "mean": 21.201,
+    "sd": 5.608
+   },
+   "tmin_c": {
+    "mean": 10.372,
+    "sd": 5.215
+   }
+  }
+ },
+ "counts": {
+  "landrace records in file": 54231,
+  "landrace coordinates with 10 or more accessions": 683,
+  "landrace records on those coordinates, dropped": 25997,
+  "landrace records kept": 28234,
+  "wild relative records in file": 82379,
+  "wild relative records outside the primary genepool, left out": 60173,
+  "wild relative records kept (primary genepool, with coordinates)": 11533,
+  "production pixels (MapSPAM 2010, 500 ha or more, all systems)": 2000,
+  "cells with landrace": 9776,
+  "cells with wild": 1233,
+  "cells with production": 2000,
+  "cells of the crop": 12648,
+  "cells usable": 12376,
+  "cells dropped as water-like": 210,
+  "cells without all climate values": 62,
+  "landrace cells usable": 9538,
+  "wild cells usable": 1216,
+  "production cells usable": 1979,
+  "landrace accessions in usable cells": 27683,
+  "wild accessions in usable cells": 11492,
+  "landrace cells under 250 mm per year": 1450
+ },
+ "landrace_countries": {
+  "Turkey": 1255,
+  "Pakistan": 975,
+  "Ethiopia": 817,
+  "Afghanistan": 641,
+  "Iran": 439,
+  "China": 360
+ },
+ "wild_taxa": {
+  "Triticum turgidum subsp. dicoccoides": 3151,
+  "Triticum monococcum subsp. aegilopoides": 3047,
+  "Triticum urartu": 2293,
+  "Triticum monococcum": 1741,
+  "Triticum timopheevii subsp. armeniacum": 900,
+  "Triticum timopheevii": 359
+ },
+ "envelope": {
+  "landrace": {
+   "rain_mm_year": {
+    "min": 0.37,
+    "p05": 149.01,
+    "median": 594.44,
+    "p95": 1563.12,
+    "max": 4507.24
+   },
+   "tmax_c": {
+    "min": 0.84,
+    "p05": 11.62,
+    "median": 21.32,
+    "p95": 30.33,
+    "max": 37.38
+   },
+   "tmin_c": {
+    "min": -8.11,
+    "p05": 1.53,
+    "median": 10.64,
+    "p95": 18.78,
+    "max": 30.19
+   },
+   "season_rain_mm": {
+    "min": 0.24,
+    "p05": 86.78,
+    "median": 299.31,
+    "p95": 1006.25,
+    "max": 4305.13
+   },
+   "season_rain_share_pct": {
+    "min": 35.43,
+    "p05": 39.13,
+    "median": 55.61,
+    "p95": 79.75,
+    "max": 98.09
+   }
+  },
+  "wild": {
+   "rain_mm_year": {
+    "min": 13.14,
+    "p05": 279.42,
+    "median": 556.91,
+    "p95": 1021.56,
+    "max": 1990.82
+   },
+   "tmax_c": {
+    "min": 4.44,
+    "p05": 15.35,
+    "median": 22.14,
+    "p95": 27.02,
+    "max": 34.73
+   },
+   "tmin_c": {
+    "min": -4.22,
+    "p05": 5.3,
+    "median": 10.93,
+    "p95": 16.76,
+    "max": 23.91
+   },
+   "season_rain_mm": {
+    "min": 7.93,
+    "p05": 168.03,
+    "median": 325.27,
+    "p95": 634.99,
+    "max": 1177.66
+   },
+   "season_rain_share_pct": {
+    "min": 36.25,
+    "p05": 40.75,
+    "median": 59.84,
+    "p95": 80.47,
+    "max": 88.42
+   }
+  },
+  "production": {
+   "rain_mm_year": {
+    "min": 0.32,
+    "p05": 273.75,
+    "median": 614.15,
+    "p95": 1280.73,
+    "max": 4539.04
+   },
+   "tmax_c": {
+    "min": 6.68,
+    "p05": 8.56,
+    "median": 18.36,
+    "p95": 32.49,
+    "max": 38.36
+   },
+   "tmin_c": {
+    "min": -3.75,
+    "p05": -1.77,
+    "median": 8.34,
+    "p95": 21.4,
+    "max": 25.58
+   },
+   "season_rain_mm": {
+    "min": 0.25,
+    "p05": 141.51,
+    "median": 278.14,
+    "p95": 941.65,
+    "max": 3497.87
+   },
+   "season_rain_share_pct": {
+    "min": 35.38,
+    "p05": 37.76,
+    "median": 48.26,
+    "p95": 86.17,
+    "max": 99.94
+   }
+  }
+ },
+ "threshold": 0.132,
+ "gaps": {
+  "production_cells": 1979,
+  "gap_cells": 179,
+  "gap_share_pct": 9.0,
+  "gap_share_ci95_pct": [
+   7.8,
+   10.3
+  ],
+  "sensitivity": {
+   "p90": 17.1,
+   "p95": 9.0,
+   "p99": 2.0
+  },
+  "gap_cells_with_wild": 169,
+  "gaps_closed_by_wild": 10,
+  "outside_range_cells": 7,
+  "median_distance": 0.06,
+  "share_within_half_threshold_pct": 56.4,
+  "drivers": {
+   "lower night temperature": 50,
+   "higher day temperature": 30,
+   "lower rainfall": 29,
+   "higher night temperature": 27,
+   "lower day temperature": 25,
+   "higher rainfall": 18
+  },
+  "gap_countries": {
+   "United States of America": 42,
+   "Canada": 27,
+   "India": 17,
+   "China": 14,
+   "Kazakhstan": 12,
+   "Iran": 9
+  },
+  "gap_country_shares": {
+   "United States of America": [
+    42,
+    163
+   ],
+   "Canada": [
+    27,
+    102
+   ],
+   "India": [
+    17,
+    170
+   ],
+   "China": [
+    14,
+    158
+   ],
+   "Kazakhstan": [
+    12,
+    117
+   ],
+   "Iran": [
+    9,
+    52
+   ]
+  },
+  "by_region": {
+   "Europe": {
+    "production_cells": 688,
+    "gaps": 18,
+    "gap_share_pct": 2.6
+   },
+   "South Asia": {
+    "production_cells": 287,
+    "gaps": 34,
+    "gap_share_pct": 11.8
+   },
+   "North and Central America": {
+    "production_cells": 270,
+    "gaps": 73,
+    "gap_share_pct": 27.0
+   },
+   "East Asia": {
+    "production_cells": 161,
+    "gaps": 16,
+    "gap_share_pct": 9.9
+   },
+   "Central Asia": {
+    "production_cells": 147,
+    "gaps": 14,
+    "gap_share_pct": 9.5
+   },
+   "West Asia": {
+    "production_cells": 145,
+    "gaps": 2,
+    "gap_share_pct": 1.4
+   },
+   "Oceania": {
+    "production_cells": 113,
+    "gaps": 6,
+    "gap_share_pct": 5.3
+   },
+   "South America": {
+    "production_cells": 80,
+    "gaps": 5,
+    "gap_share_pct": 6.2
+   },
+   "North Africa": {
+    "production_cells": 67,
+    "gaps": 10,
+    "gap_share_pct": 14.9
+   },
+   "East Africa": {
+    "production_cells": 18,
+    "gaps": 1,
+    "gap_share_pct": 5.6
+   },
+   "Southern Africa": {
+    "production_cells": 3,
+    "gaps": 0,
+    "gap_share_pct": 0.0
+   }
+  },
+  "gap_climate": {
+   "rain_mm_year": [
+    44.735,
+    490.731,
+    4539.043
+   ],
+   "tmax_c": [
+    6.929,
+    21.034,
+    38.361
+   ],
+   "tmin_c": [
+    -3.402,
+    7.428,
+    25.576
+   ]
+  },
+  "season": {
+   "months": 4,
+   "threshold": 0.122,
+   "gap_share_pct": 13.9
+  },
+  "local": {
+   "median_km_to_matching_accession": 126.405,
+   "share_matching_within_100km_pct": 41.1,
+   "share_matching_within_500km_pct": 59.9,
+   "share_matching_only_beyond_500km_pct": 31.0,
+   "far_match_countries": {
+    "United States of America": 121,
+    "Australia": 104,
+    "Canada": 75,
+    "China": 64,
+    "Argentina": 38,
+    "Russia": 33
+   }
+  }
+ },
+ "production_countries": {
+  "Russia": 319,
+  "India": 170,
+  "United States of America": 163,
+  "China": 158,
+  "Kazakhstan": 117,
+  "Australia": 113,
+  "Turkey": 104,
+  "Canada": 102
+ },
+ "collection_beyond_production": {
+  "threshold": 0.196,
+  "landrace_cells": 2583,
+  "share_pct": 27.1,
+  "accessions": 7440,
+  "colder_nights_than_any_production_cell": 59,
+  "wetter_than_any_production_cell": 0,
+  "drier_than_any_production_cell": 0,
+  "hotter_days_than_any_production_cell": 0
+ },
+ "wild": {
+  "cells": 1216,
+  "cells_beyond_landrace_envelope": 51,
+  "share_beyond_pct": 4.2,
+  "beyond_countries": {
+   "Israel": 16,
+   "Iran": 10,
+   "Iraq": 10,
+   "Russia": 3,
+   "Morocco": 2,
+   "Jordan": 2
+  },
+  "range": {
+   "rain_mm_year": [
+    13.142,
+    1990.822
+   ],
+   "tmax_c": [
+    4.444,
+    34.727
+   ],
+   "tmin_c": [
+    -4.219,
+    23.914
+   ]
+  }
+ },
+ "landrace_range": {
+  "rain_mm_year": [
+   0.374,
+   4507.24
+  ],
+  "tmax_c": [
+   0.842,
+   37.382
+  ],
+  "tmin_c": [
+   -8.108,
+   30.188
+  ]
+ },
+ "isolated": {
+  "accessions": 162,
+  "countries": {
+   "India": 20,
+   "Russia": 19,
+   "Ethiopia": 15,
+   "Nepal": 10,
+   "Eritrea": 9,
+   "Iran": 9
+  }
+ },
+ "shortlist": {
+  "n": 50,
+  "roles": {
+   "edge of the envelope": 28,
+   "inside the envelope": 11,
+   "faces a gap": 10,
+   "centre of the envelope": 1
+  },
+  "regions": {
+   "South Asia": 16,
+   "Europe": 12,
+   "West Asia": 6,
+   "East Asia": 5,
+   "East Africa": 5,
+   "North Africa": 4,
+   "Central Asia": 2
+  },
+  "countries": 22,
+  "sources": {
+   "wiews": 10,
+   "usda": 9,
+   "icarda": 9,
+   "genesys": 9,
+   "sansaloni": 9,
+   "kehel": 3,
+   "cimmyt": 1
+  },
+  "range": {
+   "rain_mm_year": [
+    250.099,
+    4318.741
+   ],
+   "tmax_c": [
+    0.842,
+    36.999
+   ],
+   "tmin_c": [
+    -8.108,
+    28.972
+   ]
+  },
+  "max_distance_to_a_selected_cell": 0.783
+ },
+ "settings": {
+  "arid_mm_per_year": 250,
+  "gap_quantile": 0.95,
+  "seed": 20261217,
+  "variables": [
+   "log_rain",
+   "tmax_c",
+   "tmin_c"
+  ],
+  "season_months": 4
+ }
+}

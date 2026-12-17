@@ -1,0 +1,51 @@
+order,database_id,source_db,lat,lon,country,region,role,rain_mm_year,tmax_c,tmin_c,tmean_c,season_rain_mm,mahalanobis,others_in_cell,cell_id
+1,genesys_3469,genesys,34.67,133.90,Japan,East Asia,faces a gap (93 production cells),1246.97,20.33,13.40,16.87,670.48,2.68,1,g47257
+2,genesys_1458,genesys,45.75,126.65,China,East Asia,faces a gap (52 production cells),675.55,11.29,1.25,6.27,511.08,4.03,1,g57101
+3,genesys_20073,genesys,26.97,90.08,Bhutan,South Asia,faces a gap (46 production cells),1757.94,23.39,16.11,19.75,1371.29,1.75,3,g40368
+4,views_24635,views,9.53,78.29,India,South Asia,faces a gap (42 production cells),829.87,34.86,25.26,30.06,497.58,1.60,3,g16876
+5,genesys_19334,genesys,14.35,100.56,Thailand,Southeast Asia,faces a gap (30 production cells),1478.02,33.64,24.86,29.25,890.10,0.98,9,g24755
+6,genesys_15333,genesys,28.38,103.27,China,East Asia,faces a gap (25 production cells),1128.30,16.38,9.61,13.00,788.44,3.49,1,g41727
+7,genesys_3670,genesys,32.33,74.35,Pakistan,South Asia,faces a gap (17 production cells),798.38,30.80,19.70,25.25,561.16,1.13,1,g45290
+8,views_105121,views,25.28,69.43,Pakistan,South Asia,faces a gap (9 production cells),312.60,35.51,22.86,29.18,301.29,2.74,1,g38693
+9,views_104903,views,33.58,70.35,Pakistan,South Asia,faces a gap (9 production cells),611.19,24.11,12.02,18.06,318.37,1.93,0,g46274
+10,genesys_21316,genesys,28.00,67.02,Pakistan,South Asia,faces a gap (8 production cells),251.47,29.04,16.39,22.72,145.07,2.56,3,g41363
+11,genesys_40472,genesys,20.39,102.01,Laos,Southeast Asia,centre of the envelope,1450.17,29.26,19.87,24.56,960.52,0.15,2,g32962
+12,genesys_44374,genesys,25.08,91.17,Bangladesh,South Asia,edge of the envelope,6745.76,30.32,21.85,26.09,5147.43,2.64,3,g38539
+13,genesys_15313,genesys,25.47,91.37,India,South Asia,edge of the envelope,7543.83,20.84,13.59,17.22,5914.88,3.22,5,g38903
+14,genesys_28299,genesys,36.32,72.32,Pakistan,South Asia,edge of the envelope,253.95,17.68,6.00,11.84,160.71,3.48,7,g49191
+15,genesys_3994,genesys,33.00,131.00,Japan,East Asia,edge of the envelope,3113.11,15.53,6.96,11.24,1896.31,3.36,0,g45918
+16,genesys_19592,genesys,4.08,96.25,Indonesia,Southeast Asia,inside the envelope,4266.45,33.08,27.97,30.53,1704.83,2.29,11,g12781
+17,genesys_26664,genesys,26.89,90.32,India,South Asia,inside the envelope,4397.57,25.70,17.67,21.69,3413.71,1.92,1,g40288
+18,genesys_31569,genesys,27.95,85.93,Nepal,South Asia,inside the envelope,3149.26,21.01,11.78,16.40,2626.08,2.47,1,g41296
+19,genesys_3456,genesys,34.50,62.00,Afghanistan,South Asia,edge of the envelope,258.05,24.73,10.91,17.82,204.60,2.86,1,g47088
+20,genesys_6088,genesys,5.95,116.15,Malaysia,Southeast Asia,inside the envelope,2904.62,29.22,23.51,26.36,1227.47,1.90,2,g13534
+21,irri_42505,irri,27.44,89.68,Bhutan,South Asia,edge of the envelope,581.28,15.15,6.21,10.68,432.28,3.54,0,g40788
+22,views_103571,views,28.78,83.72,Nepal,South Asia,edge of the envelope,427.74,19.99,9.38,14.69,252.73,2.67,5,g42064
+23,gbif_275174,gbif,36.09,71.64,Pakistan,South Asia,edge of the envelope,321.09,13.56,3.35,8.46,201.29,4.11,0,g48814
+24,genesys_1523,genesys,31.12,72.82,Pakistan,South Asia,inside the envelope,383.95,31.42,19.90,25.66,252.16,2.04,5,g44278
+25,genesys_1538,genesys,34.62,71.93,Pakistan,South Asia,inside the envelope,852.07,27.50,14.82,21.16,369.75,2.06,9,g47201
+26,genesys_41690,genesys,27.72,86.68,Nepal,South Asia,edge of the envelope,1805.09,13.45,4.71,9.08,1536.27,3.51,1,g41117
+27,views_104894,views,33.80,70.15,Pakistan,South Asia,edge of the envelope,881.87,21.37,8.96,15.17,427.38,2.55,1,g46413
+28,genesys_107,genesys,30.00,70.00,Pakistan,South Asia,inside the envelope,446.72,26.12,15.72,20.92,275.19,1.95,4,g43145
+29,genesys_10411,genesys,11.57,108.99,Vietnam,Southeast Asia,edge of the envelope,746.08,30.48,25.21,27.85,497.57,3.95,5,g20046
+30,views_24550,views,30.52,77.50,India,South Asia,inside the envelope,2209.12,27.53,16.70,22.11,1842.94,1.93,0,g43680
+31,views_8779,views,27.51,86.84,Nepal,South Asia,edge of the envelope,1919.90,18.82,8.99,13.91,1607.64,2.54,1,g40894
+32,genesys_28419,genesys,34.50,73.35,Pakistan,South Asia,edge of the envelope,1474.32,24.58,11.89,18.24,795.42,2.83,16,g47042
+33,genesys_38633,genesys,17.56,96.82,Myanmar,Southeast Asia,inside the envelope,3227.61,33.29,23.60,28.45,2571.61,1.93,5,g28982
+34,genesys_10856,genesys,7.35,125.61,Philippines,Southeast Asia,inside the envelope,2384.94,33.72,27.67,30.69,906.55,2.02,1,g14617
+35,genesys_4231,genesys,5.92,116.75,Malaysia,Southeast Asia,inside the envelope,3350.32,28.72,19.30,24.01,1374.58,1.75,0,g13535
+36,gbif_268001,gbif,27.53,89.95,Bhutan,South Asia,edge of the envelope,665.15,17.64,9.11,13.37,499.30,3.09,0,g40911
+37,genesys_11371,genesys,27.02,89.25,Bhutan,South Asia,inside the envelope,3154.84,22.86,15.27,19.07,2404.09,1.86,14,g40452
+38,genesys_19984,genesys,23.61,79.50,India,South Asia,inside the envelope,1226.76,32.62,21.29,26.96,1088.82,1.53,1,g37047
+39,genesys_14988,genesys,16.61,120.60,Philippines,Southeast Asia,inside the envelope,2590.07,25.20,19.51,22.36,1834.86,2.18,1,g27817
+40,genesys_15000,genesys,9.18,125.65,Philippines,Southeast Asia,inside the envelope,4820.48,30.51,24.94,27.72,2761.48,1.99,13,g16387
+41,gbif_270183,gbif,36.01,75.78,Pakistan,South Asia,edge of the envelope,395.78,10.96,0.93,5.95,196.42,4.42,1,g48764
+42,genesys_57027,genesys,22.92,105.64,Vietnam,Southeast Asia,inside the envelope,1375.61,25.40,18.75,22.08,904.45,2.11,11,g36149
+43,genesys_1737,genesys,23.00,120.20,Taiwan,East Asia,edge of the envelope,1564.50,29.06,23.68,26.37,1189.30,2.72,1,g36368
+44,genesys_31565,genesys,29.43,82.15,Nepal,South Asia,edge of the envelope,852.93,17.50,5.70,11.60,534.15,2.95,3,g42595
+45,genesys_18200,genesys,26.48,87.48,Nepal,South Asia,inside the envelope,2141.49,31.43,21.72,26.57,1686.84,1.09,5,g39903
+46,views_3911,views,27.73,66.69,Pakistan,South Asia,edge of the envelope,285.69,27.82,13.12,20.47,164.26,3.02,5,g41076
+47,genesys_19699,genesys,6.80,80.40,Sri Lanka,South Asia,inside the envelope,5026.15,27.24,20.73,23.99,2482.48,1.86,3,g14155
+48,views_97134,views,21.98,95.28,Myanmar,Southeast Asia,inside the envelope,716.04,33.21,22.34,27.78,479.94,1.42,1,g35080
+49,genesys_12356,genesys,14.09,121.10,Philippines,Southeast Asia,inside the envelope,2125.10,31.17,25.57,28.37,1206.08,2.25,5,g24276
+50,genesys_31562,genesys,29.75,82.53,Nepal,South Asia,edge of the envelope,708.51,14.48,3.01,8.75,410.31,3.44,5,g42842

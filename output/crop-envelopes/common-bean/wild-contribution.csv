@@ -1,0 +1,29 @@
+id,lat,lon,country,region,n_wild,taxa,rain_mm_year,tmax_c,tmin_c,d_landrace,beyond_landraces
+g2210,-22.975,-65.975,Argentina,South America,1,Phaseolus vulgaris var. aborigineus,420.758,20.644,1.662,1.303,True
+g1850,-24.675,-65.475,Argentina,South America,3,Phaseolus vulgaris var. aborigineus,773.817,24.197,14.122,0.264,True
+g1806,-24.925,-65.475,Argentina,South America,4,Phaseolus vulgaris var. aborigineus,736.587,24.963,14.714,0.222,False
+g2077,-23.475,-64.925,Argentina,South America,4,Phaseolus vulgaris var. aborigineus,905.982,24.324,13.693,0.172,False
+g517,-33.075,-63.275,Argentina,South America,1,Phaseolus vulgaris var. aborigineus,919.025,24.822,13.380,0.155,False
+g30289,18.775,-97.725,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,605.701,25.232,11.329,0.110,False
+g2025,-23.675,-64.925,Argentina,South America,1,Phaseolus vulgaris var. aborigineus,919.163,25.865,14.997,0.086,False
+g25333,14.675,-89.825,Guatemala,North and Central America,1,Phaseolus vulgaris var. aborigineus,1113.800,28.496,17.734,0.073,False
+g30234,18.725,-98.975,Mexico,North and Central America,4,Phaseolus vulgaris var. aborigineus,955.044,28.644,15.710,0.000,False
+g30348,18.825,-99.375,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,1104.475,28.192,15.343,0.000,False
+g30352,18.825,-98.725,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,1175.138,26.817,14.564,0.000,False
+g25169,14.575,-90.725,Guatemala,North and Central America,1,Phaseolus vulgaris var. aborigineus,1053.184,26.277,15.603,0.000,False
+g30404,18.875,-98.975,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,1007.685,27.872,15.334,0.000,False
+g30406,18.875,-98.825,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,1005.102,27.037,14.775,0.000,False
+g30471,18.925,-99.025,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,1000.510,27.658,15.198,0.000,False
+g30468,18.925,-99.475,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,1303.798,27.049,14.427,0.000,False
+g30511,18.975,-99.025,Mexico,North and Central America,3,Phaseolus vulgaris var. aborigineus,1207.321,26.424,14.128,0.000,False
+g30512,18.975,-98.975,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,1102.148,26.694,14.466,0.000,False
+g30576,19.025,-99.075,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,1444.633,25.336,12.990,0.000,False
+g30510,18.975,-99.075,Mexico,North and Central America,8,Phaseolus vulgaris var. aborigineus,1232.490,26.767,14.382,0.000,False
+g30577,19.025,-98.975,Mexico,North and Central America,3,Phaseolus vulgaris var. aborigineus,1228.063,25.691,13.510,0.000,False
+g31477,19.575,-103.625,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,1169.902,23.441,11.493,0.000,False
+g32103,19.925,-103.325,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,1143.945,27.107,14.182,0.000,False
+g31727,19.725,-104.175,Mexico,North and Central America,3,Phaseolus vulgaris var. aborigineus,898.671,30.559,17.798,0.000,False
+g32365,20.075,-103.125,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,757.482,27.240,15.285,0.000,False
+g37080,23.675,-104.725,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,736.530,27.317,13.060,0.000,False
+g37576,24.175,-104.675,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,603.015,27.760,12.496,0.000,False
+g37599,24.225,-104.475,Mexico,North and Central America,1,Phaseolus vulgaris var. aborigineus,557.834,28.255,13.087,0.000,False

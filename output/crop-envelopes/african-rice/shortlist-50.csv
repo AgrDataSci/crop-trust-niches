@@ -1,0 +1,51 @@
+order,database_id,source_db,lat,lon,country,region,role,rain_mm_year,tmax_c,tmin_c,tmean_c,season_rain_mm,mahalanobis,others_in_cell,cell_id
+1,gbif_558,gbif,10.23,-4.57,Burkina Faso,West Africa,centre of the envelope,1145.42,34.02,23.51,28.76,836.52,0.08,0,g17702
+2,africe_1052,africe,-9.17,34.52,Tanzania,East Africa,edge of the envelope,1233.86,25.06,15.88,20.47,950.02,5.48,1,g7494
+3,africe_1503,africe,-21.41,47.89,Madagascar,East Africa,edge of the envelope,2871.48,28.70,20.95,24.83,1719.55,2.74,2,g2649
+4,gbif_385,gbif,15.53,-12.92,Mauritania,West Africa,edge of the envelope,424.26,38.63,26.25,32.44,401.46,2.55,0,g26622
+5,africe_1003,africe,6.78,-11.05,Liberia,West Africa,edge of the envelope,3938.02,32.44,26.94,29.69,2518.73,3.41,10,g14079
+6,africe_1669,africe,-13.50,27.60,Zambia,East Africa,edge of the envelope,1156.03,29.80,18.10,23.95,917.43,3.41,1,g5924
+7,africe_1410,africe,-33.61,26.83,South Africa,Southern Africa,edge of the envelope,591.30,24.20,18.34,21.27,229.25,7.25,2,g445
+8,africe_569,africe,10.45,8.20,Nigeria,West Africa,inside the envelope,1497.24,32.14,20.86,26.50,1163.37,1.84,0,g18083
+9,africe_1756,africe,-18.99,30.13,Zimbabwe,East Africa,edge of the envelope,806.80,28.43,15.28,21.86,660.76,5.18,3,g3350
+10,africe_20,africe,8.42,-9.72,Liberia,West Africa,inside the envelope,3224.68,32.69,23.46,28.08,1804.68,1.73,2,g15465
+11,africe_934,africe,12.47,4.22,Nigeria,West Africa,inside the envelope,1021.40,36.62,25.43,31.02,911.60,1.44,4,g21360
+12,africe_1904,africe,14.43,6.02,Niger,West Africa,inside the envelope,470.08,35.82,22.89,29.35,437.52,1.66,5,g24921
+13,africe_810,africe,11.88,-15.85,Guinea-Bissau,West Africa,edge of the envelope,1773.55,33.03,25.61,29.32,1640.45,2.26,2,g20420
+14,genesys_63644,genesys,7.37,12.34,Cameroon,Central Africa,edge of the envelope,1807.08,27.82,16.80,22.31,1172.73,4.33,1,g14639
+15,gbif_257,gbif,7.57,0.67,Togo,West Africa,inside the envelope,1673.30,30.72,22.79,26.76,921.81,2.07,0,g14777
+16,genesys_20720,genesys,14.50,-14.45,Senegal,West Africa,edge of the envelope,626.12,37.69,23.97,30.83,562.60,2.25,3,g24963
+17,africe_456,africe,13.53,-16.42,Gambia,West Africa,edge of the envelope,778.96,34.48,25.91,30.20,730.74,2.61,4,g23197
+18,africe_977,africe,12.00,8.59,Nigeria,West Africa,inside the envelope,1065.88,34.59,21.64,28.12,977.37,2.07,0,g20699
+19,genesys_60971,genesys,3.41,13.17,Cameroon,Central Africa,edge of the envelope,1633.03,28.90,19.76,24.33,801.61,2.85,1,g12636
+20,gbif_478,gbif,9.88,-12.45,Sierra Leone,West Africa,inside the envelope,2124.41,35.16,25.16,30.16,1505.44,1.59,0,g17250
+21,africe_1097,africe,9.27,-13.02,Guinea,West Africa,edge of the envelope,3709.53,33.68,25.52,29.60,2894.46,2.20,8,g16470
+22,africe_1189,africe,10.26,-12.46,Guinea,West Africa,inside the envelope,1896.61,32.84,22.32,27.58,1322.03,1.25,4,g17800
+23,africe_2177,africe,7.50,3.91,Nigeria,West Africa,inside the envelope,1539.94,32.36,24.05,28.21,834.05,1.56,0,g14691
+24,africe_1874,africe,13.17,-3.42,Burkina Faso,West Africa,inside the envelope,775.90,35.87,23.93,29.90,686.24,1.02,0,g22596
+25,gbif_615,gbif,11.81,-12.92,Guinea,West Africa,inside the envelope,2034.80,34.48,23.02,28.75,1637.49,1.93,1,g20365
+26,africe_1532,africe,14.77,-4.68,Mali,West Africa,inside the envelope,417.62,36.77,24.46,30.61,387.33,1.86,0,g25534
+27,genesys_63652,genesys,-6.00,37.55,Tanzania,East Africa,edge of the envelope,1424.25,25.85,17.04,21.44,825.34,4.81,1,g8706
+28,genesys_23837,genesys,10.08,9.03,Nigeria,West Africa,edge of the envelope,1387.63,31.11,19.79,25.45,1041.47,2.39,1,g17529
+29,africe_1109,africe,11.17,4.67,Nigeria,West Africa,inside the envelope,1081.00,35.15,24.79,29.97,875.57,0.81,2,g19356
+30,africe_932,africe,12.31,-16.55,Guinea-Bissau,West Africa,edge of the envelope,1608.98,32.21,26.75,29.48,1508.08,4.04,2,g21137
+31,africe_436,africe,12.87,-14.93,Senegal,West Africa,inside the envelope,1170.85,35.57,23.11,29.34,1044.58,1.70,0,g22037
+32,africe_1374,africe,6.15,0.27,Ghana,West Africa,edge of the envelope,1112.85,32.55,25.37,28.96,556.25,3.02,4,g13644
+33,genesys_23695,genesys,7.45,-6.34,Côte d'Ivoire,West Africa,inside the envelope,1218.38,32.48,22.83,27.66,607.60,0.98,1,g14651
+34,genesys_2088,genesys,7.32,-9.22,Liberia,West Africa,inside the envelope,2440.71,32.81,24.54,28.67,1360.36,1.47,0,g14567
+35,africe_674,africe,9.00,-13.00,Sierra Leone,West Africa,edge of the envelope,3195.39,33.84,27.04,30.44,2345.60,2.87,4,g16092
+36,africe_16,africe,6.18,-9.77,Liberia,West Africa,edge of the envelope,2764.84,32.50,25.84,29.17,1472.33,2.56,5,g13643
+37,africe_1219,africe,13.28,5.42,Nigeria,West Africa,inside the envelope,623.78,36.27,24.98,30.62,564.70,1.44,0,g22785
+38,genesys_23801,genesys,12.33,8.83,Nigeria,West Africa,inside the envelope,696.22,35.10,21.91,28.51,650.05,1.81,3,g21154
+39,genesys_23708,genesys,10.90,-12.56,Guinea,West Africa,edge of the envelope,1958.95,30.01,19.15,24.58,1447.30,2.93,1,g18818
+40,africe_1459,africe,10.65,-9.88,Guinea,West Africa,inside the envelope,1530.77,35.07,23.97,29.52,1093.65,1.16,13,g18502
+41,africe_757,africe,10.20,13.27,Nigeria,West Africa,inside the envelope,1164.67,33.26,21.85,27.56,941.40,1.15,2,g17668
+42,africe_1096,africe,10.58,-12.56,Guinea,West Africa,inside the envelope,1856.23,33.59,23.91,28.75,1300.31,0.77,2,g18335
+43,africe_1868,africe,12.53,-15.71,Senegal,West Africa,inside the envelope,1382.17,34.50,22.60,28.55,1242.03,1.49,4,g21439
+44,genesys_23838,genesys,10.50,4.67,Nigeria,West Africa,inside the envelope,1277.10,34.62,25.67,30.15,1016.38,1.60,3,g18247
+45,genesys_4112,genesys,14.00,-14.00,Senegal,West Africa,inside the envelope,767.82,37.87,24.88,31.37,680.91,2.14,0,g24114
+46,africe_845,africe,9.95,-12.93,Guinea,West Africa,inside the envelope,2210.32,32.23,23.08,27.65,1620.24,1.13,2,g17327
+47,gbif_279,gbif,5.25,-2.13,Ghana,West Africa,inside the envelope,2029.24,31.56,24.18,27.87,919.72,2.07,0,g13202
+48,africe_857,africe,10.35,-14.37,Guinea,West Africa,edge of the envelope,2893.14,32.51,27.43,29.97,2470.00,3.88,4,g17914
+49,africe_522,africe,7.77,15.35,Cameroon,Central Africa,edge of the envelope,1382.73,33.27,20.80,27.03,1073.27,2.31,4,g14949
+50,africe_1087,africe,8.26,-7.77,Côte d'Ivoire,West Africa,inside the envelope,1347.17,32.22,21.82,27.02,798.96,1.13,2,g15346

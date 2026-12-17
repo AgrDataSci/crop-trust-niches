@@ -1,0 +1,1327 @@
+id,lat,lon,country,region,n_wild,taxa,rain_mm_year,tmax_c,tmin_c,d_landrace,beyond_landraces
+g9372,-4.125,-81.025,Peru,South America,1,Solanum candolleanum,224.843,29.027,23.942,2.163,True
+g3554,-18.175,-70.525,Peru,South America,2,Solanum candolleanum,33.731,23.074,17.284,1.680,True
+g3698,-17.825,-70.475,Peru,South America,1,Solanum acaule,44.448,23.446,15.400,1.615,True
+g9352,-4.175,-80.875,Peru,South America,1,Solanum acaule,326.241,29.849,22.190,1.553,True
+g6801,-11.225,-77.425,Peru,South America,1,Solanum acaule,27.688,25.523,20.307,1.536,True
+g725,-31.075,-67.925,Argentina,South America,2,Solanum vernei,149.103,27.071,13.811,1.532,True
+g4587,-16.175,-72.475,Peru,South America,2,Solanum candolleanum,77.030,24.388,14.636,1.463,True
+g9170,-4.625,-80.625,Peru,South America,2,Solanum candolleanum,291.311,30.663,19.543,1.440,True
+g5015,-15.375,-74.375,Peru,South America,4,Solanum acaule,98.541,24.091,16.098,1.313,True
+g9039,-4.975,-80.275,Peru,South America,2,Solanum candolleanum,369.187,30.823,20.072,1.216,True
+g6986,-10.625,-77.675,Peru,South America,2,Solanum candolleanum,32.964,25.824,19.948,1.216,True
+g4444,-16.375,-73.175,Peru,South America,4,Solanum candolleanum,81.066,23.530,18.018,1.208,True
+g4479,-16.325,-72.125,Peru,South America,2,Solanum acaule,83.759,23.035,13.441,1.081,True
+g827,-29.975,-67.475,Argentina,South America,6,Solanum brevicaule,208.361,25.034,13.927,0.988,True
+g50046,36.975,66.325,Afghanistan,South Asia,3,Solanum brevicaule; Solanum candolleanum,225.193,25.983,13.749,0.920,True
+g1,-51.625,-69.225,Argentina,South America,3,Solanum vernei,292.519,13.565,4.923,0.877,True
+g6841,-11.125,-77.325,Peru,South America,1,Solanum candolleanum,43.795,24.995,19.527,0.863,True
+g7481,-9.175,-74.375,Peru,South America,16,Solanum acaule,1733.912,34.377,26.920,0.860,True
+g2,-50.775,-71.475,Argentina,South America,4,Solanum brevicaule,368.080,13.110,3.856,0.852,True
+g4,-46.025,-71.125,Argentina,South America,2,Solanum acaule,184.244,14.637,4.821,0.851,True
+g4105,-17.075,-71.025,Peru,South America,1,Solanum acaule,87.663,20.786,11.642,0.819,True
+g5569,-14.125,-75.675,Peru,South America,19,Solanum acaule; Solanum candolleanum,78.905,27.036,18.105,0.816,True
+g6614,-11.825,-76.625,Peru,South America,1,Solanum acaule,146.573,21.819,15.517,0.815,True
+g7601,-8.825,-74.675,Peru,South America,1,Solanum acaule,1758.220,34.498,26.127,0.770,True
+g5315,-14.725,-72.475,Peru,South America,5,Solanum acaule; Solanum candolleanum,878.450,14.101,1.735,0.758,True
+g2029,-23.625,-66.275,Argentina,South America,7,Solanum infundibuliforme,478.641,20.356,0.954,0.718,True
+g2023,-23.675,-66.275,Argentina,South America,4,Solanum infundibuliforme,487.488,20.195,0.851,0.697,True
+g4081,-17.125,-70.375,Peru,South America,2,Solanum acaule,177.952,16.075,4.752,0.691,True
+g2007,-23.725,-66.175,Argentina,South America,1,Solanum infundibuliforme,522.602,20.253,1.535,0.684,True
+g4051,-17.175,-70.925,Peru,South America,1,Solanum acaule,94.543,21.005,12.429,0.683,True
+g5126,-15.125,-71.625,Peru,South America,4,Solanum acaule,772.871,15.737,1.325,0.676,True
+g2028,-23.625,-66.325,Argentina,South America,5,Solanum infundibuliforme,470.718,20.109,0.823,0.676,True
+g5104,-15.175,-71.775,Peru,South America,9,Solanum acaule; Solanum candolleanum,751.988,15.502,1.434,0.673,True
+g7179,-9.975,-74.775,Peru,South America,2,Solanum candolleanum,1786.517,34.336,25.455,0.662,True
+g2022,-23.675,-66.325,Argentina,South America,5,Solanum brevicaule; Solanum infundibuliforme,475.941,19.969,0.758,0.656,True
+g2176,-23.075,-66.875,Argentina,South America,5,Solanum acaule,259.550,16.747,-0.755,0.654,True
+g8514,-6.375,-75.125,Peru,South America,1,Solanum acaule,1802.630,33.992,25.783,0.632,True
+g4190,-16.875,-70.675,Peru,South America,2,Solanum acaule,192.066,15.465,4.382,0.630,True
+g5043,-15.325,-71.925,Peru,South America,8,Solanum candolleanum,685.398,15.223,0.910,0.627,True
+g1981,-23.875,-66.225,Argentina,South America,2,Solanum brevicaule,532.074,19.731,1.060,0.626,True
+g5152,-15.075,-71.275,Peru,South America,2,Solanum acaule,789.925,16.217,1.429,0.620,True
+g4806,-15.775,-73.325,Peru,South America,2,Solanum candolleanum,126.682,23.264,12.966,0.610,True
+g2210,-22.975,-65.975,Argentina,South America,2,Solanum infundibuliforme,420.758,20.644,1.662,0.605,True
+g8051,-7.375,-78.975,Peru,South America,8,Solanum acaule,330.255,23.716,14.721,0.605,True
+g2255,-22.775,-66.025,Argentina,South America,2,Solanum infundibuliforme,351.654,20.515,1.577,0.603,True
+g7262,-9.775,-74.775,Peru,South America,23,Solanum acaule; Solanum candolleanum,1577.529,34.218,25.565,0.596,True
+g2296,-22.625,-66.325,Argentina,South America,1,Solanum acaule,274.500,19.823,2.080,0.587,True
+g2389,-22.275,-66.475,Argentina,South America,2,Solanum acaule; Solanum infundibuliforme,245.037,19.563,1.639,0.585,True
+g1970,-23.925,-66.325,Argentina,South America,36,Solanum brevicaule; Solanum infundibuliforme,544.932,19.265,0.896,0.583,True
+g2250,-22.825,-65.975,Argentina,South America,5,Solanum acaule,372.701,20.737,1.808,0.582,True
+g2097,-23.375,-65.925,Argentina,South America,1,Solanum brevicaule,534.242,21.062,3.223,0.580,True
+g2390,-22.275,-66.425,Argentina,South America,3,Solanum infundibuliforme,250.829,19.877,1.872,0.576,True
+g973,-28.575,-68.125,Argentina,South America,5,Solanum brevicaule,246.340,23.793,12.288,0.576,True
+g6571,-11.975,-72.975,Peru,South America,1,Solanum candolleanum,3941.660,34.018,25.425,0.575,True
+g2391,-22.275,-66.375,Argentina,South America,1,Solanum acaule,252.917,20.172,2.084,0.566,True
+g887,-29.225,-68.675,Argentina,South America,2,Solanum acaule,184.541,21.943,8.526,0.563,True
+g2047,-23.575,-65.825,Argentina,South America,5,Solanum acaule,609.475,21.038,4.703,0.563,True
+g6044,-13.325,-75.725,Peru,South America,4,Solanum candolleanum,207.798,22.283,15.785,0.558,True
+g2412,-22.225,-66.425,Argentina,South America,9,Solanum infundibuliforme,250.942,19.958,2.019,0.557,True
+g2414,-22.225,-66.325,Argentina,South America,36,Solanum acaule; Solanum infundibuliforme,254.529,20.525,2.433,0.554,True
+g2269,-22.725,-66.075,Argentina,South America,1,Solanum infundibuliforme,326.090,20.454,1.751,0.550,True
+g2284,-22.675,-66.025,Argentina,South America,5,Solanum acaule; Solanum vernei,330.165,20.603,1.790,0.549,True
+g2415,-22.225,-66.225,Argentina,South America,1,Solanum acaule,266.936,20.969,2.799,0.547,True
+g2454,-22.125,-66.275,Argentina,South America,17,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,257.672,20.932,3.274,0.545,True
+g2413,-22.225,-66.375,Argentina,South America,10,Solanum acaule; Solanum infundibuliforme,251.411,20.253,2.238,0.541,True
+g5195,-14.975,-71.625,Peru,South America,4,Solanum candolleanum,830.358,16.146,1.694,0.538,True
+g5193,-14.975,-74.375,Peru,South America,2,Solanum candolleanum,230.448,22.692,12.248,0.529,True
+g4417,-16.425,-71.525,Peru,South America,1,Solanum acaule,111.523,20.460,9.893,0.526,True
+g2328,-22.475,-66.225,Argentina,South America,1,Solanum acaule,270.545,20.655,2.652,0.525,True
+g2473,-22.075,-66.225,Argentina,South America,8,Solanum infundibuliforme,259.327,21.176,3.797,0.522,True
+g5222,-14.925,-71.625,Peru,South America,5,Solanum acaule,871.083,16.249,1.683,0.521,True
+g2472,-22.075,-66.275,Argentina,South America,1,Solanum acaule,251.837,21.029,3.627,0.518,True
+g8052,-7.375,-78.925,Peru,South America,1,Solanum acaule,379.290,23.832,14.533,0.499,True
+g907,-29.075,-66.575,Argentina,South America,1,Solanum brevicaule,459.156,28.112,17.086,0.498,True
+g2416,-22.225,-66.175,Argentina,South America,2,Solanum acaule,275.074,21.051,2.953,0.496,True
+g5719,-13.825,-70.225,Peru,South America,4,Solanum acaule; Solanum candolleanum,3048.919,20.104,11.223,0.494,True
+g2312,-22.525,-66.225,Argentina,South America,4,Solanum acaule,281.350,20.476,2.485,0.494,True
+g7580,-8.875,-76.225,Peru,South America,5,Solanum candolleanum,2890.143,28.083,19.057,0.492,True
+g9463,-3.925,-80.575,Peru,South America,1,Solanum acaule,616.315,31.227,23.222,0.491,True
+g2337,-22.425,-66.175,Argentina,South America,15,Solanum acaule; Solanum infundibuliforme,281.094,20.802,2.649,0.488,True
+g8767,-5.825,-74.625,Peru,South America,2,Solanum candolleanum,1240.803,33.160,25.518,0.487,True
+g5293,-14.775,-71.675,Peru,South America,3,Solanum acaule,955.536,16.715,1.945,0.481,True
+g281,-35.275,-69.425,Argentina,South America,4,Solanum brevicaule,235.365,21.130,6.919,0.474,True
+g1163,-27.575,-67.125,Argentina,South America,7,Solanum brevicaule,402.215,24.328,13.355,0.469,True
+g2483,-22.025,-66.225,Argentina,South America,1,Solanum infundibuliforme,262.025,21.221,4.106,0.466,True
+g5316,-14.725,-71.475,Peru,South America,1,Solanum acaule,821.360,17.463,2.397,0.466,True
+g2329,-22.475,-66.175,Argentina,South America,13,Solanum acaule,288.535,20.743,2.614,0.461,True
+g5170,-15.025,-69.375,Peru,South America,2,Solanum acaule,775.802,15.149,3.135,0.461,True
+g5334,-14.675,-71.975,Peru,South America,2,Solanum brevicaule,1066.390,16.601,2.602,0.461,True
+g5294,-14.775,-71.425,Peru,South America,15,Solanum acaule; Solanum candolleanum,761.686,17.469,2.373,0.460,True
+g2145,-23.175,-65.675,Argentina,South America,22,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme; Solanum vernei,536.660,21.302,4.908,0.460,True
+g4837,-15.725,-70.775,Peru,South America,4,Solanum acaule,624.748,16.082,1.986,0.459,True
+g2497,-21.975,-66.225,Argentina,South America,3,Solanum infundibuliforme,254.524,21.306,4.512,0.457,True
+g2125,-23.225,-65.675,Argentina,South America,11,Solanum acaule; Solanum infundibuliforme,553.225,21.291,4.975,0.452,True
+g2348,-22.375,-66.125,Argentina,South America,1,Solanum infundibuliforme,292.475,20.951,2.735,0.448,True
+g1882,-24.475,-66.225,Argentina,South America,7,Solanum acaule,752.060,17.222,2.299,0.448,True
+g5168,-15.025,-71.125,Peru,South America,2,Solanum acaule,773.782,17.081,2.369,0.443,True
+g1156,-27.625,-66.975,Argentina,South America,2,Solanum brevicaule,354.594,24.965,13.789,0.442,True
+g2338,-22.425,-66.125,Argentina,South America,1,Solanum infundibuliforme,297.988,20.886,2.650,0.439,True
+g5333,-14.675,-72.025,Peru,South America,2,Solanum acaule,1071.398,16.688,2.819,0.439,True
+g4002,-17.275,-70.225,Peru,South America,2,Solanum acaule,121.699,17.617,6.529,0.438,True
+g1909,-24.275,-66.325,Argentina,South America,13,Solanum brevicaule,624.945,17.736,1.333,0.433,True
+g4418,-16.425,-71.475,Peru,South America,1,Solanum candolleanum,116.058,20.166,9.479,0.432,True
+g2392,-22.275,-66.075,Argentina,South America,2,Solanum acaule,292.014,21.164,3.037,0.432,True
+g6900,-10.925,-77.075,Peru,South America,1,Solanum acaule,226.008,22.425,15.412,0.431,True
+g2368,-22.325,-66.075,Argentina,South America,2,Solanum infundibuliforme,297.559,21.099,2.908,0.424,True
+g5317,-14.725,-71.425,Peru,South America,4,Solanum acaule,752.238,17.549,2.599,0.421,True
+g4613,-16.125,-70.525,Peru,South America,1,Solanum candolleanum,444.254,15.709,2.414,0.416,True
+g4864,-15.675,-71.425,Peru,South America,2,Solanum acaule,430.992,15.891,1.830,0.416,True
+g4480,-16.325,-71.475,Peru,South America,3,Solanum acaule,233.312,19.196,8.142,0.416,True
+g5169,-15.025,-71.025,Peru,South America,5,Solanum acaule; Solanum candolleanum,760.981,16.978,2.441,0.413,True
+g1002,-28.425,-67.525,Argentina,South America,1,Solanum vernei,318.539,24.962,13.673,0.409,True
+g4943,-15.525,-73.575,Peru,South America,6,Solanum acaule,179.872,21.829,10.759,0.407,True
+g1164,-27.575,-67.075,Argentina,South America,3,Solanum brevicaule,380.359,24.391,13.407,0.403,True
+g1867,-24.525,-66.225,Argentina,South America,2,Solanum brevicaule,768.165,17.101,2.567,0.400,True
+g1747,-25.125,-59.825,Argentina,South America,2,Solanum brevicaule,1169.245,30.147,19.399,0.395,True
+g2304,-22.575,-65.875,Argentina,South America,1,Solanum infundibuliforme,344.225,21.056,2.791,0.395,True
+g4888,-15.625,-71.425,Peru,South America,4,Solanum acaule,433.761,15.833,1.629,0.395,True
+g5171,-15.025,-69.325,Bolivia,South America,4,Solanum acaule,783.100,15.274,3.575,0.395,True
+g2313,-22.525,-65.875,Argentina,South America,2,Solanum infundibuliforme,338.374,21.071,2.866,0.386,True
+g4916,-15.575,-71.125,Peru,South America,2,Solanum acaule,593.406,15.523,1.310,0.385,True
+g2393,-22.275,-66.025,Argentina,South America,4,Solanum acaule,308.649,21.251,3.171,0.383,True
+g5335,-14.675,-71.575,Peru,South America,1,Solanum acaule,868.278,17.233,2.575,0.380,True
+g964,-28.675,-67.525,Argentina,South America,3,Solanum brevicaule,359.190,23.958,13.556,0.379,True
+g4808,-15.775,-71.325,Peru,South America,2,Solanum candolleanum,413.463,15.704,1.578,0.378,True
+g2484,-22.025,-66.175,Argentina,South America,3,Solanum brevicaule,274.083,21.310,4.289,0.375,True
+g2087,-23.425,-65.625,Argentina,South America,1,Solanum brevicaule,637.976,21.269,5.757,0.371,True
+g4942,-15.525,-73.625,Peru,South America,4,Solanum brevicaule; Solanum candolleanum,184.562,21.851,10.873,0.370,True
+g1901,-24.325,-66.125,Argentina,South America,15,Solanum acaule; Solanum brevicaule,714.564,18.542,2.999,0.368,True
+g5061,-15.275,-72.175,Peru,South America,6,Solanum candolleanum,543.727,15.013,1.120,0.362,True
+g2524,-21.875,-66.225,Argentina,South America,5,Solanum infundibuliforme,254.819,21.068,5.038,0.361,True
+g2474,-22.075,-66.125,Argentina,South America,7,Solanum acaule,280.365,21.354,4.152,0.360,True
+g2512,-21.925,-66.175,Argentina,South America,2,Solanum acaule,264.995,21.275,4.938,0.360,True
+g670,-31.775,-69.075,Argentina,South America,2,Solanum brevicaule,186.507,21.669,9.835,0.356,True
+g6242,-12.975,-74.975,Peru,South America,4,Solanum candolleanum,884.403,15.201,4.964,0.354,True
+g4865,-15.675,-70.625,Peru,South America,2,Solanum acaule,646.457,16.256,2.452,0.353,True
+g6251,-12.975,-71.275,Peru,South America,1,Solanum candolleanum,2931.694,29.640,21.532,0.352,True
+g1883,-24.475,-66.175,Argentina,South America,6,Solanum acaule,764.598,17.672,2.973,0.347,True
+g5402,-14.475,-70.375,Peru,South America,6,Solanum acaule; Solanum candolleanum,771.608,16.961,2.843,0.345,True
+g6739,-11.425,-75.675,Peru,South America,1,Solanum candolleanum,345.090,18.307,10.090,0.344,True
+g3477,-18.475,-64.175,Bolivia,South America,7,Solanum brevicaule; Solanum candolleanum,524.401,26.503,15.831,0.344,True
+g5437,-14.375,-74.775,Peru,South America,1,Solanum acaule,262.438,21.756,12.863,0.343,True
+g4749,-15.875,-70.725,Peru,South America,1,Solanum acaule,555.484,15.721,1.728,0.334,True
+g2369,-22.325,-65.875,Argentina,South America,1,Solanum acaule,335.272,21.470,3.707,0.332,True
+g5364,-14.575,-71.575,Peru,South America,2,Solanum candolleanum,821.080,16.977,2.896,0.329,True
+g2475,-22.075,-66.075,Argentina,South America,1,Solanum brevicaule,280.534,21.440,4.327,0.327,True
+g2048,-23.575,-65.675,Argentina,South America,1,Solanum acaule,640.484,21.124,5.940,0.325,True
+g4781,-15.825,-70.475,Peru,South America,1,Solanum acaule,592.056,16.298,2.474,0.323,True
+g5167,-15.025,-73.625,Peru,South America,3,Solanum acaule,540.023,19.252,6.739,0.321,True
+g963,-28.675,-67.725,Argentina,South America,14,Solanum brevicaule,442.517,23.841,13.272,0.317,True
+g2485,-22.025,-66.125,Argentina,South America,5,Solanum acaule; Solanum infundibuliforme,279.169,21.415,4.488,0.316,True
+g7554,-8.975,-76.225,Peru,South America,5,Solanum acaule,2679.126,27.734,18.724,0.316,True
+g933,-28.925,-67.525,Argentina,South America,2,Solanum brevicaule,350.138,22.430,12.393,0.315,True
+g2513,-21.925,-66.125,Argentina,South America,5,Solanum acaule,272.222,21.400,5.135,0.312,True
+g2525,-21.875,-66.175,Argentina,South America,97,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,266.256,21.179,5.209,0.311,True
+g2526,-21.875,-66.125,Argentina,South America,19,Solanum acaule; Solanum infundibuliforme,269.131,21.285,5.372,0.307,True
+g2651,-21.375,-65.925,Bolivia,South America,1,Solanum brevicaule,278.463,21.718,6.222,0.307,True
+g5366,-14.575,-70.675,Peru,South America,4,Solanum acaule,863.434,17.610,3.468,0.304,True
+g4648,-16.075,-71.475,Peru,South America,1,Solanum brevicaule,283.701,17.013,5.023,0.302,True
+g8604,-6.175,-79.475,Peru,South America,1,Solanum candolleanum,457.121,25.620,16.632,0.302,True
+g994,-28.475,-65.775,Argentina,South America,1,Solanum brevicaule,472.729,26.556,15.045,0.300,True
+g4056,-17.175,-67.325,Bolivia,South America,3,Solanum acaule,506.691,18.105,7.190,0.298,True
+g5016,-15.375,-73.925,Peru,South America,2,Solanum acaule; Solanum brevicaule,255.071,20.992,9.983,0.297,True
+g1935,-24.075,-65.675,Argentina,South America,9,Solanum acaule; Solanum brevicaule,879.627,21.045,8.666,0.296,True
+g1380,-26.775,-66.825,Argentina,South America,3,Solanum acaule,544.456,19.307,6.291,0.295,True
+g6585,-11.925,-76.425,Peru,South America,28,Solanum acaule; Solanum candolleanum,298.726,19.215,11.652,0.293,True
+g5735,-13.775,-70.175,Peru,South America,2,Solanum acaule,3145.777,22.730,14.388,0.292,True
+g6284,-12.875,-72.675,Peru,South America,1,Solanum candolleanum,1283.042,26.906,17.901,0.292,True
+g2618,-21.475,-65.975,Bolivia,South America,6,Solanum acaule; Solanum brevicaule,276.705,21.485,5.730,0.292,True
+g3886,-17.475,-66.775,Bolivia,South America,2,Solanum acaule,574.278,19.607,7.181,0.290,True
+g1868,-24.525,-66.175,Argentina,South America,24,Solanum acaule; Solanum brevicaule,779.441,17.582,3.242,0.290,True
+g2026,-23.675,-63.375,Argentina,South America,2,Solanum acaule,764.447,31.105,19.494,0.289,True
+g9361,-4.175,-72.825,Peru,South America,2,Solanum candolleanum,2337.248,31.151,23.379,0.287,True
+g2126,-23.225,-65.525,Argentina,South America,1,Solanum acaule,589.980,21.746,6.517,0.284,True
+g6563,-11.975,-76.375,Peru,South America,2,Solanum candolleanum,299.667,19.122,11.321,0.280,True
+g948,-28.825,-67.625,Argentina,South America,2,Solanum brevicaule,465.170,23.285,13.097,0.280,True
+g4057,-17.175,-67.225,Bolivia,South America,13,Solanum acaule; Solanum candolleanum,525.549,18.456,7.587,0.277,True
+g3803,-17.625,-66.725,Bolivia,South America,8,Solanum acaule; Solanum brevicaule,541.951,19.453,6.800,0.275,True
+g2231,-22.925,-65.575,Argentina,South America,3,Solanum acaule; Solanum infundibuliforme,461.090,21.694,5.952,0.275,True
+g1902,-24.325,-66.075,Argentina,South America,35,Solanum acaule; Solanum brevicaule,723.827,18.841,3.661,0.274,True
+g5365,-14.575,-70.775,Peru,South America,8,Solanum acaule; Solanum candolleanum,959.795,17.430,3.450,0.274,True
+g714,-31.225,-66.725,Argentina,South America,1,Solanum brevicaule,391.185,27.148,15.100,0.273,True
+g1871,-24.525,-61.325,Argentina,South America,2,Solanum brevicaule,785.548,30.805,19.343,0.272,True
+g4026,-17.225,-67.125,Bolivia,South America,1,Solanum acaule,570.224,18.578,7.060,0.272,True
+g556,-32.825,-61.275,Argentina,South America,2,Solanum brevicaule,923.056,24.928,13.718,0.271,True
+g9464,-3.925,-80.475,Peru,South America,1,Solanum candolleanum,693.539,30.570,21.896,0.271,True
+g5336,-14.675,-70.525,Peru,South America,2,Solanum acaule,721.539,17.833,3.383,0.271,True
+g3466,-18.525,-64.175,Bolivia,South America,1,Solanum brevicaule,554.214,26.444,15.632,0.270,True
+g517,-33.075,-63.275,Argentina,South America,5,Solanum berthaultii; Solanum vernei,919.025,24.822,13.380,0.270,True
+g3343,-18.975,-63.975,Bolivia,South America,2,Solanum berthaultii,1458.361,28.062,16.948,0.270,True
+g8869,-5.425,-78.475,Peru,South America,1,Solanum candolleanum,1484.320,28.718,19.616,0.270,True
+g6344,-12.675,-72.625,Peru,South America,1,Solanum acaule,1568.473,28.738,19.534,0.269,True
+g5196,-14.975,-69.975,Peru,South America,4,Solanum acaule; Solanum candolleanum,637.378,18.236,3.826,0.269,True
+g3042,-19.825,-67.625,Bolivia,South America,1,Solanum brevicaule,241.425,19.691,4.748,0.269,True
+g236,-35.925,-61.525,Argentina,South America,2,Solanum brevicaule,930.522,23.038,11.684,0.267,True
+g5474,-14.325,-71.025,Peru,South America,2,Solanum candolleanum,765.638,16.513,3.227,0.265,True
+g3751,-17.725,-65.625,Bolivia,South America,1,Solanum acaule,460.715,21.560,11.203,0.264,True
+g4866,-15.675,-70.525,Peru,South America,1,Solanum acaule,652.221,16.532,2.807,0.264,True
+g4065,-17.175,-65.575,Bolivia,South America,1,Solanum acaule,1770.185,25.101,18.156,0.264,True
+g1706,-25.225,-66.475,Argentina,South America,2,Solanum brevicaule,740.322,19.708,6.441,0.262,True
+g1304,-27.025,-65.325,Argentina,South America,1,Solanum vernei,1260.161,26.647,16.649,0.261,True
+g2547,-21.775,-65.525,Bolivia,South America,7,Solanum brevicaule; Solanum infundibuliforme,357.508,23.142,8.137,0.261,False
+g10331,-2.125,-78.725,Ecuador,South America,2,Solanum acaule,493.049,18.378,8.659,0.261,False
+g2441,-22.175,-65.375,Argentina,South America,6,Solanum acaule,375.782,22.262,9.023,0.259,False
+g1404,-26.725,-65.725,Argentina,South America,3,Solanum acaule,1472.594,22.770,12.191,0.258,False
+g2527,-21.875,-66.075,Argentina,South America,9,Solanum acaule,282.103,21.452,5.596,0.257,False
+g4257,-16.725,-67.925,Bolivia,South America,1,Solanum infundibuliforme,536.299,18.725,6.932,0.256,False
+g4964,-15.475,-70.125,Peru,South America,12,Solanum acaule; Solanum candolleanum,589.788,18.408,4.869,0.255,False
+g7175,-9.975,-76.475,Peru,South America,1,Solanum acaule,519.531,18.142,8.747,0.255,False
+g1188,-27.475,-67.075,Argentina,South America,6,Solanum brevicaule,461.385,23.725,12.807,0.254,False
+g2034,-23.625,-65.275,Argentina,South America,1,Solanum acaule,939.307,23.283,11.526,0.254,False
+g2063,-23.525,-64.925,Argentina,South America,2,Solanum acaule,942.516,24.620,13.913,0.253,False
+g4555,-16.225,-68.875,Bolivia,South America,8,Solanum acaule; Solanum brevicaule,717.441,16.340,9.339,0.253,False
+g2350,-22.375,-65.575,Argentina,South America,2,Solanum infundibuliforme,374.660,21.805,6.415,0.252,False
+g1958,-23.975,-65.625,Argentina,South America,31,Solanum acaule; Solanum brevicaule; Solanum vernei,836.876,21.093,8.857,0.252,False
+g5346,-14.625,-74.325,Peru,South America,1,Solanum acaule,575.034,19.176,6.514,0.252,False
+g1785,-24.975,-66.375,Argentina,South America,1,Solanum brevicaule,909.219,19.590,6.683,0.251,False
+g2476,-22.075,-66.025,Argentina,South America,2,Solanum brevicaule,290.487,21.536,4.512,0.250,False
+g6632,-11.775,-76.575,Peru,South America,3,Solanum acaule,300.856,19.570,12.724,0.248,False
+g1383,-26.775,-65.725,Argentina,South America,26,Solanum acaule; Solanum vernei,1437.191,22.927,12.454,0.248,False
+g4706,-15.975,-71.325,Peru,South America,2,Solanum acaule,377.142,15.530,2.441,0.248,False
+g2620,-21.475,-65.575,Bolivia,South America,3,Solanum brevicaule,341.430,23.646,8.273,0.248,False
+g1891,-24.425,-64.475,Argentina,South America,2,Solanum brevicaule,1042.578,28.164,16.483,0.247,False
+g6645,-11.725,-76.275,Peru,South America,6,Solanum acaule; Solanum candolleanum,478.729,18.121,8.923,0.247,False
+g2134,-23.225,-63.925,Argentina,South America,1,Solanum berthaultii,788.877,30.828,18.821,0.245,False
+g6584,-11.925,-76.525,Peru,South America,1,Solanum acaule,231.212,21.676,14.854,0.245,False
+g2055,-23.575,-65.225,Argentina,South America,10,Solanum acaule; Solanum vernei,941.784,23.256,11.430,0.244,False
+g4731,-15.925,-70.275,Peru,South America,4,Solanum candolleanum,624.534,16.410,2.923,0.244,False
+g5064,-15.275,-68.175,Bolivia,South America,6,Solanum acaule; Solanum brevicaule,1606.813,27.912,19.340,0.244,False
+g5775,-13.725,-62.475,Bolivia,South America,1,Solanum berthaultii,1724.256,31.039,22.013,0.244,False
+g2349,-22.375,-65.625,Argentina,South America,9,Solanum acaule; Solanum infundibuliforme,362.110,21.663,5.686,0.243,False
+g2514,-21.925,-66.075,Argentina,South America,7,Solanum brevicaule; Solanum infundibuliforme,280.983,21.548,5.358,0.242,False
+g1605,-25.775,-66.375,Argentina,South America,2,Solanum brevicaule,746.044,20.101,6.971,0.242,False
+g2650,-21.375,-66.075,Bolivia,South America,1,Solanum acaule,265.512,20.798,5.368,0.239,False
+g5700,-13.875,-69.325,Peru,South America,1,Solanum acaule,2425.905,25.348,16.828,0.237,False
+g4807,-15.775,-72.175,Peru,South America,2,Solanum acaule,220.305,18.457,6.412,0.237,False
+g2049,-23.575,-65.625,Argentina,South America,5,Solanum brevicaule; Solanum infundibuliforme,659.853,21.141,6.375,0.236,False
+g5224,-14.925,-70.175,Peru,South America,9,Solanum acaule; Solanum brevicaule,611.277,18.528,4.153,0.234,False
+g1982,-23.875,-65.775,Argentina,South America,5,Solanum acaule,674.082,20.820,6.387,0.233,False
+g5363,-14.575,-71.925,Peru,South America,5,Solanum candolleanum,1037.370,17.346,3.567,0.233,False
+g1817,-24.825,-66.175,Argentina,South America,6,Solanum brevicaule,728.060,19.460,6.599,0.233,False
+g2438,-22.175,-65.925,Argentina,South America,1,Solanum acaule,313.863,21.660,4.256,0.233,False
+g4556,-16.225,-68.825,Bolivia,South America,2,Solanum brevicaule,674.487,16.406,8.989,0.232,False
+g6263,-12.925,-75.775,Peru,South America,2,Solanum candolleanum,311.219,19.178,11.747,0.231,False
+g2700,-21.125,-65.675,Bolivia,South America,4,Solanum brevicaule,352.555,23.094,8.079,0.231,False
+g4159,-16.975,-64.975,Bolivia,South America,8,Solanum berthaultii; Solanum brevicaule,3080.150,31.838,23.835,0.231,False
+g5295,-14.775,-69.075,Bolivia,South America,4,Solanum acaule; Solanum candolleanum,1806.034,18.326,9.968,0.230,False
+g2498,-21.975,-66.075,Argentina,South America,2,Solanum acaule,281.972,21.638,5.113,0.229,False
+g932,-28.925,-67.675,Argentina,South America,8,Solanum acaule; Solanum brevicaule,864.894,23.171,13.056,0.228,False
+g7296,-9.675,-77.825,Peru,South America,3,Solanum acaule,402.467,20.641,13.802,0.227,False
+g3945,-17.375,-68.825,Bolivia,South America,1,Solanum candolleanum,501.871,17.274,1.709,0.226,False
+g6425,-12.375,-75.925,Peru,South America,2,Solanum candolleanum,548.916,17.733,9.109,0.226,False
+g2152,-23.175,-65.025,Argentina,South America,15,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme; Solanum vernei,868.804,23.407,12.810,0.224,False
+g1248,-27.225,-66.125,Argentina,South America,1,Solanum vernei,1068.138,23.137,11.861,0.224,False
+g7020,-10.475,-77.175,Peru,South America,2,Solanum acaule,402.780,20.645,11.998,0.223,False
+g3493,-18.425,-65.225,Bolivia,South America,2,Solanum berthaultii,693.884,25.744,12.402,0.223,False
+g2132,-23.225,-65.025,Argentina,South America,2,Solanum brevicaule,873.556,23.426,12.757,0.223,False
+g3441,-18.625,-66.375,Bolivia,South America,2,Solanum brevicaule,369.155,19.893,7.140,0.222,False
+g2098,-23.375,-65.525,Argentina,South America,1,Solanum brevicaule,644.844,21.680,6.762,0.222,False
+g301,-34.975,-62.975,Argentina,South America,1,Solanum acaule,938.180,23.539,11.920,0.222,False
+g6711,-11.475,-76.725,Peru,South America,1,Solanum acaule,360.736,19.773,13.451,0.220,False
+g2259,-22.775,-64.925,Argentina,South America,1,Solanum berthaultii,716.947,24.097,14.180,0.220,False
+g2056,-23.575,-65.175,Argentina,South America,50,Solanum acaule; Solanum okadae; Solanum vernei,945.962,23.510,11.919,0.218,False
+g6972,-10.675,-76.075,Peru,South America,10,Solanum acaule; Solanum candolleanum,1295.349,17.737,8.083,0.218,False
+g3804,-17.625,-66.675,Bolivia,South America,2,Solanum berthaultii,548.781,19.726,7.012,0.218,False
+g2546,-21.775,-66.225,Bolivia,South America,1,Solanum infundibuliforme,266.674,20.763,5.498,0.217,False
+g1660,-25.425,-66.275,Argentina,South America,1,Solanum brevicaule,629.236,23.166,9.786,0.217,False
+g1998,-23.825,-65.175,Argentina,South America,2,Solanum brevicaule,950.525,25.200,14.717,0.216,False
+g4924,-15.575,-68.525,Bolivia,South America,3,Solanum candolleanum,1301.972,20.072,11.780,0.215,False
+g1165,-27.575,-66.325,Argentina,South America,2,Solanum vernei,362.921,23.796,12.280,0.215,False
+g4649,-16.075,-71.225,Peru,South America,2,Solanum candolleanum,324.418,15.520,2.507,0.215,False
+g2796,-20.675,-65.975,Bolivia,South America,4,Solanum brevicaule,414.698,22.050,7.354,0.215,False
+g2418,-22.225,-65.425,Argentina,South America,5,Solanum acaule,366.295,22.098,8.364,0.214,False
+g4992,-15.425,-70.575,Peru,South America,5,Solanum acaule,759.164,16.556,3.465,0.213,False
+g1929,-24.125,-65.625,Argentina,South America,6,Solanum okadae,924.265,21.348,9.770,0.213,False
+g2858,-20.425,-65.575,Bolivia,South America,2,Solanum brevicaule,516.162,24.267,9.126,0.212,False
+g2878,-20.375,-66.775,Bolivia,South America,1,Solanum brevicaule,361.297,19.906,5.494,0.212,False
+g4653,-16.075,-68.475,Bolivia,South America,1,Solanum acaule,964.866,16.020,6.874,0.212,False
+g4993,-15.425,-70.125,Peru,South America,2,Solanum acaule,605.547,18.436,4.784,0.211,False
+g1936,-24.075,-65.625,Argentina,South America,10,Solanum acaule; Solanum brevicaule; Solanum vernei,891.222,21.219,9.431,0.210,False
+g3842,-17.575,-67.125,Bolivia,South America,7,Solanum acaule; Solanum brevicaule,498.767,18.628,5.980,0.210,False
+g2088,-23.425,-65.525,Argentina,South America,2,Solanum brevicaule,658.727,21.658,6.863,0.210,False
+g1122,-27.825,-58.825,Argentina,South America,1,Solanum brevicaule,1507.514,28.106,18.194,0.210,False
+g4216,-16.825,-67.975,Bolivia,South America,2,Solanum acaule,498.026,17.476,4.565,0.210,False
+g2857,-20.425,-65.675,Bolivia,South America,2,Solanum brevicaule,518.046,24.069,8.888,0.209,False
+g3282,-19.175,-65.075,Bolivia,South America,1,Solanum acaule,612.510,23.479,11.523,0.209,False
+g2271,-22.725,-65.225,Argentina,South America,7,Solanum brevicaule,562.277,22.855,11.321,0.209,False
+g4667,-16.025,-71.325,Peru,South America,2,Solanum candolleanum,354.328,15.856,3.010,0.208,False
+g5319,-14.725,-69.075,Bolivia,South America,2,Solanum acaule,1900.389,18.667,10.537,0.207,False
+g2371,-22.325,-65.475,Argentina,South America,1,Solanum acaule,380.368,21.862,7.630,0.207,False
+g2828,-20.525,-65.125,Bolivia,South America,1,Solanum brevicaule,418.923,23.503,10.981,0.207,False
+g2879,-20.375,-65.575,Bolivia,South America,2,Solanum infundibuliforme,518.377,24.151,9.055,0.206,False
+g1972,-23.925,-65.575,Argentina,South America,5,Solanum acaule,821.932,21.636,9.722,0.206,False
+g4704,-15.975,-72.225,Peru,South America,1,Solanum acaule,144.332,20.415,10.266,0.206,False
+g1903,-24.325,-66.025,Argentina,South America,4,Solanum brevicaule,728.024,19.190,4.372,0.205,False
+g2395,-22.275,-65.175,Argentina,South America,14,Solanum acaule; Solanum brevicaule; Solanum vernei,514.753,22.729,11.692,0.205,False
+g593,-32.525,-63.125,Argentina,South America,2,Solanum brevicaule,892.157,25.196,13.800,0.205,False
+g2211,-22.975,-65.475,Argentina,South America,11,Solanum brevicaule; Solanum infundibuliforme,526.814,22.018,7.311,0.204,False
+g6633,-11.775,-76.375,Peru,South America,1,Solanum acaule,380.065,19.048,10.673,0.204,False
+g2373,-22.325,-65.325,Argentina,South America,2,Solanum acaule,425.082,22.262,9.845,0.204,False
+g2057,-23.575,-65.125,Argentina,South America,23,Solanum acaule; Solanum vernei,966.010,23.759,12.400,0.204,False
+g2855,-20.425,-66.375,Bolivia,South America,9,Solanum brevicaule,261.985,20.464,5.968,0.203,False
+g4516,-16.275,-67.775,Bolivia,South America,1,Solanum acaule,1377.100,21.256,12.860,0.203,False
+g2179,-23.075,-65.275,Argentina,South America,9,Solanum brevicaule; Solanum infundibuliforme,629.822,22.666,10.119,0.203,False
+g3189,-19.425,-65.825,Bolivia,South America,8,Solanum brevicaule,586.579,20.698,7.237,0.202,False
+g609,-32.375,-68.975,Argentina,South America,2,Solanum brevicaule,303.305,22.055,10.528,0.202,False
+g6458,-12.275,-73.975,Peru,South America,4,Solanum candolleanum,2115.422,29.289,21.177,0.202,False
+g7973,-7.625,-77.775,Peru,South America,7,Solanum acaule; Solanum candolleanum,991.548,21.052,9.901,0.201,False
+g6401,-12.475,-72.475,Peru,South America,2,Solanum acaule; Solanum candolleanum,2133.799,29.599,20.535,0.201,False
+g2375,-22.325,-65.175,Argentina,South America,7,Solanum berthaultii,507.691,22.716,11.716,0.201,False
+g2394,-22.275,-65.325,Argentina,South America,4,Solanum acaule; Solanum infundibuliforme,417.741,22.282,9.823,0.200,False
+g3656,-17.925,-66.675,Bolivia,South America,2,Solanum acaule,468.323,19.391,6.454,0.199,False
+g3475,-18.475,-66.525,Bolivia,South America,8,Solanum acaule,376.360,19.718,6.923,0.199,False
+g2442,-22.175,-65.325,Argentina,South America,1,Solanum acaule,394.627,22.357,9.730,0.197,False
+g5400,-14.475,-71.025,Peru,South America,2,Solanum acaule,766.771,17.149,3.931,0.197,False
+g5077,-15.225,-73.725,Peru,South America,5,Solanum candolleanum,388.258,20.744,8.591,0.197,False
+g5720,-13.825,-69.325,Peru,South America,4,Solanum acaule; Solanum candolleanum,2571.745,23.681,15.211,0.196,False
+g2515,-21.925,-66.025,Argentina,South America,2,Solanum acaule,288.075,21.677,5.561,0.196,False
+g491,-33.275,-60.275,Argentina,South America,1,Solanum brevicaule,980.622,24.877,14.331,0.195,False
+g2738,-20.925,-66.325,Bolivia,South America,6,Solanum brevicaule,264.100,19.892,5.829,0.195,False
+g2127,-23.225,-65.475,Argentina,South America,2,Solanum infundibuliforme,596.455,22.050,7.260,0.195,False
+g6696,-11.525,-74.925,Peru,South America,2,Solanum candolleanum,1171.073,19.176,12.103,0.194,False
+g2584,-21.625,-66.225,Bolivia,South America,2,Solanum brevicaule,270.805,20.222,5.164,0.194,False
+g1600,-25.825,-66.675,Argentina,South America,3,Solanum brevicaule,825.903,16.789,3.680,0.194,False
+g1761,-25.075,-66.375,Argentina,South America,6,Solanum brevicaule,814.331,19.976,6.999,0.193,False
+g5318,-14.725,-70.725,Peru,South America,11,Solanum acaule; Solanum candolleanum,758.729,17.990,3.648,0.193,False
+g1975,-23.925,-65.375,Argentina,South America,1,Solanum brevicaule,840.702,23.816,13.320,0.193,False
+g5401,-14.475,-70.975,Peru,South America,5,Solanum acaule; Solanum candolleanum,838.804,16.930,3.650,0.193,False
+g6675,-11.625,-76.225,Peru,South America,2,Solanum candolleanum,581.361,17.222,7.527,0.193,False
+g6342,-12.675,-73.725,Peru,South America,1,Solanum acaule,1853.351,28.230,17.801,0.193,False
+g2257,-22.775,-65.225,Argentina,South America,2,Solanum berthaultii,563.491,22.846,11.232,0.192,False
+g2232,-22.925,-65.525,Argentina,South America,2,Solanum acaule,491.634,21.861,6.634,0.192,False
+g1228,-27.325,-57.875,Argentina,South America,1,Solanum acaule,1558.197,27.968,18.045,0.192,False
+g5681,-13.925,-71.675,Peru,South America,9,Solanum brevicaule; Solanum candolleanum,729.137,19.294,7.109,0.192,False
+g4352,-16.525,-68.075,Bolivia,South America,21,Solanum brevicaule,609.048,17.371,6.210,0.190,False
+g5766,-13.725,-72.375,Peru,South America,5,Solanum acaule; Solanum candolleanum,1048.974,19.515,8.227,0.190,False
+g1973,-23.925,-65.475,Argentina,South America,1,Solanum vernei,808.373,22.733,11.812,0.190,False
+g3313,-19.075,-63.975,Bolivia,South America,2,Solanum berthaultii,1213.418,27.902,16.731,0.189,False
+g3720,-17.775,-66.825,Bolivia,South America,2,Solanum acaule,518.537,18.779,6.065,0.189,False
+g6018,-13.375,-73.225,Peru,South America,2,Solanum candolleanum,836.102,22.567,12.229,0.188,False
+g2212,-22.975,-65.425,Argentina,South America,61,Solanum acaule; Solanum berthaultii; Solanum brevicaule; Solanum infundibuliforme,517.314,22.176,8.041,0.188,False
+g2169,-23.125,-64.975,Argentina,South America,2,Solanum acaule,863.202,23.514,13.287,0.188,False
+g3168,-19.475,-65.825,Bolivia,South America,22,Solanum brevicaule,598.820,20.602,7.041,0.187,False
+g4353,-16.525,-68.025,Bolivia,South America,2,Solanum acaule,646.070,17.121,6.326,0.186,False
+g3677,-17.875,-65.625,Bolivia,South America,1,Solanum acaule,491.784,23.030,11.467,0.186,False
+g4327,-16.575,-68.075,Bolivia,South America,2,Solanum brevicaule,585.936,17.566,6.010,0.186,False
+g6120,-13.225,-62.175,Bolivia,South America,2,Solanum brevicaule,1749.463,31.593,22.193,0.186,False
+g5848,-13.625,-71.725,Peru,South America,4,Solanum brevicaule; Solanum candolleanum,538.484,20.078,8.934,0.186,False
+g2440,-22.175,-65.425,Argentina,South America,3,Solanum acaule,359.798,22.162,8.309,0.186,False
+g3805,-17.625,-66.625,Bolivia,South America,4,Solanum acaule; Solanum brevicaule,562.769,20.217,7.443,0.186,False
+g2035,-23.625,-65.075,Argentina,South America,26,Solanum acaule; Solanum okadae; Solanum vernei,954.586,24.426,13.432,0.185,False
+g5549,-14.175,-73.875,Peru,South America,2,Solanum candolleanum,775.785,18.035,6.004,0.184,False
+g5592,-14.075,-71.175,Peru,South America,1,Solanum candolleanum,961.278,16.317,3.535,0.183,False
+g5106,-15.175,-69.725,Peru,South America,2,Solanum acaule,683.795,17.755,6.746,0.183,False
+g5382,-14.525,-70.925,Peru,South America,2,Solanum acaule,898.705,17.517,4.003,0.183,False
+g1971,-23.925,-65.625,Argentina,South America,5,Solanum acaule,800.145,21.106,8.604,0.182,False
+g1997,-23.825,-65.275,Argentina,South America,1,Solanum acaule,916.664,24.291,13.775,0.182,False
+g2370,-22.325,-65.575,Argentina,South America,8,Solanum brevicaule; Solanum infundibuliforme,361.296,21.885,6.509,0.182,False
+g1603,-25.825,-59.325,Argentina,South America,2,Solanum infundibuliforme,1244.785,29.251,18.656,0.182,False
+g1743,-25.125,-65.825,Argentina,South America,21,Solanum acaule; Solanum okadae; Solanum vernei,852.930,23.285,11.725,0.181,False
+g5939,-13.475,-75.275,Peru,South America,2,Solanum candolleanum,458.697,18.660,8.693,0.181,False
+g5331,-14.675,-74.375,Peru,South America,19,Solanum acaule; Solanum candolleanum,498.152,19.551,7.420,0.181,False
+g2427,-22.225,-64.825,Argentina,South America,1,Solanum acaule,731.434,24.345,14.273,0.180,False
+g221,-36.175,-66.725,Argentina,South America,2,Solanum brevicaule,482.280,24.751,11.898,0.180,False
+g8659,-6.075,-73.375,Peru,South America,7,Solanum acaule; Solanum candolleanum,2232.093,32.395,23.663,0.179,False
+g1828,-24.775,-65.725,Argentina,South America,13,Solanum brevicaule,772.151,22.296,11.513,0.178,False
+g1735,-25.125,-66.625,Argentina,South America,2,Solanum brevicaule,841.992,18.262,5.027,0.178,False
+g3208,-19.375,-65.775,Bolivia,South America,9,Solanum berthaultii; Solanum brevicaule,587.574,21.122,7.896,0.178,False
+g5367,-14.575,-69.125,Bolivia,South America,6,Solanum candolleanum,2122.739,18.439,10.247,0.178,False
+g5910,-13.525,-72.425,Peru,South America,2,Solanum acaule,1140.372,19.265,8.916,0.178,False
+g5849,-13.625,-71.675,Peru,South America,1,Solanum candolleanum,515.834,19.679,8.507,0.176,False
+g1862,-24.575,-65.575,Argentina,South America,9,Solanum acaule; Solanum vernei,837.224,22.735,12.210,0.175,False
+g920,-28.975,-67.675,Argentina,South America,19,Solanum acaule,995.410,23.045,12.988,0.174,False
+g4111,-17.075,-67.375,Bolivia,South America,2,Solanum acaule,610.718,17.953,7.604,0.174,False
+g2113,-23.275,-64.925,Argentina,South America,2,Solanum vernei,925.323,24.233,14.000,0.174,False
+g2352,-22.375,-65.325,Argentina,South America,6,Solanum acaule,442.586,22.238,9.863,0.174,False
+g1948,-24.025,-65.575,Argentina,South America,4,Solanum vernei,839.413,21.611,10.218,0.174,False
+g2539,-21.825,-64.975,Bolivia,South America,8,Solanum acaule,566.325,23.009,11.113,0.174,False
+g3847,-17.575,-65.925,Bolivia,South America,1,Solanum brevicaule,420.865,22.313,11.037,0.173,False
+g3915,-17.425,-66.825,Bolivia,South America,2,Solanum acaule,647.517,19.526,7.270,0.173,False
+g2445,-22.175,-65.175,Argentina,South America,20,Solanum brevicaule; Solanum vernei,461.804,22.644,11.398,0.173,False
+g5438,-14.375,-73.825,Peru,South America,2,Solanum candolleanum,759.496,17.470,5.300,0.172,False
+g3428,-18.675,-63.975,Bolivia,South America,1,Solanum acaule,1223.324,26.934,16.310,0.172,False
+g2030,-23.625,-65.625,Argentina,South America,2,Solanum brevicaule,672.653,21.134,6.746,0.171,False
+g2788,-20.725,-65.075,Bolivia,South America,2,Solanum brevicaule,434.078,23.509,10.630,0.171,False
+g5621,-14.025,-68.925,Peru,South America,9,Solanum brevicaule; Solanum candolleanum,1945.873,27.730,19.128,0.171,False
+g6950,-10.725,-76.125,Peru,South America,3,Solanum acaule,978.027,17.909,8.014,0.171,False
+g2340,-22.425,-64.925,Argentina,South America,3,Solanum acaule; Solanum berthaultii,723.547,23.755,13.943,0.171,False
+g4453,-16.375,-68.125,Bolivia,South America,5,Solanum acaule,758.080,15.957,5.638,0.171,False
+g3383,-18.825,-65.875,Bolivia,South America,10,Solanum acaule; Solanum brevicaule,497.189,20.596,8.969,0.171,False
+g3530,-18.275,-66.825,Bolivia,South America,8,Solanum acaule,400.338,18.719,5.448,0.170,False
+g2008,-23.725,-65.675,Argentina,South America,7,Solanum infundibuliforme,692.848,21.069,6.914,0.169,False
+g7236,-9.825,-77.275,Peru,South America,4,Solanum acaule,687.894,17.674,7.136,0.169,False
+g2234,-22.925,-65.375,Argentina,South America,9,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,531.745,22.322,8.815,0.168,False
+g6305,-12.775,-74.975,Peru,South America,6,Solanum acaule; Solanum candolleanum,943.101,16.570,6.614,0.168,False
+g1382,-26.775,-65.775,Argentina,South America,17,Solanum vernei,1386.428,22.726,11.844,0.168,False
+g4782,-15.825,-70.025,Peru,South America,39,Solanum acaule; Solanum candolleanum,711.563,17.305,4.656,0.168,False
+g4135,-17.025,-67.325,Bolivia,South America,2,Solanum acaule,757.152,17.727,7.777,0.168,False
+g5570,-14.125,-74.275,Peru,South America,1,Solanum candolleanum,779.684,17.657,5.402,0.167,False
+g6683,-11.575,-76.325,Peru,South America,2,Solanum brevicaule; Solanum candolleanum,753.326,17.145,7.692,0.167,False
+g5493,-14.275,-71.125,Peru,South America,1,Solanum brevicaule,733.378,16.971,3.590,0.167,False
+g4945,-15.525,-70.025,Peru,South America,2,Solanum acaule,647.551,18.191,5.387,0.167,False
+g2050,-23.575,-65.575,Argentina,South America,2,Solanum brevicaule,676.316,21.396,7.046,0.167,False
+g1057,-28.125,-64.725,Argentina,South America,3,Solanum brevicaule,862.410,28.858,17.258,0.167,False
+g9790,-3.275,-72.425,Peru,South America,1,Solanum candolleanum,2571.709,30.985,23.297,0.167,False
+g2213,-22.975,-65.375,Argentina,South America,2,Solanum infundibuliforme,543.275,22.331,8.769,0.167,False
+g1857,-24.625,-65.575,Argentina,South America,9,Solanum acaule; Solanum okadae; Solanum vernei,846.956,22.961,12.527,0.166,False
+g1661,-25.425,-65.925,Argentina,South America,4,Solanum brevicaule,731.832,23.845,11.023,0.166,False
+g2421,-22.225,-65.175,Argentina,South America,1,Solanum acaule,477.247,22.666,11.547,0.166,False
+g6712,-11.475,-76.675,Peru,South America,1,Solanum acaule,351.071,20.399,13.488,0.166,False
+g6913,-10.875,-76.525,Peru,South America,2,Solanum candolleanum,696.445,17.955,7.477,0.166,False
+g3987,-17.325,-66.225,Bolivia,South America,4,Solanum berthaultii; Solanum brevicaule,712.948,21.876,11.087,0.166,False
+g5471,-14.325,-71.525,Peru,South America,7,Solanum candolleanum,887.568,17.975,4.769,0.165,False
+g2251,-22.825,-65.225,Argentina,South America,5,Solanum brevicaule,567.834,22.806,11.113,0.165,False
+g5470,-14.325,-71.725,Peru,South America,2,Solanum candolleanum,1096.394,18.088,5.301,0.165,False
+g5399,-14.475,-71.075,Peru,South America,10,Solanum acaule; Solanum candolleanum,719.112,17.404,4.196,0.165,False
+g3683,-17.875,-64.625,Bolivia,South America,3,Solanum brevicaule,720.921,25.032,16.344,0.165,False
+g3226,-19.325,-65.025,Bolivia,South America,2,Solanum brevicaule,571.959,23.480,11.805,0.164,False
+g2984,-20.025,-64.125,Bolivia,South America,1,Solanum berthaultii,791.216,26.721,15.803,0.164,False
+g1983,-23.875,-65.475,Argentina,South America,4,Solanum brevicaule; Solanum infundibuliforme,806.460,22.610,11.396,0.164,False
+g6710,-11.475,-76.775,Peru,South America,2,Solanum acaule,301.966,20.602,14.638,0.164,False
+g2401,-22.275,-64.875,Argentina,South America,7,Solanum acaule,707.837,23.929,14.017,0.164,False
+g5128,-15.125,-69.875,Peru,South America,2,Solanum acaule,674.396,18.176,5.144,0.163,False
+g1560,-26.025,-64.675,Argentina,South America,2,Solanum brevicaule,855.339,27.749,16.393,0.163,False
+g3802,-17.625,-66.975,Bolivia,South America,2,Solanum acaule,568.848,18.653,6.249,0.163,False
+g2462,-22.125,-65.425,Argentina,South America,3,Solanum acaule,353.276,22.230,8.259,0.163,False
+g2285,-22.675,-65.175,Argentina,South America,9,Solanum brevicaule,590.323,23.062,11.942,0.163,False
+g5618,-14.025,-71.575,Peru,South America,4,Solanum acaule; Solanum brevicaule,778.422,18.135,5.618,0.163,False
+g6545,-12.025,-75.525,Peru,South America,1,Solanum acaule,763.630,17.836,7.779,0.162,False
+g6741,-11.425,-74.825,Peru,South America,1,Solanum candolleanum,1524.747,23.198,16.046,0.162,False
+g5648,-13.975,-71.675,Peru,South America,2,Solanum acaule,755.569,18.441,6.147,0.162,False
+g4780,-15.825,-72.025,Peru,South America,1,Solanum candolleanum,283.923,18.255,6.331,0.161,False
+g1736,-25.125,-66.375,Argentina,South America,6,Solanum brevicaule,821.384,20.321,7.283,0.161,False
+g2272,-22.725,-65.175,Argentina,South America,7,Solanum brevicaule,578.153,23.040,11.847,0.161,False
+g3386,-18.825,-65.225,Bolivia,South America,2,Solanum berthaultii,805.621,24.241,11.030,0.161,False
+g2372,-22.325,-65.375,Argentina,South America,1,Solanum acaule,405.351,22.129,9.108,0.161,False
+g2154,-23.175,-64.925,Argentina,South America,33,Solanum acaule; Solanum vernei,900.098,24.187,14.089,0.161,False
+g5636,-13.975,-74.925,Peru,South America,2,Solanum candolleanum,495.585,20.042,10.341,0.160,False
+g1842,-24.725,-65.725,Argentina,South America,13,Solanum brevicaule,790.868,22.128,11.286,0.160,False
+g6902,-10.925,-76.025,Peru,South America,8,Solanum acaule,992.386,18.025,8.442,0.160,False
+g7518,-9.075,-77.675,Peru,South America,1,Solanum acaule,542.913,18.735,9.428,0.160,False
+g1974,-23.925,-65.425,Argentina,South America,3,Solanum vernei,842.924,23.323,12.614,0.160,False
+g2031,-23.625,-65.575,Argentina,South America,33,Solanum brevicaule; Solanum infundibuliforme,690.029,21.423,7.488,0.159,False
+g2860,-20.425,-65.125,Bolivia,South America,1,Solanum acaule,478.897,23.118,10.782,0.159,False
+g3891,-17.475,-65.675,Bolivia,South America,6,Solanum acaule; Solanum berthaultii; Solanum brevicaule,415.748,20.518,11.972,0.159,False
+g7200,-9.925,-76.225,Peru,South America,4,Solanum candolleanum,402.996,21.709,13.026,0.159,False
+g5813,-13.675,-71.925,Peru,South America,2,Solanum candolleanum,696.577,19.613,8.061,0.159,False
+g2897,-20.325,-64.975,Bolivia,South America,1,Solanum brevicaule,444.970,22.965,11.151,0.158,False
+g5649,-13.975,-71.625,Peru,South America,2,Solanum acaule,758.067,18.512,6.157,0.157,False
+g2824,-20.575,-65.175,Bolivia,South America,1,Solanum brevicaule,411.738,23.530,10.501,0.157,False
+g1368,-26.825,-65.125,Argentina,South America,2,Solanum brevicaule,1054.145,27.571,16.622,0.156,False
+g5989,-13.425,-73.825,Peru,South America,1,Solanum candolleanum,879.931,22.258,11.960,0.156,False
+g3280,-19.175,-65.175,Bolivia,South America,4,Solanum berthaultii; Solanum brevicaule,577.994,23.134,10.738,0.156,False
+g6772,-11.325,-75.525,Peru,South America,1,Solanum candolleanum,645.853,20.508,12.534,0.156,False
+g8650,-6.075,-78.425,Peru,South America,1,Solanum candolleanum,820.763,25.323,17.219,0.155,False
+g7622,-8.725,-77.925,Peru,South America,1,Solanum acaule,509.117,23.933,13.965,0.155,False
+g2882,-20.375,-65.125,Bolivia,South America,2,Solanum brevicaule,475.279,23.054,10.776,0.155,False
+g3664,-17.925,-64.825,Bolivia,South America,1,Solanum berthaultii,625.967,24.745,15.029,0.155,False
+g8054,-7.375,-78.475,Peru,South America,1,Solanum acaule,968.469,22.127,11.167,0.155,False
+g4084,-17.125,-67.625,Bolivia,South America,3,Solanum acaule,421.563,18.581,6.706,0.155,False
+g1263,-27.175,-66.925,Argentina,South America,3,Solanum brevicaule,434.421,21.983,9.610,0.155,False
+g5908,-13.525,-72.525,Peru,South America,2,Solanum candolleanum,1302.718,21.044,10.754,0.155,False
+g6145,-13.175,-72.575,Peru,South America,2,Solanum candolleanum,1712.544,23.839,14.730,0.154,False
+g2153,-23.175,-64.975,Argentina,South America,5,Solanum acaule,880.435,23.526,13.230,0.154,False
+g6952,-10.725,-75.275,Peru,South America,1,Solanum acaule,1446.206,28.057,20.147,0.154,False
+g1789,-24.975,-64.475,Argentina,South America,2,Solanum brevicaule,826.743,29.092,17.056,0.154,False
+g6048,-13.325,-72.825,Peru,South America,1,Solanum candolleanum,1449.325,19.853,10.157,0.153,False
+g1744,-25.125,-65.525,Argentina,South America,2,Solanum brevicaule,634.234,24.676,14.171,0.153,False
+g2561,-21.725,-65.075,Bolivia,South America,3,Solanum acaule,484.536,23.189,10.438,0.153,False
+g2570,-21.675,-66.225,Bolivia,South America,2,Solanum acaule,275.027,20.409,5.344,0.153,False
+g6928,-10.825,-75.425,Peru,South America,1,Solanum candolleanum,1369.524,25.163,17.405,0.152,False
+g2463,-22.125,-65.275,Argentina,South America,4,Solanum acaule,417.214,22.482,10.379,0.152,False
+g5082,-15.225,-69.725,Peru,South America,2,Solanum acaule,671.538,17.838,7.613,0.152,False
+g2167,-23.125,-65.125,Argentina,South America,7,Solanum acaule; Solanum brevicaule,770.929,23.100,11.773,0.152,False
+g6409,-12.425,-76.225,Peru,South America,2,Solanum acaule,239.905,20.937,14.338,0.151,False
+g5443,-14.375,-69.625,Peru,South America,1,Solanum acaule,1031.205,17.212,6.876,0.151,False
+g2233,-22.925,-65.425,Argentina,South America,9,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,502.890,22.154,8.062,0.151,False
+g6715,-11.475,-76.125,Peru,South America,7,Solanum acaule,731.754,17.395,7.385,0.150,False
+g4733,-15.925,-69.775,Peru,South America,2,Solanum acaule,921.607,16.600,7.145,0.150,False
+g2839,-20.475,-65.175,Bolivia,South America,5,Solanum brevicaule,468.693,23.211,10.566,0.150,False
+g3633,-17.975,-66.925,Bolivia,South America,10,Solanum acaule; Solanum brevicaule,540.394,18.494,5.422,0.150,False
+g908,-29.075,-63.775,Argentina,South America,2,Solanum brevicaule,711.205,28.249,16.829,0.150,False
+g2051,-23.575,-65.425,Argentina,South America,34,Solanum brevicaule; Solanum infundibuliforme,785.460,22.277,9.085,0.149,False
+g5833,-13.625,-74.975,Peru,South America,2,Solanum candolleanum,560.335,17.175,5.911,0.149,False
+g1683,-25.325,-65.825,Argentina,South America,2,Solanum acaule,723.871,23.605,11.708,0.149,False
+g1848,-24.675,-65.825,Argentina,South America,6,Solanum brevicaule,793.616,21.147,9.514,0.148,False
+g2297,-22.625,-65.175,Argentina,South America,8,Solanum berthaultii,587.138,23.042,11.995,0.148,False
+g3451,-18.575,-66.375,Bolivia,South America,2,Solanum brevicaule,382.078,20.026,7.254,0.148,False
+g2230,-22.925,-65.725,Argentina,South America,1,Solanum acaule,431.571,21.266,3.978,0.147,False
+g4515,-16.275,-68.125,Bolivia,South America,2,Solanum brevicaule,882.154,16.098,6.609,0.146,False
+g6220,-13.025,-74.625,Peru,South America,1,Solanum acaule,782.284,17.360,7.598,0.146,False
+g5347,-14.625,-73.725,Peru,South America,6,Solanum acaule; Solanum candolleanum,986.694,17.288,5.176,0.146,False
+g3341,-18.975,-65.175,Bolivia,South America,3,Solanum berthaultii; Solanum brevicaule,788.845,23.773,11.288,0.146,False
+g919,-28.975,-67.825,Argentina,South America,2,Solanum brevicaule,955.204,24.110,13.889,0.146,False
+g4055,-17.175,-67.775,Bolivia,South America,2,Solanum acaule,400.292,17.457,4.412,0.146,False
+g5801,-13.675,-73.825,Peru,South America,1,Solanum candolleanum,988.192,19.803,8.976,0.146,False
+g2538,-21.825,-65.025,Bolivia,South America,6,Solanum acaule,512.247,23.063,11.047,0.146,False
+g3758,-17.725,-65.025,Bolivia,South America,4,Solanum brevicaule,733.313,23.972,15.207,0.146,False
+g4294,-16.625,-68.075,Bolivia,South America,5,Solanum brevicaule,569.221,17.655,5.703,0.145,False
+g2351,-22.375,-65.375,Argentina,South America,2,Solanum infundibuliforme,422.182,22.104,9.119,0.145,False
+g3170,-19.475,-65.725,Bolivia,South America,2,Solanum acaule,684.594,21.133,7.839,0.145,False
+g3666,-17.925,-64.475,Bolivia,South America,1,Solanum berthaultii,685.891,25.544,16.826,0.145,False
+g1419,-26.675,-65.825,Argentina,South America,5,Solanum brevicaule,1122.666,22.201,10.636,0.144,False
+g4867,-15.675,-70.125,Peru,South America,6,Solanum acaule; Solanum candolleanum,570.164,17.591,4.462,0.144,False
+g5017,-15.375,-70.375,Peru,South America,2,Solanum acaule,689.072,17.993,4.495,0.144,False
+g3077,-19.725,-64.525,Bolivia,South America,2,Solanum brevicaule,627.112,24.627,13.733,0.144,False
+g5047,-15.325,-64.975,Bolivia,South America,6,Solanum berthaultii; Solanum brevicaule,1902.794,32.263,24.129,0.144,False
+g3045,-19.825,-65.675,Bolivia,South America,2,Solanum infundibuliforme,415.448,22.474,8.283,0.144,False
+g3801,-17.625,-67.025,Bolivia,South America,4,Solanum acaule,575.688,18.614,6.144,0.144,False
+g1642,-25.525,-64.075,Argentina,South America,1,Solanum acaule,748.000,29.338,17.095,0.143,False
+g1810,-24.875,-66.125,Argentina,South America,5,Solanum brevicaule,704.342,20.182,7.461,0.143,False
+g2129,-23.225,-65.375,Argentina,South America,5,Solanum brevicaule; Solanum infundibuliforme,662.493,22.369,8.614,0.142,False
+g2177,-23.075,-65.375,Argentina,South America,2,Solanum infundibuliforme,607.132,22.411,8.766,0.142,False
+g1727,-25.175,-65.825,Argentina,South America,11,Solanum berthaultii; Solanum okadae; Solanum vernei,765.378,23.286,11.644,0.142,False
+g2181,-23.075,-65.125,Argentina,South America,2,Solanum infundibuliforme,771.320,23.096,11.837,0.142,False
+g2011,-23.725,-65.275,Argentina,South America,5,Solanum acaule,972.957,23.755,12.724,0.141,False
+g5129,-15.125,-69.575,Peru,South America,12,Solanum acaule,786.772,17.050,4.757,0.141,False
+g2426,-22.225,-64.875,Argentina,South America,11,Solanum acaule; Solanum berthaultii,701.539,23.926,13.891,0.141,False
+g2443,-22.175,-65.275,Argentina,South America,1,Solanum acaule,419.626,22.443,10.429,0.141,False
+g4750,-15.875,-69.975,Peru,South America,2,Solanum candolleanum,715.488,17.076,4.722,0.140,False
+g1827,-24.775,-66.175,Argentina,South America,11,Solanum brevicaule,727.652,19.182,6.267,0.140,False
+g6375,-12.575,-72.325,Peru,South America,1,Solanum candolleanum,1777.294,26.619,17.952,0.140,False
+g1056,-28.125,-64.775,Argentina,South America,9,Solanum acaule; Solanum brevicaule,883.670,28.753,17.200,0.140,False
+g3500,-18.375,-66.625,Bolivia,South America,2,Solanum acaule,381.225,19.391,6.447,0.139,False
+g5332,-14.675,-74.125,Peru,South America,25,Solanum acaule; Solanum candolleanum,440.796,19.614,6.827,0.139,False
+g4236,-16.775,-64.425,Bolivia,South America,12,Solanum berthaultii; Solanum brevicaule; Solanum candolleanum; Solanum infundibuliforme,2165.640,32.251,23.809,0.139,False
+g2560,-21.725,-65.625,Bolivia,South America,2,Solanum brevicaule,334.790,23.044,7.521,0.139,False
+g1764,-25.075,-65.925,Argentina,South America,2,Solanum brevicaule,796.012,22.696,10.565,0.139,False
+g76,-38.575,-58.775,Argentina,South America,1,Solanum brevicaule,737.792,20.051,13.590,0.139,False
+g14562,7.325,-72.725,Colombia,South America,1,Solanum candolleanum,1268.096,20.038,12.305,0.139,False
+g3948,-17.375,-67.125,Bolivia,South America,6,Solanum acaule; Solanum candolleanum,532.760,18.457,6.433,0.138,False
+g1818,-24.825,-65.725,Argentina,South America,2,Solanum brevicaule,759.928,22.466,11.673,0.138,False
+g3031,-19.875,-65.725,Bolivia,South America,3,Solanum infundibuliforme,437.631,22.463,8.018,0.138,False
+g4421,-16.425,-67.525,Bolivia,South America,2,Solanum acaule,1334.636,22.702,14.085,0.138,False
+g3444,-18.625,-64.125,Bolivia,South America,21,Solanum brevicaule,840.886,26.397,15.488,0.137,False
+g2305,-22.575,-65.175,Argentina,South America,7,Solanum brevicaule,587.117,23.033,12.060,0.137,False
+g2054,-23.575,-65.275,Argentina,South America,25,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,907.261,23.017,10.897,0.137,False
+g6631,-11.775,-76.625,Peru,South America,10,Solanum acaule,244.915,21.226,14.839,0.137,False
+g2148,-23.175,-65.275,Argentina,South America,8,Solanum acaule; Solanum infundibuliforme,670.184,22.660,9.997,0.137,False
+g4970,-15.475,-67.875,Bolivia,South America,1,Solanum acaule,1783.636,29.300,20.863,0.136,False
+g6532,-12.075,-75.525,Peru,South America,2,Solanum candolleanum,760.858,17.495,7.463,0.136,False
+g2168,-23.125,-65.075,Argentina,South America,16,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,834.426,23.244,12.318,0.136,False
+g7255,-9.775,-77.675,Peru,South America,1,Solanum acaule,528.036,20.211,13.078,0.136,False
+g5361,-14.575,-74.225,Peru,South America,2,Solanum candolleanum,617.549,18.565,5.380,0.136,False
+g3865,-17.525,-64.975,Bolivia,South America,2,Solanum brevicaule,1578.158,25.257,18.152,0.136,False
+g2306,-22.575,-65.125,Argentina,South America,5,Solanum berthaultii,613.170,23.227,12.577,0.135,False
+g3501,-18.375,-66.575,Bolivia,South America,4,Solanum acaule; Solanum brevicaule,398.704,19.583,6.675,0.135,False
+g7298,-9.675,-77.325,Peru,South America,2,Solanum acaule,819.906,17.975,7.576,0.135,False
+g8120,-7.225,-76.475,Peru,South America,1,Solanum candolleanum,1214.609,32.384,23.118,0.135,False
+g5952,-13.475,-72.375,Peru,South America,6,Solanum acaule,1071.301,19.298,9.118,0.135,False
+g5473,-14.325,-71.225,Peru,South America,1,Solanum brevicaule,698.814,17.737,4.356,0.135,False
+g4896,-15.625,-68.675,Bolivia,South America,2,Solanum acaule,1028.479,18.428,9.567,0.135,False
+g7636,-8.675,-77.875,Peru,South America,1,Solanum acaule,515.510,20.953,10.975,0.135,False
+g1225,-27.325,-66.025,Argentina,South America,7,Solanum vernei,1150.025,23.593,13.382,0.134,False
+g2009,-23.725,-65.575,Argentina,South America,2,Solanum brevicaule,747.092,21.427,8.322,0.134,False
+g4032,-17.225,-65.675,Bolivia,South America,15,Solanum brevicaule,1117.460,23.077,15.943,0.134,False
+g4351,-16.525,-68.125,Bolivia,South America,1,Solanum brevicaule,562.640,17.039,5.512,0.134,False
+g3021,-19.925,-65.675,Bolivia,South America,8,Solanum brevicaule,453.581,22.913,8.528,0.134,False
+g1959,-23.975,-65.475,Argentina,South America,2,Solanum acaule; Solanum brevicaule,821.021,22.856,12.228,0.134,False
+g3679,-17.875,-65.075,Bolivia,South America,2,Solanum brevicaule,558.146,24.535,14.423,0.134,False
+g6590,-11.925,-74.625,Peru,South America,2,Solanum candolleanum,866.225,21.756,14.610,0.134,False
+g5808,-13.675,-72.925,Peru,South America,1,Solanum acaule,814.561,21.765,10.961,0.133,False
+g1191,-27.475,-66.025,Argentina,South America,2,Solanum vernei,687.949,23.978,13.927,0.133,False
+g6002,-13.425,-70.975,Peru,South America,8,Solanum brevicaule; Solanum candolleanum,2452.659,22.256,13.339,0.133,False
+g3492,-18.425,-66.375,Bolivia,South America,2,Solanum acaule,431.237,19.802,6.968,0.133,False
+g3124,-19.575,-65.925,Bolivia,South America,10,Solanum acaule; Solanum brevicaule,454.163,20.696,6.578,0.132,False
+g4112,-17.075,-67.325,Bolivia,South America,2,Solanum acaule,659.153,17.891,7.620,0.132,False
+g4707,-15.975,-69.975,Peru,South America,1,Solanum acaule,678.509,16.726,3.748,0.131,False
+g4554,-16.225,-68.975,Peru,South America,1,Solanum acaule,810.564,16.403,10.238,0.131,False
+g3560,-18.175,-67.075,Bolivia,South America,3,Solanum acaule,403.367,19.228,5.159,0.131,False
+g5591,-14.075,-71.275,Peru,South America,2,Solanum candolleanum,889.103,16.399,3.490,0.131,False
+g962,-28.675,-67.825,Argentina,South America,4,Solanum acaule,494.158,24.027,13.329,0.131,False
+g3004,-19.975,-64.325,Bolivia,South America,11,Solanum acaule; Solanum berthaultii; Solanum brevicaule,757.071,25.481,14.571,0.131,False
+g4737,-15.925,-68.625,Bolivia,South America,4,Solanum acaule,832.100,16.480,7.592,0.131,False
+g2652,-21.375,-65.825,Bolivia,South America,6,Solanum brevicaule,290.631,22.339,7.102,0.130,False
+g6248,-12.975,-72.175,Peru,South America,1,Solanum candolleanum,1476.912,21.768,12.930,0.130,False
+g6941,-10.775,-76.675,Peru,South America,4,Solanum candolleanum,573.918,18.483,7.897,0.130,False
+g4058,-17.175,-66.925,Bolivia,South America,4,Solanum brevicaule,648.216,19.881,8.354,0.130,False
+g3109,-19.625,-64.575,Bolivia,South America,5,Solanum brevicaule,587.911,24.315,13.412,0.130,False
+g852,-29.525,-63.775,Argentina,South America,2,Solanum brevicaule,696.267,26.346,15.497,0.130,False
+g6619,-11.825,-75.675,Peru,South America,1,Solanum candolleanum,691.869,17.776,8.162,0.129,False
+g1949,-24.025,-65.525,Argentina,South America,5,Solanum acaule,832.659,22.166,11.374,0.129,False
+g6969,-10.675,-76.975,Peru,South America,3,Solanum acaule; Solanum candolleanum,498.218,19.043,9.613,0.129,False
+g6473,-12.225,-75.975,Peru,South America,2,Solanum candolleanum,760.597,17.362,8.500,0.128,False
+g1665,-25.375,-66.025,Argentina,South America,1,Solanum acaule,780.940,23.624,10.344,0.128,False
+g3505,-18.375,-64.175,Bolivia,South America,2,Solanum berthaultii,655.459,26.400,16.041,0.128,False
+g5692,-13.875,-73.975,Peru,South America,3,Solanum acaule; Solanum candolleanum,934.216,18.463,6.923,0.128,False
+g6322,-12.725,-75.075,Peru,South America,1,Solanum acaule,896.531,16.277,6.316,0.128,False
+g6454,-12.275,-75.275,Peru,South America,2,Solanum candolleanum,773.939,17.578,7.834,0.127,False
+g6051,-13.325,-72.125,Peru,South America,10,Solanum brevicaule; Solanum candolleanum,547.829,20.940,11.188,0.127,False
+g3913,-17.425,-70.075,Peru,South America,1,Solanum acaule,135.672,17.739,7.657,0.126,False
+g3953,-17.375,-66.175,Bolivia,South America,30,Solanum acaule; Solanum berthaultii; Solanum brevicaule,745.374,22.527,11.487,0.126,False
+g3723,-17.775,-65.025,Bolivia,South America,2,Solanum brevicaule,675.134,24.418,15.232,0.126,False
+g1707,-25.225,-66.375,Argentina,South America,2,Solanum brevicaule,721.902,20.748,7.593,0.125,False
+g7104,-10.175,-77.375,Peru,South America,1,Solanum acaule,550.364,19.730,11.601,0.125,False
+g2764,-20.825,-65.725,Bolivia,South America,2,Solanum brevicaule,405.227,23.244,8.083,0.125,False
+g5164,-15.025,-73.925,Peru,South America,2,Solanum acaule,435.839,20.557,7.840,0.124,False
+g7026,-10.475,-75.475,Peru,South America,2,Solanum acaule,1534.409,23.314,15.852,0.124,False
+g2151,-23.175,-65.075,Argentina,South America,6,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,828.705,23.256,12.259,0.124,False
+g1849,-24.675,-65.775,Argentina,South America,2,Solanum brevicaule,784.667,21.453,10.192,0.124,False
+g4512,-16.275,-69.275,Peru,South America,2,Solanum acaule,802.730,16.333,8.616,0.124,False
+g5983,-13.425,-74.475,Peru,South America,2,Solanum acaule; Solanum candolleanum,924.000,17.583,6.964,0.124,False
+g2024,-23.675,-65.575,Argentina,South America,3,Solanum brevicaule,727.698,21.420,7.900,0.123,False
+g9440,-3.975,-71.125,Peru,South America,2,Solanum candolleanum,2812.520,30.883,23.859,0.123,False
+g4513,-16.275,-69.025,Peru,South America,2,Solanum acaule,822.666,16.450,10.276,0.123,False
+g1811,-24.875,-66.025,Argentina,South America,6,Solanum brevicaule,702.542,20.896,8.347,0.123,False
+g3806,-17.625,-66.475,Bolivia,South America,3,Solanum brevicaule,536.088,21.337,8.396,0.123,False
+g5081,-15.225,-69.775,Peru,South America,1,Solanum acaule,664.935,17.976,7.550,0.123,False
+g3002,-19.975,-64.475,Bolivia,South America,1,Solanum brevicaule,671.217,24.608,13.491,0.123,False
+g3491,-18.425,-66.425,Bolivia,South America,5,Solanum brevicaule,408.968,19.812,6.985,0.123,False
+g5557,-14.175,-71.075,Peru,South America,4,Solanum candolleanum,887.623,16.576,3.547,0.122,False
+g4920,-15.575,-68.825,Bolivia,South America,2,Solanum candolleanum,846.532,18.291,8.648,0.122,False
+g2256,-22.775,-65.425,Argentina,South America,1,Solanum infundibuliforme,486.818,22.120,8.152,0.122,False
+g1666,-25.375,-65.925,Argentina,South America,3,Solanum brevicaule,742.338,23.686,10.961,0.122,False
+g3781,-17.675,-66.525,Bolivia,South America,5,Solanum acaule,534.154,20.631,7.586,0.121,False
+g3102,-19.625,-65.725,Bolivia,South America,6,Solanum brevicaule,599.781,21.762,7.972,0.121,False
+g7848,-7.975,-77.675,Peru,South America,2,Solanum acaule,910.937,21.696,11.090,0.121,False
+g2585,-21.625,-65.025,Bolivia,South America,5,Solanum acaule,511.818,23.409,10.273,0.120,False
+g3149,-19.525,-65.675,Bolivia,South America,5,Solanum brevicaule,687.178,21.939,8.687,0.120,False
+g5640,-13.975,-73.125,Peru,South America,3,Solanum candolleanum,872.720,20.292,9.310,0.120,False
+g947,-28.825,-67.675,Argentina,South America,12,Solanum brevicaule,539.546,23.412,13.182,0.120,False
+g1763,-25.075,-66.025,Argentina,South America,2,Solanum brevicaule,682.068,22.048,9.405,0.120,False
+g5992,-13.425,-72.275,Peru,South America,3,Solanum candolleanum,987.004,19.482,9.431,0.120,False
+g6319,-12.725,-75.775,Peru,South America,1,Solanum acaule,426.221,18.339,10.108,0.120,False
+g4810,-15.775,-68.725,Bolivia,South America,2,Solanum candolleanum,989.717,18.270,9.429,0.120,False
+g6999,-10.575,-76.775,Peru,South America,6,Solanum acaule; Solanum candolleanum,592.017,18.618,7.920,0.119,False
+g4944,-15.525,-70.275,Peru,South America,2,Solanum acaule,596.911,17.790,3.670,0.119,False
+g1682,-25.325,-65.875,Argentina,South America,10,Solanum brevicaule; Solanum vernei,731.912,23.546,11.283,0.119,False
+g1904,-24.325,-65.625,Argentina,South America,1,Solanum acaule,1058.042,21.916,10.899,0.119,False
+g4670,-16.025,-68.725,Bolivia,South America,3,Solanum acaule; Solanum brevicaule,593.610,16.171,6.913,0.119,False
+g8056,-7.375,-78.075,Peru,South America,1,Solanum candolleanum,833.121,22.165,11.437,0.118,False
+g2517,-21.925,-65.075,Bolivia,South America,3,Solanum acaule,494.209,22.864,11.199,0.118,False
+g6113,-13.225,-72.325,Peru,South America,3,Solanum brevicaule,1356.744,21.670,12.401,0.118,False
+g7429,-9.275,-77.275,Peru,South America,8,Solanum candolleanum,903.112,17.880,7.365,0.118,False
+g1728,-25.175,-65.775,Argentina,South America,26,Solanum acaule; Solanum berthaultii,712.101,23.351,12.055,0.117,False
+g4324,-16.575,-68.675,Bolivia,South America,3,Solanum acaule,595.660,16.751,5.584,0.117,False
+g1247,-27.225,-66.225,Argentina,South America,6,Solanum brevicaule,774.691,22.807,10.720,0.117,False
+g6076,-13.275,-73.825,Peru,South America,6,Solanum acaule; Solanum candolleanum,798.181,22.939,13.043,0.116,False
+g4969,-15.475,-67.925,Bolivia,South America,1,Solanum acaule,1765.398,29.013,20.724,0.116,False
+g6823,-11.175,-75.875,Peru,South America,12,Solanum candolleanum,631.623,18.313,9.548,0.116,False
+g2896,-20.325,-65.475,Bolivia,South America,2,Solanum brevicaule,498.797,23.018,8.278,0.116,False
+g3988,-17.325,-66.175,Bolivia,South America,2,Solanum berthaultii,722.961,21.612,11.095,0.116,False
+g4349,-16.525,-68.275,Bolivia,South America,2,Solanum brevicaule,666.014,16.682,4.235,0.115,False
+g3190,-19.425,-65.775,Bolivia,South America,13,Solanum brevicaule,618.204,21.020,7.683,0.114,False
+g3075,-19.725,-65.325,Bolivia,South America,1,Solanum acaule,447.183,22.269,9.095,0.114,False
+g2668,-21.325,-65.825,Bolivia,South America,3,Solanum brevicaule,291.559,22.341,7.199,0.114,False
+g1772,-25.025,-65.875,Argentina,South America,8,Solanum brevicaule,854.056,22.804,11.091,0.114,False
+g3173,-19.475,-65.325,Bolivia,South America,2,Solanum berthaultii,518.191,21.952,9.270,0.114,False
+g6338,-12.675,-75.325,Peru,South America,2,Solanum candolleanum,704.137,16.817,6.848,0.114,False
+g5639,-13.975,-73.175,Peru,South America,2,Solanum candolleanum,885.756,20.582,9.606,0.113,False
+g2374,-22.325,-65.225,Argentina,South America,2,Solanum acaule,469.157,22.499,11.161,0.113,False
+g6079,-13.275,-72.875,Peru,South America,13,Solanum candolleanum,1469.754,20.198,10.605,0.113,False
+g2913,-20.275,-65.125,Bolivia,South America,1,Solanum brevicaule,461.096,22.952,10.796,0.113,False
+g1277,-27.125,-65.225,Argentina,South America,2,Solanum brevicaule,1097.126,27.575,16.733,0.113,False
+g6684,-11.575,-75.375,Peru,South America,5,Solanum acaule; Solanum candolleanum,697.600,17.623,9.287,0.113,False
+g3369,-18.875,-65.825,Bolivia,South America,2,Solanum acaule,511.777,20.580,9.141,0.112,False
+g2960,-20.125,-65.325,Bolivia,South America,2,Solanum brevicaule,453.621,22.701,9.522,0.112,False
+g3703,-17.825,-65.925,Bolivia,South America,3,Solanum acaule,484.946,22.566,10.033,0.112,False
+g3883,-17.475,-67.525,Bolivia,South America,1,Solanum acaule,370.470,18.078,4.394,0.112,False
+g5398,-14.475,-71.375,Peru,South America,9,Solanum acaule; Solanum candolleanum,703.776,17.837,4.416,0.112,False
+g940,-28.875,-67.675,Argentina,South America,8,Solanum brevicaule,680.968,23.299,13.125,0.112,False
+g5422,-14.425,-69.625,Peru,South America,2,Solanum acaule,904.068,16.509,5.953,0.112,False
+g1894,-24.375,-65.625,Argentina,South America,8,Solanum acaule; Solanum berthaultii; Solanum brevicaule,1035.262,22.033,11.045,0.112,False
+g4191,-16.875,-68.825,Bolivia,South America,3,Solanum acaule,607.260,17.405,3.519,0.111,False
+g3044,-19.825,-65.725,Bolivia,South America,6,Solanum brevicaule; Solanum infundibuliforme,434.300,22.270,7.910,0.111,False
+g6914,-10.875,-75.925,Peru,South America,4,Solanum acaule; Solanum brevicaule; Solanum candolleanum,1066.624,18.150,9.092,0.111,False
+g5151,-15.075,-73.475,Peru,South America,5,Solanum candolleanum,437.548,18.063,5.739,0.111,False
+g2548,-21.775,-65.225,Bolivia,South America,1,Solanum brevicaule,422.249,22.959,9.974,0.111,False
+g1667,-25.375,-65.825,Argentina,South America,7,Solanum brevicaule,708.766,23.704,11.719,0.110,False
+g2670,-21.325,-65.725,Bolivia,South America,8,Solanum acaule; Solanum brevicaule,296.546,22.872,7.927,0.110,False
+g8150,-7.175,-78.475,Peru,South America,13,Solanum acaule,763.040,22.942,13.327,0.110,False
+g7105,-10.175,-77.325,Peru,South America,1,Solanum acaule,568.324,19.549,10.909,0.110,False
+g2477,-22.075,-65.925,Argentina,South America,4,Solanum acaule; Solanum brevicaule,306.458,21.817,4.869,0.110,False
+g2273,-22.725,-65.125,Argentina,South America,2,Solanum berthaultii; Solanum brevicaule,589.622,23.174,12.326,0.110,False
+g1869,-24.525,-65.825,Argentina,South America,5,Solanum brevicaule,768.171,20.355,8.219,0.110,False
+g7503,-9.125,-77.525,Peru,South America,1,Solanum acaule,768.745,17.101,7.195,0.110,False
+g3381,-18.825,-66.025,Bolivia,South America,3,Solanum brevicaule,409.243,20.641,8.281,0.109,False
+g4137,-17.025,-67.225,Bolivia,South America,15,Solanum acaule; Solanum okadae,754.648,18.121,8.202,0.109,False
+g3808,-17.625,-66.275,Bolivia,South America,6,Solanum brevicaule,518.749,23.132,10.052,0.109,False
+g3262,-19.225,-65.025,Bolivia,South America,2,Solanum brevicaule,607.545,23.618,11.962,0.109,False
+g5697,-13.875,-72.175,Peru,South America,12,Solanum candolleanum,929.072,18.727,6.508,0.109,False
+g6665,-11.675,-74.925,Peru,South America,4,Solanum candolleanum,1033.581,18.866,11.434,0.109,False
+g6885,-10.975,-76.425,Peru,South America,1,Solanum acaule,761.486,17.571,7.329,0.109,False
+g2396,-22.275,-65.125,Argentina,South America,3,Solanum acaule,513.181,22.863,12.173,0.108,False
+g3918,-17.425,-66.175,Bolivia,South America,3,Solanum brevicaule,817.922,22.780,11.217,0.108,False
+g5041,-15.325,-73.875,Peru,South America,2,Solanum acaule; Solanum brevicaule,278.670,20.850,9.388,0.108,False
+g3599,-18.075,-66.975,Bolivia,South America,3,Solanum acaule,442.992,18.853,5.518,0.108,False
+g6569,-11.975,-74.975,Peru,South America,2,Solanum candolleanum,878.906,19.274,11.108,0.108,False
+g6674,-11.625,-76.425,Peru,South America,2,Solanum candolleanum,620.837,18.032,9.342,0.108,False
+g3849,-17.575,-65.775,Bolivia,South America,4,Solanum brevicaule,367.347,21.658,11.608,0.107,False
+g2379,-22.325,-64.775,Argentina,South America,1,Solanum acaule,801.627,24.937,14.990,0.107,False
+g3887,-17.475,-66.325,Bolivia,South America,2,Solanum berthaultii,572.593,22.910,10.464,0.107,False
+g5812,-13.675,-72.025,Peru,South America,2,Solanum candolleanum,749.391,19.933,8.340,0.107,False
+g6737,-11.425,-76.375,Peru,South America,2,Solanum candolleanum,799.667,17.425,7.764,0.107,False
+g3295,-19.125,-65.275,Bolivia,South America,3,Solanum berthaultii,570.323,23.014,10.487,0.107,False
+g5521,-14.225,-72.075,Peru,South America,9,Solanum brevicaule; Solanum candolleanum,945.565,19.104,6.327,0.107,False
+g199,-36.625,-64.275,Argentina,South America,1,Solanum berthaultii,768.901,23.566,11.865,0.107,False
+g6695,-11.525,-75.875,Peru,South America,6,Solanum acaule; Solanum candolleanum,631.543,18.048,8.851,0.107,False
+g2419,-22.225,-65.275,Argentina,South America,21,Solanum acaule; Solanum infundibuliforme,427.726,22.411,10.487,0.106,False
+g3058,-19.775,-65.725,Bolivia,South America,6,Solanum infundibuliforme,440.824,22.129,7.856,0.106,False
+g5961,-13.475,-70.925,Peru,South America,4,Solanum acaule,2427.636,22.008,12.882,0.106,False
+g1884,-24.475,-66.025,Argentina,South America,3,Solanum acaule,807.573,18.900,4.877,0.106,False
+g3541,-18.225,-66.275,Bolivia,South America,1,Solanum brevicaule,470.564,20.454,7.533,0.106,False
+g2420,-22.225,-65.225,Argentina,South America,16,Solanum acaule,447.337,22.517,11.060,0.106,False
+g3382,-18.825,-65.975,Bolivia,South America,2,Solanum acaule,428.126,20.023,7.849,0.106,False
+g2444,-22.175,-65.225,Argentina,South America,1,Solanum acaule,435.415,22.513,10.959,0.106,False
+g4153,-16.975,-67.275,Bolivia,South America,2,Solanum okadae,879.153,17.931,8.217,0.105,False
+g689,-31.575,-64.875,Argentina,South America,13,Solanum brevicaule; Solanum infundibuliforme,504.580,23.121,12.367,0.105,False
+g2549,-21.775,-65.125,Bolivia,South America,8,Solanum acaule; Solanum infundibuliforme,460.891,23.065,10.426,0.105,False
+g2258,-22.775,-65.075,Argentina,South America,6,Solanum acaule,628.520,23.308,12.749,0.105,False
+g3001,-19.975,-65.375,Bolivia,South America,5,Solanum brevicaule,451.009,22.184,8.747,0.105,False
+g6080,-13.275,-72.275,Peru,South America,1,Solanum candolleanum,1041.706,20.957,11.513,0.105,False
+g2946,-20.175,-65.175,Bolivia,South America,3,Solanum brevicaule,430.845,22.772,10.396,0.105,False
+g6017,-13.375,-73.675,Peru,South America,1,Solanum candolleanum,905.112,21.784,11.679,0.105,False
+g2639,-21.425,-64.975,Bolivia,South America,2,Solanum acaule,548.677,23.505,9.986,0.105,False
+g1688,-25.275,-66.375,Argentina,South America,5,Solanum brevicaule,675.215,20.990,7.762,0.105,False
+g5472,-14.325,-71.475,Peru,South America,2,Solanum acaule,816.945,17.964,4.693,0.104,False
+g5590,-14.075,-72.225,Peru,South America,1,Solanum candolleanum,1013.170,18.650,5.832,0.104,False
+g3858,-17.525,-67.475,Bolivia,South America,3,Solanum acaule,364.185,18.078,4.297,0.104,False
+g3261,-19.225,-65.175,Bolivia,South America,20,Solanum berthaultii; Solanum brevicaule,565.426,23.028,10.626,0.104,False
+g3954,-17.375,-66.125,Bolivia,South America,24,Solanum acaule; Solanum berthaultii; Solanum brevicaule,645.133,22.338,11.567,0.104,False
+g7068,-10.275,-76.175,Peru,South America,1,Solanum acaule,624.266,19.553,10.370,0.103,False
+g1738,-25.125,-66.225,Argentina,South America,1,Solanum brevicaule,707.843,21.282,8.391,0.103,False
+g1601,-25.825,-65.975,Argentina,South America,1,Solanum brevicaule,616.738,22.299,8.789,0.103,False
+g3453,-18.575,-64.075,Bolivia,South America,1,Solanum acaule,674.072,26.432,15.792,0.103,False
+g2537,-21.825,-65.175,Bolivia,South America,2,Solanum acaule,442.083,22.921,10.358,0.103,False
+g5714,-13.825,-73.275,Peru,South America,8,Solanum acaule,922.388,18.956,8.399,0.103,False
+g4133,-17.025,-67.825,Bolivia,South America,2,Solanum acaule,446.309,18.347,5.343,0.103,False
+g7107,-10.175,-77.125,Peru,South America,1,Solanum acaule,622.548,19.286,9.228,0.103,False
+g6716,-11.475,-75.975,Peru,South America,6,Solanum acaule; Solanum candolleanum,670.372,17.939,8.204,0.103,False
+g3239,-19.275,-65.175,Bolivia,South America,10,Solanum berthaultii; Solanum brevicaule,562.776,23.058,10.648,0.102,False
+g5678,-13.925,-72.575,Peru,South America,2,Solanum candolleanum,991.786,18.576,7.105,0.102,False
+g5312,-14.725,-74.175,Peru,South America,2,Solanum acaule,443.875,20.545,7.682,0.102,False
+g5285,-14.825,-69.075,Bolivia,South America,1,Solanum acaule,1764.482,17.997,9.185,0.102,False
+g4027,-17.225,-66.875,Bolivia,South America,4,Solanum acaule,667.167,20.237,8.446,0.101,False
+g7275,-9.725,-77.425,Peru,South America,2,Solanum acaule,815.660,18.754,9.282,0.101,False
+g5225,-14.925,-68.225,Bolivia,South America,2,Solanum acaule; Solanum brevicaule,1397.442,27.946,19.203,0.101,False
+g2455,-22.125,-65.825,Argentina,South America,1,Solanum acaule,314.321,21.876,4.824,0.101,False
+g3076,-19.725,-64.575,Bolivia,South America,7,Solanum acaule; Solanum brevicaule,560.932,24.230,13.252,0.101,False
+g5942,-13.475,-73.375,Peru,South America,2,Solanum acaule,788.171,22.064,11.962,0.100,False
+g3750,-17.725,-66.225,Bolivia,South America,4,Solanum brevicaule,434.261,22.901,9.576,0.100,False
+g6663,-11.675,-76.175,Peru,South America,5,Solanum acaule; Solanum candolleanum,603.105,17.870,8.294,0.100,False
+g4671,-16.025,-68.675,Bolivia,South America,10,Solanum acaule; Solanum brevicaule,596.315,16.219,7.059,0.099,False
+g7474,-9.175,-77.375,Peru,South America,1,Solanum candolleanum,926.231,18.454,8.251,0.099,False
+g3800,-17.625,-67.225,Bolivia,South America,2,Solanum acaule,442.960,18.551,5.349,0.099,False
+g2596,-21.575,-65.025,Bolivia,South America,3,Solanum acaule; Solanum berthaultii,516.053,23.513,10.093,0.099,False
+g7667,-8.575,-77.925,Peru,South America,1,Solanum candolleanum,506.597,22.157,12.263,0.099,False
+g2378,-22.325,-64.825,Argentina,South America,1,Solanum acaule,768.277,24.488,14.572,0.099,False
+g6664,-11.675,-75.425,Peru,South America,14,Solanum acaule; Solanum candolleanum,659.137,17.331,8.523,0.099,False
+g7140,-10.075,-77.375,Peru,South America,1,Solanum acaule,651.564,19.415,10.910,0.099,False
+g6858,-11.075,-75.975,Peru,South America,7,Solanum acaule; Solanum candolleanum,841.115,17.950,8.584,0.098,False
+g3359,-18.925,-65.375,Bolivia,South America,10,Solanum brevicaule,779.282,22.902,11.146,0.098,False
+g2671,-21.325,-65.675,Bolivia,South America,3,Solanum brevicaule,307.375,23.149,8.181,0.097,False
+g1960,-23.975,-64.925,Argentina,South America,4,Solanum brevicaule,907.257,28.339,17.134,0.097,False
+g3412,-18.725,-66.125,Bolivia,South America,3,Solanum brevicaule,417.989,20.625,8.127,0.097,False
+g5768,-13.725,-71.825,Peru,South America,2,Solanum brevicaule,646.557,19.399,7.696,0.097,False
+g3702,-17.825,-67.025,Bolivia,South America,2,Solanum acaule,630.779,18.723,5.763,0.097,False
+g3413,-18.725,-66.025,Bolivia,South America,3,Solanum brevicaule,443.494,20.983,8.714,0.097,False
+g7383,-9.375,-77.625,Peru,South America,2,Solanum candolleanum,633.792,19.711,10.588,0.097,False
+g6426,-12.375,-75.875,Peru,South America,1,Solanum candolleanum,607.437,18.554,9.708,0.097,False
+g4651,-16.075,-69.625,Peru,South America,1,Solanum acaule,824.280,16.202,6.596,0.097,False
+g5834,-13.625,-73.475,Peru,South America,6,Solanum candolleanum,863.394,20.869,10.753,0.097,False
+g4326,-16.575,-68.125,Bolivia,South America,7,Solanum brevicaule; Solanum candolleanum,571.141,17.167,5.300,0.096,False
+g6971,-10.675,-76.275,Peru,South America,2,Solanum candolleanum,1031.310,16.992,6.786,0.096,False
+g5589,-14.075,-72.675,Peru,South America,1,Solanum candolleanum,969.843,19.072,7.568,0.096,False
+g2572,-21.675,-65.025,Bolivia,South America,1,Solanum acaule,512.829,23.323,10.470,0.096,False
+g7533,-9.025,-77.475,Peru,South America,4,Solanum acaule; Solanum candolleanum,893.616,18.084,7.915,0.096,False
+g3371,-18.875,-65.375,Bolivia,South America,1,Solanum brevicaule,789.740,23.214,11.334,0.096,False
+g3178,-19.475,-63.825,Bolivia,South America,7,Solanum acaule; Solanum berthaultii; Solanum brevicaule,869.828,28.508,17.209,0.095,False
+g5800,-13.675,-73.925,Peru,South America,1,Solanum candolleanum,851.145,18.985,7.981,0.095,False
+g4136,-17.025,-67.275,Bolivia,South America,9,Solanum brevicaule; Solanum okadae,774.806,18.037,8.163,0.095,False
+g1924,-24.175,-65.325,Argentina,South America,1,Solanum brevicaule,904.435,25.003,15.481,0.095,False
+g6738,-11.425,-75.975,Peru,South America,8,Solanum acaule; Solanum candolleanum,704.938,17.949,8.282,0.095,False
+g7768,-8.225,-77.775,Peru,South America,1,Solanum acaule,812.971,19.508,8.660,0.095,False
+g4553,-16.225,-69.025,Peru,South America,6,Solanum acaule,838.964,16.321,10.306,0.094,False
+g3414,-18.725,-65.125,Bolivia,South America,3,Solanum berthaultii,769.293,25.167,11.800,0.094,False
+g4388,-16.475,-68.125,Bolivia,South America,13,Solanum acaule; Solanum brevicaule,611.725,16.675,5.524,0.094,False
+g7352,-9.475,-77.025,Peru,South America,2,Solanum candolleanum,737.284,17.534,7.076,0.094,False
+g3534,-18.275,-65.225,Bolivia,South America,15,Solanum berthaultii,593.376,25.218,12.287,0.093,False
+g2002,-23.775,-65.525,Argentina,South America,7,Solanum brevicaule,758.468,21.821,9.614,0.093,False
+g1690,-25.275,-65.875,Argentina,South America,7,Solanum acaule; Solanum brevicaule,733.483,23.418,11.248,0.093,False
+g8023,-7.475,-76.625,Peru,South America,2,Solanum acaule,1933.371,31.690,21.936,0.093,False
+g3035,-19.875,-64.575,Bolivia,South America,4,Solanum brevicaule,586.195,24.169,12.957,0.093,False
+g4785,-15.825,-68.725,Bolivia,South America,2,Solanum acaule,915.533,17.178,8.217,0.093,False
+g7706,-8.475,-77.575,Peru,South America,1,Solanum acaule,909.359,18.970,8.625,0.093,False
+g4842,-15.725,-68.625,Bolivia,South America,4,Solanum candolleanum,1180.772,17.139,8.597,0.092,False
+g5845,-13.625,-72.225,Peru,South America,8,Solanum candolleanum,921.847,19.740,8.682,0.092,False
+g6648,-11.725,-75.475,Peru,South America,1,Solanum candolleanum,613.588,17.951,8.852,0.092,False
+g3922,-17.425,-65.725,Bolivia,South America,13,Solanum acaule; Solanum brevicaule,431.243,21.184,12.651,0.092,False
+g2197,-23.025,-65.325,Argentina,South America,1,Solanum acaule,579.696,22.554,9.506,0.092,False
+g8194,-7.075,-78.075,Peru,South America,1,Solanum candolleanum,1014.769,21.638,11.706,0.092,False
+g6295,-12.825,-74.825,Peru,South America,5,Solanum acaule,877.376,17.030,7.325,0.092,False
+g2180,-23.075,-65.175,Argentina,South America,8,Solanum acaule,727.617,22.952,11.287,0.091,False
+g4650,-16.075,-69.675,Peru,South America,2,Solanum acaule,829.118,16.175,5.850,0.091,False
+g3635,-17.975,-65.425,Bolivia,South America,1,Solanum brevicaule,522.611,24.541,12.726,0.091,False
+g3893,-17.475,-65.525,Bolivia,South America,4,Solanum brevicaule,601.101,20.783,13.254,0.091,False
+g5941,-13.475,-73.725,Peru,South America,4,Solanum candolleanum,991.031,20.548,10.241,0.091,False
+g2940,-20.225,-65.125,Bolivia,South America,2,Solanum brevicaule,451.546,22.912,10.739,0.090,False
+g3676,-17.875,-65.925,Bolivia,South America,25,Solanum berthaultii; Solanum brevicaule,496.467,22.935,10.331,0.090,False
+g3632,-17.975,-67.075,Bolivia,South America,2,Solanum acaule,743.727,18.776,5.117,0.090,False
+g2170,-23.125,-64.525,Argentina,South America,4,Solanum vernei,1001.438,29.117,18.274,0.090,False
+g3787,-17.675,-65.175,Bolivia,South America,6,Solanum brevicaule,645.500,23.025,14.626,0.090,False
+g4893,-15.625,-68.875,Bolivia,South America,2,Solanum acaule,813.020,17.197,7.428,0.090,False
+g5949,-13.475,-72.525,Peru,South America,2,Solanum candolleanum,1369.547,20.586,10.488,0.090,False
+g5946,-13.475,-72.775,Peru,South America,2,Solanum candolleanum,931.306,21.549,11.347,0.090,False
+g4551,-16.225,-69.425,Peru,South America,2,Solanum acaule,792.068,16.026,6.678,0.090,False
+g5062,-15.275,-69.975,Peru,South America,5,Solanum acaule,657.555,18.819,5.196,0.089,False
+g2962,-20.125,-64.425,Bolivia,South America,2,Solanum brevicaule,669.143,25.175,13.845,0.089,False
+g7473,-9.175,-77.675,Peru,South America,5,Solanum candolleanum,599.561,20.120,10.936,0.089,False
+g3402,-18.775,-65.875,Bolivia,South America,5,Solanum acaule,517.241,20.945,9.401,0.089,False
+g8578,-6.225,-79.375,Peru,South America,1,Solanum acaule,679.234,24.506,15.522,0.089,False
+g6306,-12.775,-74.725,Peru,South America,1,Solanum candolleanum,839.562,17.890,8.491,0.089,False
+g2810,-20.625,-65.675,Bolivia,South America,1,Solanum brevicaule,481.929,23.898,8.708,0.089,False
+g3154,-19.525,-65.275,Bolivia,South America,7,Solanum berthaultii,524.098,22.422,9.619,0.088,False
+g6988,-10.625,-76.975,Peru,South America,1,Solanum candolleanum,528.034,19.426,9.735,0.088,False
+g5850,-13.625,-71.375,Peru,South America,1,Solanum acaule,821.989,18.579,7.579,0.088,False
+g2178,-23.075,-65.325,Argentina,South America,2,Solanum infundibuliforme,641.209,22.550,9.454,0.088,False
+g6754,-11.375,-76.325,Peru,South America,6,Solanum acaule; Solanum candolleanum,876.497,17.078,7.112,0.087,False
+g3807,-17.625,-66.325,Bolivia,South America,9,Solanum brevicaule,528.810,22.728,9.682,0.087,False
+g7519,-9.075,-77.625,Peru,South America,1,Solanum acaule,594.724,17.905,8.375,0.087,False
+g3916,-17.425,-66.275,Bolivia,South America,6,Solanum berthaultii; Solanum brevicaule,670.120,22.913,10.941,0.087,False
+g4054,-17.175,-67.975,Bolivia,South America,3,Solanum acaule,424.540,17.723,4.306,0.087,False
+g3533,-18.275,-65.275,Bolivia,South America,2,Solanum berthaultii,610.006,25.078,12.051,0.087,False
+g3297,-19.125,-64.875,Bolivia,South America,3,Solanum brevicaule,588.170,24.054,12.794,0.087,False
+g5715,-13.825,-72.275,Peru,South America,2,Solanum candolleanum,967.947,18.663,6.749,0.087,False
+g2216,-22.975,-64.575,Argentina,South America,2,Solanum berthaultii,916.692,28.313,17.649,0.087,False
+g7755,-8.275,-77.825,Peru,South America,3,Solanum candolleanum,761.042,20.226,9.539,0.087,False
+g6568,-11.975,-75.075,Peru,South America,2,Solanum candolleanum,843.772,18.257,9.688,0.087,False
+g3298,-19.125,-64.825,Bolivia,South America,2,Solanum berthaultii,559.105,24.271,13.195,0.087,False
+g5695,-13.875,-72.775,Peru,South America,4,Solanum candolleanum,899.852,18.310,7.203,0.087,False
+g4550,-16.225,-69.475,Peru,South America,1,Solanum acaule,774.930,16.096,5.944,0.086,False
+g1741,-25.125,-65.925,Argentina,South America,4,Solanum acaule; Solanum brevicaule,752.919,22.816,10.583,0.086,False
+g4751,-15.875,-69.875,Peru,South America,2,Solanum acaule,810.949,17.089,6.530,0.086,False
+g4754,-15.875,-68.125,Bolivia,South America,3,Solanum acaule,1583.186,20.357,12.563,0.086,False
+g4813,-15.775,-68.175,Bolivia,South America,4,Solanum brevicaule,1681.914,22.229,14.512,0.086,False
+g2769,-20.825,-64.875,Bolivia,South America,2,Solanum brevicaule,507.639,24.088,11.930,0.086,False
+g6694,-11.525,-75.925,Peru,South America,1,Solanum acaule,609.155,18.000,8.525,0.086,False
+g5588,-14.075,-73.225,Peru,South America,5,Solanum candolleanum,862.590,19.124,7.877,0.086,False
+g8077,-7.325,-78.175,Peru,South America,1,Solanum acaule,734.507,22.881,12.405,0.086,False
+g4062,-17.175,-66.475,Bolivia,South America,12,Solanum acaule,823.786,19.101,8.838,0.086,False
+g7218,-9.875,-77.175,Peru,South America,2,Solanum acaule,754.643,18.043,7.388,0.086,False
+g3023,-19.925,-64.425,Bolivia,South America,3,Solanum brevicaule,727.681,24.915,13.887,0.086,False
+g3171,-19.475,-65.675,Bolivia,South America,2,Solanum acaule,675.743,21.420,8.319,0.086,False
+g7144,-10.075,-76.225,Peru,South America,4,Solanum candolleanum,436.948,20.209,11.157,0.086,False
+g6307,-12.775,-74.675,Peru,South America,1,Solanum candolleanum,816.678,18.333,9.037,0.085,False
+g3516,-18.325,-67.575,Bolivia,South America,3,Solanum acaule,385.194,19.722,4.188,0.085,False
+g4008,-17.275,-66.175,Bolivia,South America,9,Solanum acaule,735.659,20.579,10.585,0.085,False
+g3844,-17.575,-66.325,Bolivia,South America,21,Solanum berthaultii; Solanum brevicaule,540.740,22.909,10.012,0.085,False
+g1020,-28.325,-65.825,Argentina,South America,2,Solanum vernei,662.118,26.163,15.299,0.085,False
+g5991,-13.425,-72.825,Peru,South America,2,Solanum candolleanum,1077.506,21.944,11.863,0.085,False
+g3225,-19.325,-65.175,Bolivia,South America,15,Solanum acaule; Solanum berthaultii; Solanum brevicaule,557.450,23.052,10.631,0.085,False
+g4059,-17.175,-66.875,Bolivia,South America,2,Solanum brevicaule,658.514,20.367,8.900,0.084,False
+g3567,-18.175,-64.975,Bolivia,South America,1,Solanum brevicaule,541.650,25.256,13.466,0.084,False
+g6249,-12.975,-72.025,Peru,South America,10,Solanum acaule,1053.225,21.476,12.786,0.084,False
+g2448,-22.175,-64.775,Argentina,South America,2,Solanum berthaultii,765.001,24.685,14.358,0.084,False
+g3034,-19.875,-65.175,Bolivia,South America,1,Solanum infundibuliforme,465.015,22.443,9.630,0.084,False
+g7000,-10.575,-76.175,Peru,South America,6,Solanum candolleanum,802.411,18.122,8.396,0.083,False
+g6770,-11.325,-75.975,Peru,South America,4,Solanum candolleanum,730.568,17.908,8.381,0.083,False
+g5615,-14.025,-72.975,Peru,South America,1,Solanum acaule,882.027,18.457,7.370,0.083,False
+g6735,-11.425,-76.625,Peru,South America,2,Solanum acaule,406.188,19.622,11.920,0.083,False
+g3658,-17.925,-65.925,Bolivia,South America,62,Solanum berthaultii; Solanum brevicaule,506.106,22.988,10.315,0.083,False
+g4894,-15.625,-68.825,Bolivia,South America,2,Solanum candolleanum,850.188,18.408,8.885,0.083,False
+g7087,-10.225,-76.125,Peru,South America,3,Solanum candolleanum,578.605,20.500,11.461,0.082,False
+g3540,-18.225,-66.475,Bolivia,South America,12,Solanum brevicaule,468.423,20.069,7.094,0.082,False
+g5716,-13.825,-72.225,Peru,South America,5,Solanum candolleanum,955.851,18.628,6.629,0.082,False
+g6169,-13.125,-71.875,Peru,South America,3,Solanum candolleanum,793.243,20.232,11.602,0.081,False
+g5362,-14.575,-73.775,Peru,South America,4,Solanum acaule,864.045,17.291,5.192,0.081,False
+g5732,-13.775,-72.375,Peru,South America,2,Solanum candolleanum,1057.250,18.964,7.478,0.081,False
+g5616,-14.025,-72.925,Peru,South America,3,Solanum acaule; Solanum candolleanum,894.314,18.677,7.564,0.081,False
+g3984,-17.325,-67.375,Bolivia,South America,4,Solanum acaule,402.388,18.092,6.085,0.081,False
+g311,-34.825,-58.425,Argentina,South America,7,Solanum acaule,1077.853,22.945,14.286,0.081,False
+g5419,-14.425,-72.925,Peru,South America,2,Solanum candolleanum,904.801,16.706,4.327,0.081,False
+g2356,-22.375,-64.825,Argentina,South America,1,Solanum acaule,783.047,24.596,14.711,0.081,False
+g2768,-20.825,-64.925,Bolivia,South America,5,Solanum brevicaule,481.962,23.872,11.497,0.080,False
+g6788,-11.275,-76.275,Peru,South America,2,Solanum acaule,760.894,16.933,6.621,0.080,False
+g2938,-20.225,-65.225,Bolivia,South America,1,Solanum brevicaule,442.893,22.852,10.453,0.080,False
+g6389,-12.525,-74.525,Peru,South America,4,Solanum candolleanum,814.190,20.971,12.991,0.080,False
+g2447,-22.175,-64.925,Argentina,South America,9,Solanum berthaultii,667.469,23.504,13.285,0.080,False
+g5988,-13.425,-73.875,Peru,South America,1,Solanum candolleanum,884.077,21.736,11.387,0.080,False
+g6453,-12.275,-75.325,Peru,South America,2,Solanum candolleanum,824.414,17.539,7.747,0.080,False
+g7299,-9.675,-77.225,Peru,South America,1,Solanum acaule,786.926,18.011,7.052,0.080,False
+g3151,-19.525,-65.525,Bolivia,South America,2,Solanum brevicaule,500.896,22.706,10.024,0.080,False
+g6025,-13.375,-71.825,Peru,South America,1,Solanum acaule,651.119,19.730,9.948,0.079,False
+g7520,-9.075,-77.275,Peru,South America,1,Solanum acaule,756.941,19.074,8.780,0.079,False
+g5809,-13.675,-72.875,Peru,South America,2,Solanum candolleanum,830.035,20.568,9.753,0.079,False
+g2598,-21.575,-64.625,Bolivia,South America,3,Solanum berthaultii,749.901,24.880,13.194,0.079,False
+g3799,-17.625,-67.375,Bolivia,South America,1,Solanum acaule,367.268,18.421,4.679,0.079,False
+g3757,-17.725,-65.075,Bolivia,South America,27,Solanum brevicaule,680.839,23.786,14.984,0.079,False
+g5986,-13.425,-74.025,Peru,South America,5,Solanum candolleanum,863.448,19.432,8.927,0.079,False
+g3749,-17.725,-66.275,Bolivia,South America,3,Solanum brevicaule,427.303,22.855,9.483,0.079,False
+g5995,-13.425,-72.075,Peru,South America,1,Solanum candolleanum,693.282,19.870,9.600,0.079,False
+g4841,-15.725,-68.825,Bolivia,South America,2,Solanum acaule,856.174,16.967,7.684,0.079,False
+g6753,-11.375,-76.475,Peru,South America,3,Solanum acaule,597.591,18.096,8.725,0.078,False
+g5877,-13.575,-71.875,Peru,South America,4,Solanum acaule; Solanum candolleanum,692.163,19.787,8.786,0.078,False
+g2669,-21.325,-65.775,Bolivia,South America,9,Solanum brevicaule,296.959,22.633,7.629,0.078,False
+g2939,-20.225,-65.175,Bolivia,South America,3,Solanum acaule; Solanum brevicaule,441.257,22.846,10.560,0.078,False
+g1819,-24.825,-65.675,Argentina,South America,5,Solanum brevicaule,792.627,22.899,12.279,0.078,False
+g4085,-17.125,-66.875,Bolivia,South America,1,Solanum acaule,696.715,20.376,9.231,0.078,False
+g5080,-15.225,-69.875,Peru,South America,1,Solanum candolleanum,614.839,18.486,6.344,0.077,False
+g6358,-12.625,-74.475,Peru,South America,2,Solanum acaule,837.298,19.641,11.341,0.077,False
+g4419,-16.425,-69.175,Peru,South America,12,Solanum acaule,736.413,16.412,6.670,0.077,False
+g2166,-23.125,-65.175,Argentina,South America,2,Solanum acaule,731.680,22.952,11.221,0.077,False
+g3636,-17.975,-65.225,Bolivia,South America,5,Solanum berthaultii,540.486,24.660,13.383,0.077,False
+g6340,-12.675,-74.875,Peru,South America,2,Solanum acaule,868.004,17.533,8.118,0.077,False
+g6077,-13.275,-73.575,Peru,South America,2,Solanum candolleanum,828.358,21.636,11.511,0.077,False
+g6054,-13.325,-71.925,Peru,South America,6,Solanum brevicaule; Solanum candolleanum,741.462,20.401,10.720,0.077,False
+g4177,-16.925,-67.125,Bolivia,South America,6,Solanum brevicaule; Solanum okadae,747.268,19.938,10.019,0.076,False
+g7389,-9.375,-76.675,Peru,South America,1,Solanum acaule,787.593,19.894,11.023,0.076,False
+g3212,-19.375,-65.375,Bolivia,South America,2,Solanum berthaultii,563.724,21.967,9.499,0.076,False
+g2417,-22.225,-65.675,Argentina,South America,3,Solanum acaule,328.029,21.898,5.512,0.076,False
+g6115,-13.225,-71.875,Peru,South America,6,Solanum candolleanum,746.313,19.873,10.850,0.076,False
+g3155,-19.525,-64.675,Bolivia,South America,6,Solanum acaule; Solanum brevicaule,530.237,23.638,12.816,0.076,False
+g3133,-19.575,-65.275,Bolivia,South America,6,Solanum brevicaule,507.124,22.360,9.475,0.075,False
+g6112,-13.225,-72.425,Peru,South America,7,Solanum candolleanum,1624.647,21.910,12.705,0.075,False
+g2353,-22.375,-65.125,Argentina,South America,4,Solanum acaule; Solanum berthaultii,553.183,22.903,12.277,0.075,False
+g1689,-25.275,-66.325,Argentina,South America,2,Solanum brevicaule,673.412,21.577,8.405,0.075,False
+g6055,-13.325,-71.875,Peru,South America,2,Solanum brevicaule,703.483,19.933,10.361,0.074,False
+g7146,-10.075,-76.125,Peru,South America,4,Solanum candolleanum,463.508,20.708,11.656,0.074,False
+g4736,-15.925,-68.675,Bolivia,South America,2,Solanum acaule,733.911,16.431,7.387,0.074,False
+g931,-28.925,-67.775,Argentina,South America,3,Solanum acaule,986.262,23.727,13.530,0.074,False
+g4919,-15.575,-69.025,Bolivia,South America,8,Solanum brevicaule; Solanum candolleanum,742.548,16.748,6.312,0.074,False
+g6337,-12.675,-75.475,Peru,South America,1,Solanum candolleanum,757.547,16.494,6.641,0.074,False
+g1737,-25.125,-66.325,Argentina,South America,1,Solanum acaule,812.444,20.751,7.765,0.074,False
+g7237,-9.825,-76.675,Peru,South America,2,Solanum candolleanum,705.268,18.193,8.312,0.074,False
+g3425,-18.675,-65.175,Bolivia,South America,3,Solanum brevicaule,785.665,25.387,11.958,0.073,False
+g6646,-11.725,-75.775,Peru,South America,2,Solanum candolleanum,653.302,18.241,8.786,0.073,False
+g2354,-22.375,-65.075,Argentina,South America,2,Solanum acaule,576.858,23.086,12.792,0.073,False
+g7413,-9.325,-76.675,Peru,South America,1,Solanum acaule,845.105,20.218,11.396,0.072,False
+g5878,-13.575,-71.825,Peru,South America,2,Solanum brevicaule,692.224,19.809,8.857,0.072,False
+g2559,-21.725,-65.825,Bolivia,South America,6,Solanum acaule,317.030,22.327,6.490,0.072,False
+g3278,-19.175,-65.275,Bolivia,South America,14,Solanum berthaultii; Solanum brevicaule,518.205,22.964,10.369,0.072,False
+g3188,-19.425,-65.875,Bolivia,South America,3,Solanum brevicaule,533.539,20.409,6.822,0.072,False
+g2376,-22.325,-65.125,Argentina,South America,2,Solanum brevicaule,540.963,22.943,12.285,0.072,False
+g3210,-19.375,-65.475,Bolivia,South America,3,Solanum brevicaule,552.523,21.450,9.242,0.072,False
+g2516,-21.925,-65.225,Bolivia,South America,1,Solanum acaule,437.099,22.684,10.422,0.071,False
+g5814,-13.675,-71.875,Peru,South America,2,Solanum candolleanum,663.523,19.042,7.540,0.071,False
+g3156,-19.525,-64.625,Bolivia,South America,8,Solanum brevicaule,570.501,23.973,13.149,0.071,False
+g82,-38.425,-63.575,Argentina,South America,13,Solanum acaule; Solanum berthaultii; Solanum brevicaule; Solanum infundibuliforme; Solanum okadae; Solanum vernei,681.503,23.122,11.414,0.071,False
+g3603,-18.075,-65.175,Bolivia,South America,5,Solanum berthaultii,515.769,24.876,13.078,0.071,False
+g7219,-9.875,-76.525,Peru,South America,1,Solanum acaule,582.321,18.348,9.009,0.071,False
+g4669,-16.025,-68.775,Bolivia,South America,7,Solanum acaule,616.289,16.083,6.980,0.071,False
+g2597,-21.575,-64.775,Bolivia,South America,1,Solanum berthaultii,704.212,24.341,12.171,0.070,False
+g3224,-19.325,-65.425,Bolivia,South America,15,Solanum acaule; Solanum berthaultii; Solanum brevicaule,572.099,21.830,9.590,0.070,False
+g3639,-17.975,-64.225,Bolivia,South America,2,Solanum berthaultii,786.172,25.822,16.958,0.070,False
+g2653,-21.375,-65.775,Bolivia,South America,2,Solanum infundibuliforme,298.127,22.659,7.550,0.070,False
+g5617,-14.025,-72.275,Peru,South America,1,Solanum acaule,980.801,18.583,5.928,0.070,False
+g7368,-9.425,-77.675,Peru,South America,1,Solanum candolleanum,623.692,18.781,10.082,0.070,False
+g3925,-17.425,-61.075,Bolivia,South America,1,Solanum brevicaule,853.674,31.913,21.686,0.070,False
+g3754,-17.725,-65.225,Bolivia,South America,3,Solanum brevicaule,585.260,23.376,14.460,0.070,False
+g5876,-13.575,-72.725,Peru,South America,4,Solanum candolleanum,740.716,20.326,9.818,0.070,False
+g662,-31.875,-64.575,Argentina,South America,2,Solanum brevicaule,693.466,24.519,13.220,0.070,False
+g3310,-19.075,-65.275,Bolivia,South America,1,Solanum brevicaule,723.705,23.021,10.563,0.070,False
+g4840,-15.725,-68.925,Bolivia,South America,2,Solanum acaule,804.935,16.311,6.531,0.070,False
+g6635,-11.775,-75.725,Peru,South America,2,Solanum candolleanum,669.376,18.008,8.444,0.069,False
+g2787,-20.725,-65.375,Bolivia,South America,1,Solanum berthaultii,436.960,23.442,8.648,0.069,False
+g2339,-22.425,-65.075,Argentina,South America,5,Solanum acaule,577.825,23.079,12.810,0.069,False
+g2637,-21.425,-65.775,Bolivia,South America,2,Solanum infundibuliforme,298.359,22.673,7.457,0.069,False
+g7142,-10.075,-77.175,Peru,South America,4,Solanum acaule,668.969,19.362,9.298,0.069,False
+g5594,-14.075,-68.925,Peru,South America,1,Solanum acaule,1806.807,26.808,18.193,0.069,False
+g7794,-8.175,-77.875,Peru,South America,1,Solanum acaule,691.251,20.241,9.566,0.069,False
+g6990,-10.625,-76.175,Peru,South America,5,Solanum candolleanum,847.300,17.648,7.813,0.069,False
+g1840,-24.725,-66.225,Argentina,South America,1,Solanum infundibuliforme,768.048,18.400,5.186,0.069,False
+g6602,-11.875,-75.225,Peru,South America,2,Solanum candolleanum,725.581,18.264,9.291,0.069,False
+g3531,-18.275,-66.325,Bolivia,South America,2,Solanum acaule,454.619,20.274,7.384,0.069,False
+g3132,-19.575,-65.375,Bolivia,South America,15,Solanum brevicaule,461.604,21.985,9.152,0.069,False
+g3175,-19.475,-64.675,Bolivia,South America,4,Solanum brevicaule,552.499,23.690,12.969,0.068,False
+g6717,-11.475,-75.925,Peru,South America,1,Solanum candolleanum,662.328,17.974,8.547,0.068,False
+g1004,-28.425,-65.175,Argentina,South America,6,Solanum brevicaule; Solanum vernei,774.830,27.829,16.439,0.068,False
+g3845,-17.575,-66.275,Bolivia,South America,12,Solanum berthaultii; Solanum brevicaule,542.651,23.130,10.196,0.068,False
+g4031,-17.225,-66.025,Bolivia,South America,36,Solanum acaule; Solanum brevicaule,720.787,20.880,12.105,0.067,False
+g6020,-13.375,-72.325,Peru,South America,6,Solanum candolleanum,1102.617,19.170,9.358,0.067,False
+g3884,-17.475,-67.475,Bolivia,South America,1,Solanum acaule,364.907,18.082,4.582,0.067,False
+g1208,-27.425,-66.625,Argentina,South America,3,Solanum brevicaule,459.523,23.428,11.117,0.067,False
+g3604,-18.075,-65.125,Bolivia,South America,9,Solanum berthaultii; Solanum brevicaule,537.116,24.801,13.121,0.067,False
+g2739,-20.925,-65.675,Bolivia,South America,2,Solanum brevicaule,432.566,23.345,8.128,0.067,False
+g7578,-8.875,-77.875,Peru,South America,3,Solanum acaule,517.246,22.151,12.657,0.067,False
+g4214,-16.825,-68.475,Bolivia,South America,2,Solanum acaule,574.309,16.863,3.464,0.067,False
+g5643,-13.975,-72.425,Peru,South America,2,Solanum candolleanum,994.431,18.590,6.587,0.066,False
+g4007,-17.275,-66.275,Bolivia,South America,18,Solanum acaule; Solanum brevicaule,791.341,20.672,10.184,0.066,False
+g4552,-16.225,-69.075,Peru,South America,2,Solanum acaule,846.954,16.316,10.181,0.066,False
+g3106,-19.625,-65.325,Bolivia,South America,3,Solanum brevicaule,466.060,22.184,9.221,0.066,False
+g3718,-17.775,-67.525,Bolivia,South America,8,Solanum acaule; Solanum brevicaule,367.704,18.929,4.290,0.066,False
+g4200,-16.875,-64.875,Bolivia,South America,1,Solanum brevicaule,2734.411,32.200,24.279,0.066,False
+g4734,-15.925,-68.825,Bolivia,South America,1,Solanum brevicaule,717.772,16.385,7.420,0.066,False
+g2033,-23.625,-65.425,Argentina,South America,10,Solanum brevicaule,803.672,22.405,9.648,0.065,False
+g4949,-15.525,-68.975,Bolivia,South America,1,Solanum acaule,782.926,17.116,6.623,0.065,False
+g2214,-22.975,-65.325,Argentina,South America,1,Solanum brevicaule,563.202,22.473,9.482,0.065,False
+g2150,-23.175,-65.175,Argentina,South America,16,Solanum brevicaule; Solanum infundibuliforme,738.355,22.953,11.155,0.065,False
+g4155,-16.975,-67.175,Bolivia,South America,3,Solanum okadae,763.976,18.850,8.953,0.065,False
+g4083,-17.125,-67.675,Bolivia,South America,14,Solanum acaule; Solanum brevicaule,414.353,18.153,5.879,0.065,False
+g1742,-25.125,-65.875,Argentina,South America,15,Solanum acaule; Solanum okadae,796.787,23.073,11.177,0.065,False
+g2573,-21.675,-64.975,Bolivia,South America,1,Solanum acaule,553.207,23.139,10.465,0.064,False
+g7110,-10.175,-76.275,Peru,South America,1,Solanum acaule,571.348,19.397,10.173,0.064,False
+g6278,-12.875,-74.825,Peru,South America,2,Solanum acaule,871.587,16.791,6.999,0.064,False
+g3786,-17.675,-65.275,Bolivia,South America,4,Solanum vernei,607.587,23.253,14.754,0.064,False
+g4451,-16.375,-69.225,Peru,South America,1,Solanum brevicaule,755.067,16.321,7.011,0.064,False
+g5811,-13.675,-72.425,Peru,South America,1,Solanum candolleanum,1073.708,20.148,9.171,0.064,False
+g4838,-15.725,-69.075,Bolivia,South America,5,Solanum acaule,810.422,16.528,7.215,0.064,False
+g2398,-22.275,-65.025,Argentina,South America,3,Solanum berthaultii,597.212,23.264,13.268,0.063,False
+g7325,-9.575,-77.675,Peru,South America,1,Solanum acaule,722.158,19.207,11.066,0.063,False
+g8097,-7.275,-76.475,Peru,South America,15,Solanum acaule; Solanum brevicaule; Solanum candolleanum,1279.635,32.370,23.102,0.063,False
+g2243,-22.875,-65.275,Argentina,South America,2,Solanum brevicaule; Solanum infundibuliforme,550.176,22.623,10.363,0.063,False
+g7431,-9.275,-76.575,Peru,South America,4,Solanum acaule,1034.173,19.779,11.369,0.062,False
+g1302,-27.025,-66.525,Argentina,South America,2,Solanum brevicaule,559.186,21.900,8.461,0.062,False
+g2643,-21.425,-64.425,Bolivia,South America,2,Solanum berthaultii,786.966,25.187,14.133,0.062,False
+g3841,-17.575,-67.525,Bolivia,South America,1,Solanum acaule,367.852,18.315,4.219,0.062,False
+g5638,-13.975,-73.475,Peru,South America,2,Solanum candolleanum,971.453,18.487,7.634,0.062,False
+g6114,-13.225,-71.925,Peru,South America,2,Solanum brevicaule,806.952,20.210,11.046,0.062,False
+g2131,-23.225,-65.175,Argentina,South America,4,Solanum brevicaule; Solanum infundibuliforme,754.922,22.953,11.086,0.062,False
+g5679,-13.925,-72.325,Peru,South America,4,Solanum candolleanum,989.826,18.180,6.025,0.062,False
+g3209,-19.375,-65.525,Bolivia,South America,2,Solanum acaule,559.456,22.141,9.897,0.062,False
+g4321,-16.575,-69.025,Bolivia,South America,1,Solanum acaule,735.663,16.580,6.295,0.062,False
+g3985,-17.325,-66.375,Bolivia,South America,11,Solanum acaule; Solanum brevicaule,752.923,20.807,9.588,0.061,False
+g3195,-19.425,-64.775,Bolivia,South America,3,Solanum berthaultii,517.401,23.737,13.053,0.061,False
+g1316,-26.975,-66.975,Argentina,South America,2,Solanum brevicaule,502.497,20.867,8.205,0.061,False
+g4053,-17.175,-68.425,Bolivia,South America,1,Solanum acaule,462.707,17.360,3.533,0.061,False
+g2236,-22.925,-65.275,Argentina,South America,10,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,568.253,22.610,10.271,0.061,False
+g7502,-9.125,-77.675,Peru,South America,1,Solanum acaule,560.409,19.411,10.165,0.060,False
+g1353,-26.875,-65.675,Argentina,South America,2,Solanum acaule,1373.048,23.490,13.537,0.060,False
+g3892,-17.475,-65.625,Bolivia,South America,2,Solanum brevicaule,458.534,20.226,12.019,0.060,False
+g3192,-19.425,-65.225,Bolivia,South America,6,Solanum berthaultii; Solanum brevicaule,531.097,22.579,9.902,0.060,False
+g5960,-13.475,-71.475,Peru,South America,4,Solanum brevicaule; Solanum candolleanum,712.112,19.698,9.269,0.059,False
+g6821,-11.175,-75.975,Peru,South America,3,Solanum candolleanum,820.780,17.934,8.535,0.059,False
+g6623,-11.825,-75.275,Peru,South America,2,Solanum candolleanum,730.705,18.211,9.201,0.059,False
+g2970,-20.075,-64.425,Bolivia,South America,5,Solanum brevicaule,678.667,25.077,13.854,0.059,False
+g3678,-17.875,-65.375,Bolivia,South America,2,Solanum berthaultii,530.145,24.087,13.360,0.059,False
+g5058,-15.275,-73.475,Peru,South America,2,Solanum candolleanum,298.976,19.514,7.565,0.058,False
+g4811,-15.775,-68.675,Bolivia,South America,8,Solanum acaule; Solanum candolleanum,1068.645,17.931,9.229,0.058,False
+g5165,-15.025,-73.825,Peru,South America,1,Solanum acaule,440.104,21.028,8.365,0.058,False
+g5522,-14.225,-72.025,Peru,South America,1,Solanum candolleanum,954.703,18.686,6.010,0.058,False
+g6053,-13.325,-72.025,Peru,South America,4,Solanum brevicaule; Solanum candolleanum,669.419,20.799,10.974,0.058,False
+g5516,-14.225,-73.025,Peru,South America,1,Solanum candolleanum,882.837,18.026,6.438,0.057,False
+g2605,-21.525,-65.025,Bolivia,South America,4,Solanum acaule,522.917,23.599,9.895,0.057,False
+g2165,-23.125,-65.225,Argentina,South America,6,Solanum brevicaule; Solanum infundibuliforme,676.862,22.800,10.666,0.057,False
+g5897,-13.525,-73.575,Peru,South America,1,Solanum candolleanum,869.622,21.028,10.909,0.056,False
+g3634,-17.975,-66.425,Bolivia,South America,2,Solanum acaule,475.667,20.497,7.202,0.056,False
+g4192,-16.875,-68.475,Bolivia,South America,3,Solanum acaule,556.240,16.894,3.595,0.056,False
+g2235,-22.925,-65.325,Argentina,South America,27,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,548.049,22.472,9.548,0.056,False
+g6022,-13.375,-71.975,Peru,South America,1,Solanum brevicaule,697.228,19.608,9.554,0.056,False
+g2377,-22.325,-65.075,Argentina,South America,2,Solanum acaule,566.496,23.105,12.787,0.056,False
+g3134,-19.575,-64.625,Bolivia,South America,4,Solanum acaule; Solanum brevicaule,556.994,23.877,12.994,0.056,False
+g5653,-13.975,-66.225,Bolivia,South America,20,Solanum acaule; Solanum brevicaule,1719.581,32.361,22.810,0.056,False
+g6024,-13.375,-71.875,Peru,South America,3,Solanum candolleanum,656.625,19.815,9.944,0.056,False
+g4052,-17.175,-68.475,Bolivia,South America,3,Solanum acaule,471.781,17.431,3.503,0.056,False
+g2478,-22.075,-65.825,Argentina,South America,4,Solanum acaule,309.483,21.966,5.061,0.056,False
+g4030,-17.225,-66.175,Bolivia,South America,6,Solanum brevicaule,806.605,20.206,10.679,0.056,False
+g6019,-13.375,-72.775,Peru,South America,1,Solanum candolleanum,1366.959,20.279,10.474,0.055,False
+g3147,-19.525,-65.775,Bolivia,South America,9,Solanum brevicaule,647.640,21.386,7.795,0.055,False
+g5944,-13.475,-72.925,Peru,South America,2,Solanum acaule,866.576,21.131,10.710,0.055,False
+g4176,-16.925,-67.175,Bolivia,South America,3,Solanum okadae,839.778,19.908,10.069,0.055,False
+g3043,-19.825,-66.525,Bolivia,South America,2,Solanum berthaultii,194.988,19.166,5.456,0.055,False
+g7390,-9.375,-76.625,Peru,South America,1,Solanum acaule,827.302,19.719,11.082,0.055,False
+g5614,-14.025,-73.225,Peru,South America,2,Solanum candolleanum,874.638,19.703,8.598,0.054,False
+g6339,-12.675,-75.225,Peru,South America,2,Solanum candolleanum,787.292,16.939,6.942,0.054,False
+g2446,-22.175,-65.025,Argentina,South America,1,Solanum acaule,576.250,23.178,12.859,0.054,False
+g5694,-13.875,-73.025,Peru,South America,3,Solanum candolleanum,859.578,20.977,10.065,0.054,False
+g6081,-13.275,-72.225,Peru,South America,3,Solanum brevicaule; Solanum candolleanum,857.405,21.282,11.807,0.054,False
+g6146,-13.175,-72.425,Peru,South America,2,Solanum candolleanum,1785.232,22.166,13.018,0.054,False
+g5249,-14.875,-74.125,Peru,South America,1,Solanum candolleanum,438.578,20.833,8.527,0.054,False
+g4132,-17.025,-67.875,Bolivia,South America,4,Solanum acaule,437.428,17.758,4.490,0.053,False
+g3578,-18.125,-65.125,Bolivia,South America,4,Solanum berthaultii; Solanum brevicaule,550.018,24.908,12.978,0.053,False
+g5642,-13.975,-72.975,Peru,South America,24,Solanum brevicaule; Solanum candolleanum,868.013,18.689,7.678,0.053,False
+g4481,-16.325,-69.225,Peru,South America,4,Solanum brevicaule,779.117,16.239,7.988,0.053,False
+g4918,-15.575,-69.075,Bolivia,South America,2,Solanum candolleanum,780.779,16.809,6.498,0.053,False
+g6809,-11.225,-67.975,Bolivia,South America,7,Solanum acaule; Solanum brevicaule,1956.105,32.030,22.853,0.053,False
+g5421,-14.425,-71.975,Peru,South America,2,Solanum candolleanum,1002.432,17.934,4.632,0.053,False
+g6789,-11.275,-75.925,Peru,South America,2,Solanum acaule,684.514,18.081,8.936,0.053,False
+g3424,-18.675,-66.125,Bolivia,South America,3,Solanum brevicaule,433.176,20.741,8.222,0.053,False
+g6385,-12.525,-75.175,Peru,South America,3,Solanum candolleanum,832.744,17.438,7.816,0.053,False
+g3129,-19.575,-65.525,Bolivia,South America,3,Solanum brevicaule,450.753,22.801,9.937,0.052,False
+g1739,-25.125,-66.175,Argentina,South America,4,Solanum brevicaule,661.403,21.470,8.613,0.052,False
+g4346,-16.525,-69.025,Bolivia,South America,3,Solanum brevicaule,738.293,16.544,7.308,0.052,False
+g6926,-10.825,-75.875,Peru,South America,3,Solanum acaule,1071.437,18.816,10.049,0.051,False
+g3782,-17.675,-66.475,Bolivia,South America,5,Solanum acaule,531.034,21.005,7.901,0.051,False
+g2812,-20.625,-65.225,Bolivia,South America,4,Solanum acaule; Solanum brevicaule,402.848,23.577,9.977,0.051,False
+g3423,-18.675,-66.875,Bolivia,South America,2,Solanum acaule,295.012,19.345,7.481,0.050,False
+g3663,-17.925,-65.125,Bolivia,South America,2,Solanum brevicaule,544.517,24.495,13.861,0.050,False
+g3196,-19.425,-64.725,Bolivia,South America,8,Solanum acaule,536.417,23.733,13.149,0.050,False
+g3568,-18.175,-64.175,Bolivia,South America,2,Solanum berthaultii,647.735,26.023,16.376,0.050,False
+g2032,-23.625,-65.525,Argentina,South America,43,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,715.273,21.705,8.223,0.050,False
+g2130,-23.225,-65.225,Argentina,South America,19,Solanum brevicaule; Solanum infundibuliforme,709.859,22.792,10.530,0.050,False
+g3284,-19.175,-64.675,Bolivia,South America,4,Solanum berthaultii,552.130,24.582,14.013,0.050,False
+g1726,-25.175,-65.875,Argentina,South America,18,Solanum acaule; Solanum brevicaule; Solanum vernei,767.311,23.166,11.180,0.050,False
+g4892,-15.625,-68.925,Bolivia,South America,3,Solanum candolleanum,790.567,16.824,6.811,0.050,False
+g5959,-13.475,-71.525,Peru,South America,4,Solanum candolleanum,643.645,19.284,8.811,0.050,False
+g6297,-12.825,-74.525,Peru,South America,4,Solanum candolleanum,730.310,19.393,10.275,0.049,False
+g5637,-13.975,-73.975,Peru,South America,2,Solanum acaule; Solanum candolleanum,891.419,18.100,6.340,0.049,False
+g5998,-13.425,-71.825,Peru,South America,18,Solanum brevicaule; Solanum candolleanum,614.665,19.930,9.829,0.049,False
+g5677,-13.925,-74.425,Peru,South America,2,Solanum candolleanum,886.198,17.520,5.921,0.049,False
+g1740,-25.125,-66.125,Argentina,South America,2,Solanum brevicaule,647.499,21.744,8.924,0.048,False
+g2673,-21.325,-63.725,Bolivia,South America,1,Solanum berthaultii,984.863,28.957,17.149,0.048,False
+g7041,-10.375,-76.225,Peru,South America,2,Solanum candolleanum,692.552,18.909,9.448,0.047,False
+g2914,-20.275,-64.675,Bolivia,South America,1,Solanum acaule,545.788,24.513,12.674,0.046,False
+g6264,-12.925,-74.725,Peru,South America,1,Solanum candolleanum,831.722,17.198,7.503,0.046,False
+g5985,-13.425,-74.225,Peru,South America,1,Solanum acaule,892.613,18.842,8.093,0.046,False
+g6163,-13.125,-74.225,Peru,South America,2,Solanum candolleanum,630.266,20.351,10.059,0.045,False
+g6822,-11.175,-75.925,Peru,South America,2,Solanum acaule,683.629,18.101,9.018,0.045,False
+g5517,-14.225,-72.975,Peru,South America,6,Solanum candolleanum,884.832,17.563,5.984,0.045,False
+g2971,-20.075,-64.375,Bolivia,South America,3,Solanum brevicaule,709.500,25.265,14.127,0.045,False
+g2397,-22.275,-65.075,Argentina,South America,3,Solanum acaule; Solanum berthaultii,554.357,23.074,12.731,0.044,False
+g1847,-24.675,-66.175,Argentina,South America,2,Solanum brevicaule,766.098,18.532,5.125,0.044,False
+g1235,-27.275,-65.075,Argentina,South America,2,Solanum brevicaule,955.337,28.694,17.526,0.044,False
+g3003,-19.975,-64.425,Bolivia,South America,2,Solanum brevicaule,703.407,24.884,13.834,0.044,False
+g6049,-13.325,-72.325,Peru,South America,1,Solanum candolleanum,1148.267,19.599,9.988,0.044,False
+g5903,-13.525,-72.875,Peru,South America,2,Solanum candolleanum,845.181,20.412,9.917,0.043,False
+g1638,-25.575,-66.425,Argentina,South America,1,Solanum brevicaule,663.815,20.942,7.391,0.043,False
+g4107,-17.075,-68.575,Bolivia,South America,7,Solanum acaule,512.771,17.286,3.580,0.043,False
+g4784,-15.825,-68.875,Bolivia,South America,2,Solanum acaule,795.132,16.432,7.269,0.043,False
+g3597,-18.075,-67.625,Bolivia,South America,2,Solanum acaule,401.202,19.429,4.474,0.043,False
+g3783,-17.675,-66.325,Bolivia,South America,6,Solanum brevicaule,479.859,22.359,9.165,0.043,False
+g6589,-11.925,-74.925,Peru,South America,1,Solanum acaule,982.804,18.610,10.709,0.042,False
+g3206,-19.375,-65.925,Bolivia,South America,8,Solanum acaule; Solanum brevicaule,455.271,20.232,6.599,0.042,False
+g4947,-15.525,-69.075,Bolivia,South America,2,Solanum candolleanum,843.242,16.826,6.183,0.042,False
+g6692,-11.525,-76.725,Peru,South America,3,Solanum acaule,289.350,21.327,15.198,0.042,False
+g2983,-20.025,-64.425,Bolivia,South America,2,Solanum brevicaule,688.194,25.021,13.905,0.042,False
+g7111,-10.175,-76.175,Peru,South America,4,Solanum candolleanum,532.098,20.347,11.244,0.041,False
+g6224,-13.025,-72.975,Peru,South America,4,Solanum candolleanum,1534.366,22.435,13.442,0.041,False
+g3843,-17.575,-66.375,Bolivia,South America,10,Solanum berthaultii; Solanum brevicaule,554.279,22.588,9.729,0.041,False
+g6649,-11.725,-75.425,Peru,South America,2,Solanum candolleanum,644.342,17.675,8.664,0.041,False
+g763,-30.575,-63.425,Argentina,South America,2,Solanum brevicaule,809.370,26.824,16.414,0.041,False
+g7055,-10.325,-76.175,Peru,South America,2,Solanum candolleanum,705.528,19.431,10.161,0.040,False
+g2779,-20.775,-64.975,Bolivia,South America,2,Solanum brevicaule,464.253,23.571,11.224,0.040,False
+g1317,-26.975,-66.875,Argentina,South America,1,Solanum brevicaule,529.990,20.950,8.062,0.040,False
+g3951,-17.375,-66.275,Bolivia,South America,4,Solanum acaule; Solanum brevicaule,677.508,22.552,11.074,0.040,False
+g2607,-21.525,-64.775,Bolivia,South America,1,Solanum berthaultii,685.344,24.350,12.100,0.039,False
+g3264,-19.225,-64.825,Bolivia,South America,2,Solanum brevicaule,540.026,23.886,13.233,0.039,False
+g3312,-19.075,-65.175,Bolivia,South America,2,Solanum berthaultii,680.215,23.443,11.057,0.039,False
+g3150,-19.525,-65.575,Bolivia,South America,2,Solanum acaule,544.592,22.506,9.636,0.037,False
+g2619,-21.475,-65.725,Bolivia,South America,2,Solanum infundibuliforme,318.810,23.010,7.724,0.037,False
+g1812,-24.875,-65.675,Argentina,South America,2,Solanum brevicaule,771.151,23.056,12.414,0.037,False
+g4233,-16.775,-68.375,Bolivia,South America,5,Solanum acaule,564.266,16.990,3.559,0.037,False
+g2459,-22.125,-65.575,Argentina,South America,1,Solanum acaule,331.011,22.252,6.733,0.036,False
+g3614,-18.025,-65.225,Bolivia,South America,1,Solanum berthaultii,539.500,24.622,12.976,0.036,False
+g3576,-18.125,-67.625,Bolivia,South America,3,Solanum acaule,405.369,19.455,4.411,0.036,False
+g7569,-8.925,-77.825,Peru,South America,9,Solanum acaule; Solanum candolleanum,546.147,21.883,12.571,0.036,False
+g4108,-17.075,-68.425,Bolivia,South America,2,Solanum acaule,488.249,17.088,3.684,0.036,False
+g6636,-11.775,-75.525,Peru,South America,1,Solanum candolleanum,613.963,18.278,8.918,0.036,False
+g3401,-18.775,-66.025,Bolivia,South America,3,Solanum brevicaule,428.891,20.815,8.524,0.036,False
+g3265,-19.225,-64.475,Bolivia,South America,6,Solanum berthaultii; Solanum brevicaule,643.049,25.162,14.744,0.035,False
+g6451,-12.275,-75.825,Peru,South America,2,Solanum candolleanum,727.545,18.167,8.947,0.035,False
+g6427,-12.375,-75.075,Peru,South America,2,Solanum candolleanum,724.452,18.069,8.951,0.035,False
+g5914,-13.525,-71.925,Peru,South America,1,Solanum candolleanum,739.951,19.918,9.121,0.034,False
+g6341,-12.675,-74.725,Peru,South America,1,Solanum acaule,844.126,18.275,9.238,0.034,False
+g3240,-19.275,-64.825,Bolivia,South America,2,Solanum berthaultii,541.869,23.862,13.266,0.034,False
+g7387,-9.375,-77.025,Peru,South America,2,Solanum acaule,700.190,18.532,8.309,0.034,False
+g3860,-17.525,-66.275,Bolivia,South America,2,Solanum berthaultii,539.392,23.140,10.353,0.034,False
+g5987,-13.425,-73.925,Peru,South America,2,Solanum candolleanum,876.501,20.535,10.137,0.032,False
+g3214,-19.375,-64.875,Bolivia,South America,2,Solanum brevicaule,555.401,23.729,12.704,0.032,False
+g3000,-19.975,-65.575,Bolivia,South America,2,Solanum brevicaule,464.499,23.340,9.129,0.032,False
+g7428,-9.275,-77.575,Peru,South America,3,Solanum acaule,703.915,18.999,9.501,0.031,False
+g3215,-19.375,-64.775,Bolivia,South America,8,Solanum berthaultii; Solanum brevicaule,530.554,23.900,13.332,0.031,False
+g2458,-22.125,-65.625,Argentina,South America,6,Solanum vernei,328.747,22.155,6.223,0.030,False
+g2315,-22.525,-65.075,Argentina,South America,6,Solanum brevicaule,578.477,23.314,13.051,0.029,False
+g2128,-23.225,-65.425,Argentina,South America,19,Solanum brevicaule; Solanum infundibuliforme,640.868,22.214,7.942,0.029,False
+g1640,-25.525,-65.525,Argentina,South America,1,Solanum brevicaule,546.384,24.485,13.120,0.029,False
+g5943,-13.475,-72.975,Peru,South America,1,Solanum acaule,815.024,20.544,10.050,0.029,False
+g1770,-25.025,-66.175,Argentina,South America,2,Solanum brevicaule,736.663,20.883,8.171,0.028,False
+g2149,-23.175,-65.225,Argentina,South America,2,Solanum infundibuliforme,696.715,22.800,10.600,0.027,False
+g4922,-15.575,-68.675,Bolivia,South America,2,Solanum candolleanum,998.079,19.007,10.059,0.026,False
+g7386,-9.375,-77.075,Peru,South America,2,Solanum brevicaule,714.226,18.438,8.121,0.026,False
+g7174,-9.975,-77.425,Peru,South America,1,Solanum acaule,509.346,18.867,10.483,0.025,False
+g3598,-18.075,-67.475,Bolivia,South America,3,Solanum acaule,400.455,19.688,4.401,0.025,False
+g2425,-22.225,-64.925,Argentina,South America,7,Solanum berthaultii,672.980,23.567,13.568,0.025,False
+g7274,-9.725,-77.475,Peru,South America,1,Solanum acaule,789.617,19.028,10.003,0.025,False
+g2314,-22.525,-65.125,Argentina,South America,8,Solanum brevicaule,565.020,23.147,12.564,0.024,False
+g2859,-20.425,-65.275,Bolivia,South America,1,Solanum acaule,463.268,22.984,9.880,0.023,False
+g2460,-22.125,-65.525,Argentina,South America,1,Solanum infundibuliforme,341.535,22.345,7.235,0.022,False
+g4615,-16.125,-68.975,Bolivia,South America,2,Solanum acaule,822.838,16.278,9.456,0.022,False
+g5490,-14.275,-72.075,Peru,South America,2,Solanum candolleanum,949.774,18.649,5.780,0.022,False
+g1583,-25.925,-65.975,Argentina,South America,2,Solanum brevicaule,635.890,21.772,8.846,0.021,False
+g5127,-15.125,-69.975,Peru,South America,6,Solanum brevicaule; Solanum candolleanum,671.624,18.857,4.766,0.020,False
+g6110,-13.225,-73.575,Peru,South America,2,Solanum candolleanum,830.896,21.049,10.871,0.019,False
+g2062,-23.525,-65.275,Argentina,South America,2,Solanum acaule,860.408,22.753,10.267,0.019,False
+g7670,-8.575,-77.675,Peru,South America,1,Solanum acaule,856.173,19.775,9.577,0.017,False
+g4010,-17.275,-65.775,Bolivia,South America,2,Solanum brevicaule,833.849,21.802,14.074,0.017,False
+g3675,-17.875,-66.525,Bolivia,South America,1,Solanum acaule,481.250,20.364,7.104,0.016,False
+g3205,-19.375,-65.975,Bolivia,South America,9,Solanum brevicaule,394.538,19.866,6.095,0.016,False
+g4154,-16.975,-67.225,Bolivia,South America,10,Solanum acaule; Solanum okadae,858.457,19.172,9.412,0.014,False
+g3885,-17.475,-67.425,Bolivia,South America,1,Solanum acaule,361.350,18.135,4.863,0.013,False
+g4588,-16.175,-69.075,Bolivia,South America,6,Solanum brevicaule,854.030,16.163,9.933,0.000,False
+g4709,-15.975,-68.725,Bolivia,South America,2,Solanum acaule,629.697,16.323,7.002,0.000,False
+g4590,-16.175,-68.575,Bolivia,South America,12,Solanum acaule,613.789,16.561,7.113,0.000,False
+g1769,-25.025,-66.225,Argentina,South America,17,Solanum brevicaule,785.416,20.609,7.838,0.000,False
+g1856,-24.625,-66.175,Argentina,South America,12,Solanum acaule; Solanum brevicaule,781.619,18.199,4.480,0.000,False
+g2053,-23.575,-65.325,Argentina,South America,21,Solanum acaule; Solanum brevicaule; Solanum okadae,853.458,22.783,10.305,0.000,False
+g2076,-23.475,-65.425,Argentina,South America,5,Solanum brevicaule,752.110,22.133,8.247,0.000,False
+g2052,-23.575,-65.375,Argentina,South America,15,Solanum acaule; Solanum brevicaule; Solanum okadae,828.903,22.524,9.690,0.000,False
+g4385,-16.475,-68.775,Bolivia,South America,3,Solanum acaule,621.994,16.625,7.630,0.000,False
+g3227,-19.325,-64.825,Bolivia,South America,4,Solanum berthaultii,527.764,23.894,13.197,0.000,False
+g7599,-8.825,-77.275,Peru,South America,1,Solanum acaule,808.221,19.615,9.689,0.000,False
+g3228,-19.325,-64.775,Bolivia,South America,3,Solanum brevicaule,538.433,23.867,13.413,0.000,False
+g6117,-13.225,-71.625,Peru,South America,1,Solanum acaule,762.986,21.821,13.010,0.000,False
+g6147,-13.175,-71.425,Peru,South America,2,Solanum candolleanum,1280.295,24.516,15.892,0.000,False
+g6140,-13.175,-74.225,Peru,South America,14,Solanum acaule; Solanum candolleanum,640.928,20.194,9.786,0.000,False
+g4921,-15.575,-68.725,Bolivia,South America,12,Solanum acaule; Solanum candolleanum,951.225,19.404,10.236,0.000,False
+g4614,-16.125,-69.075,Bolivia,South America,4,Solanum acaule; Solanum brevicaule,851.274,16.026,9.698,0.000,False
+g4592,-16.175,-67.725,Bolivia,South America,1,Solanum acaule,1583.374,23.590,15.353,0.000,False
+g4891,-15.625,-69.075,Bolivia,South America,7,Solanum acaule; Solanum candolleanum,782.640,16.662,6.683,0.000,False
+g3368,-18.875,-66.775,Bolivia,South America,1,Solanum acaule,305.018,19.384,9.239,0.000,False
+g3361,-18.925,-65.125,Bolivia,South America,2,Solanum berthaultii,770.597,24.269,11.672,0.000,False
+g3360,-18.925,-65.325,Bolivia,South America,4,Solanum brevicaule,815.108,23.181,10.986,0.000,False
+g3322,-19.025,-65.275,Bolivia,South America,33,Solanum berthaultii; Solanum brevicaule; Solanum infundibuliforme,838.450,23.090,10.699,0.000,False
+g3311,-19.075,-65.225,Bolivia,South America,18,Solanum berthaultii; Solanum brevicaule,695.136,23.205,10.659,0.000,False
+g3207,-19.375,-65.875,Bolivia,South America,5,Solanum brevicaule,520.998,20.538,7.041,0.000,False
+g3193,-19.425,-65.175,Bolivia,South America,3,Solanum berthaultii,541.466,22.850,10.404,0.000,False
+g3191,-19.425,-65.375,Bolivia,South America,6,Solanum brevicaule,548.459,21.792,9.254,0.000,False
+g6072,-13.275,-74.325,Peru,South America,2,Solanum acaule,744.347,18.604,8.085,0.000,False
+g3172,-19.475,-65.625,Bolivia,South America,11,Solanum acaule; Solanum brevicaule,635.028,21.699,8.790,0.000,False
+g3169,-19.475,-65.775,Bolivia,South America,7,Solanum brevicaule,650.061,20.876,7.429,0.000,False
+g6085,-13.275,-71.675,Peru,South America,2,Solanum candolleanum,642.782,20.662,11.620,0.000,False
+g6056,-13.325,-71.575,Peru,South America,2,Solanum brevicaule,649.327,21.044,11.571,0.000,False
+g6082,-13.275,-72.125,Peru,South America,12,Solanum acaule; Solanum brevicaule; Solanum candolleanum,622.385,20.907,11.384,0.000,False
+g2959,-20.125,-65.475,Bolivia,South America,5,Solanum brevicaule,477.721,22.588,8.300,0.000,False
+g6050,-13.325,-72.175,Peru,South America,11,Solanum acaule; Solanum brevicaule; Solanum candolleanum,608.720,20.834,11.117,0.000,False
+g3130,-19.575,-65.475,Bolivia,South America,6,Solanum brevicaule,448.751,21.629,8.846,0.000,False
+g3127,-19.575,-65.725,Bolivia,South America,8,Solanum acaule; Solanum berthaultii; Solanum brevicaule,668.842,21.714,8.098,0.000,False
+g2881,-20.375,-65.275,Bolivia,South America,1,Solanum acaule,460.833,22.933,9.956,0.000,False
+g6534,-12.075,-75.225,Peru,South America,10,Solanum candolleanum,715.674,18.494,9.143,0.000,False
+g6511,-12.125,-76.225,Peru,South America,27,Solanum acaule; Solanum candolleanum,463.357,19.962,11.701,0.000,False
+g6497,-12.175,-76.275,Peru,South America,4,Solanum acaule,395.371,19.444,11.687,0.000,False
+g3152,-19.525,-65.475,Bolivia,South America,2,Solanum brevicaule,482.754,21.547,8.934,0.000,False
+g6357,-12.625,-74.625,Peru,South America,1,Solanum acaule,851.711,19.932,11.317,0.000,False
+g3126,-19.575,-65.775,Bolivia,South America,42,Solanum acaule; Solanum berthaultii; Solanum brevicaule,634.247,21.548,7.780,0.000,False
+g3108,-19.625,-65.075,Bolivia,South America,21,Solanum acaule; Solanum brevicaule,512.901,22.659,10.328,0.000,False
+g3148,-19.525,-65.725,Bolivia,South America,8,Solanum acaule; Solanum brevicaule,696.887,21.670,8.230,0.000,False
+g3131,-19.575,-65.425,Bolivia,South America,15,Solanum berthaultii; Solanum brevicaule,451.281,21.807,9.000,0.000,False
+g6243,-12.975,-74.725,Peru,South America,4,Solanum candolleanum,839.053,16.966,7.172,0.000,False
+g3046,-19.825,-65.475,Bolivia,South America,4,Solanum brevicaule; Solanum infundibuliforme,420.365,21.884,8.333,0.000,False
+g3060,-19.775,-65.475,Bolivia,South America,2,Solanum brevicaule,419.180,21.850,8.415,0.000,False
+g3103,-19.625,-65.675,Bolivia,South America,12,Solanum acaule; Solanum brevicaule,576.164,21.958,8.354,0.000,False
+g4215,-16.825,-68.425,Bolivia,South America,2,Solanum acaule,570.403,17.060,3.677,0.000,False
+g4323,-16.575,-68.825,Bolivia,South America,3,Solanum acaule,566.686,16.744,6.402,0.000,False
+g4347,-16.525,-68.675,Bolivia,South America,9,Solanum acaule,604.566,16.587,6.083,0.000,False
+g5879,-13.575,-71.775,Peru,South America,5,Solanum brevicaule; Solanum candolleanum,621.389,19.680,8.777,0.000,False
+g3258,-19.225,-65.825,Bolivia,South America,20,Solanum brevicaule,519.692,21.013,8.046,0.000,False
+g5902,-13.525,-72.975,Peru,South America,1,Solanum candolleanum,794.628,20.501,9.888,0.000,False
+g5839,-13.625,-73.075,Peru,South America,4,Solanum acaule; Solanum candolleanum,762.231,21.471,10.868,0.000,False
+g3283,-19.175,-64.925,Bolivia,South America,1,Solanum brevicaule,595.761,23.727,12.426,0.000,False
+g2610,-21.525,-64.525,Bolivia,South America,5,Solanum berthaultii,758.356,25.119,13.859,0.000,False
+g2608,-21.525,-64.725,Bolivia,South America,6,Solanum acaule; Solanum berthaultii,708.528,24.470,12.461,0.000,False
+g3300,-19.125,-64.675,Bolivia,South America,4,Solanum berthaultii,545.077,24.705,13.864,0.000,False
+g5847,-13.625,-71.825,Peru,South America,2,Solanum brevicaule,661.842,19.073,7.871,0.000,False
+g5841,-13.625,-72.875,Peru,South America,2,Solanum candolleanum,840.203,20.887,10.179,0.000,False
+g5846,-13.625,-72.075,Peru,South America,1,Solanum candolleanum,795.911,19.463,8.194,0.000,False
+g5990,-13.425,-73.725,Peru,South America,3,Solanum candolleanum,884.285,20.569,10.363,0.000,False
+g5956,-13.475,-71.975,Peru,South America,31,Solanum acaule; Solanum candolleanum,725.300,19.437,8.852,0.000,False
+g2765,-20.825,-65.675,Bolivia,South America,3,Solanum brevicaule,433.415,23.552,8.357,0.000,False
+g2699,-21.125,-65.775,Bolivia,South America,10,Solanum acaule; Solanum brevicaule,306.292,22.471,7.470,0.000,False
+g2982,-20.025,-65.525,Bolivia,South America,7,Solanum brevicaule; Solanum infundibuliforme,466.140,23.440,9.222,0.000,False
+g6637,-11.775,-75.475,Peru,South America,12,Solanum acaule; Solanum candolleanum,604.178,18.289,9.005,0.000,False
+g6713,-11.475,-76.625,Peru,South America,7,Solanum acaule; Solanum candolleanum,339.511,20.285,12.782,0.000,False
+g5717,-13.825,-71.825,Peru,South America,2,Solanum brevicaule,653.379,20.597,8.610,0.000,False
+g5804,-13.675,-73.375,Peru,South America,7,Solanum acaule; Solanum candolleanum,760.757,20.885,10.646,0.000,False
+g6644,-11.725,-76.625,Peru,South America,1,Solanum acaule,283.338,20.646,14.120,0.000,False
+g5836,-13.625,-73.375,Peru,South America,14,Solanum brevicaule; Solanum candolleanum,742.939,20.944,10.755,0.000,False
+g5994,-13.425,-72.125,Peru,South America,1,Solanum candolleanum,726.831,19.975,9.761,0.000,False
+g6015,-13.375,-74.275,Peru,South America,2,Solanum candolleanum,858.563,18.602,7.886,0.000,False
+g6001,-13.425,-71.475,Peru,South America,3,Solanum candolleanum,704.989,19.477,9.359,0.000,False
+g6016,-13.375,-73.875,Peru,South America,6,Solanum candolleanum,855.534,21.532,11.327,0.000,False
+g5957,-13.475,-71.925,Peru,South America,11,Solanum candolleanum,700.056,19.577,9.047,0.000,False
+g5984,-13.425,-74.325,Peru,South America,2,Solanum acaule,910.449,18.321,7.594,0.000,False
+g5913,-13.525,-71.975,Peru,South America,17,Solanum acaule; Solanum brevicaule; Solanum candolleanum,741.689,19.836,8.992,0.000,False
+g3755,-17.725,-65.175,Bolivia,South America,6,Solanum berthaultii; Solanum brevicaule,607.271,23.356,14.477,0.000,False
+g3499,-18.375,-66.975,Bolivia,South America,2,Solanum brevicaule,351.111,18.937,5.335,0.000,False
+g3478,-18.475,-64.125,Bolivia,South America,1,Solanum acaule,418.099,26.461,15.934,0.000,False
+g3442,-18.625,-66.275,Bolivia,South America,5,Solanum brevicaule,411.632,20.180,7.379,0.000,False
+g3440,-18.625,-66.925,Bolivia,South America,21,Solanum acaule; Solanum brevicaule,288.140,19.457,7.073,0.000,False
+g3427,-18.675,-64.175,Bolivia,South America,10,Solanum brevicaule,901.426,26.414,15.238,0.000,False
+g3403,-18.775,-65.525,Bolivia,South America,1,Solanum acaule,718.735,22.867,12.052,0.000,False
+g3637,-17.975,-65.125,Bolivia,South America,4,Solanum brevicaule,532.646,24.773,13.693,0.000,False
+g2481,-22.075,-65.475,Bolivia,South America,6,Solanum brevicaule,342.075,22.217,7.496,0.000,False
+g3631,-17.975,-67.125,Bolivia,South America,2,Solanum acaule,670.877,18.791,4.819,0.000,False
+g3609,-18.025,-66.375,Bolivia,South America,26,Solanum acaule; Solanum brevicaule,504.492,20.576,7.331,0.000,False
+g6771,-11.325,-75.625,Peru,South America,4,Solanum candolleanum,508.123,20.608,12.570,0.000,False
+g2464,-22.125,-65.025,Argentina,South America,14,Solanum acaule; Solanum vernei,560.161,23.075,12.546,0.000,False
+g6736,-11.425,-76.575,Peru,South America,6,Solanum acaule; Solanum candolleanum,436.534,19.100,10.829,0.000,False
+g2642,-21.425,-64.475,Bolivia,South America,6,Solanum berthaultii,761.428,25.025,13.971,0.000,False
+g2461,-22.125,-65.475,Argentina,South America,25,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,342.980,22.143,7.551,0.000,False
+g3263,-19.225,-64.875,Bolivia,South America,4,Solanum brevicaule,570.967,23.789,12.887,0.000,False
+g3279,-19.175,-65.225,Bolivia,South America,5,Solanum brevicaule,534.892,23.097,10.483,0.000,False
+g2456,-22.125,-65.725,Argentina,South America,29,Solanum acaule; Solanum infundibuliforme,314.688,22.021,5.267,0.000,False
+g2457,-22.125,-65.675,Argentina,South America,9,Solanum acaule,322.278,22.091,5.748,0.000,False
+g2638,-21.425,-65.725,Bolivia,South America,16,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,313.426,22.978,7.805,0.000,False
+g2424,-22.225,-64.975,Argentina,South America,17,Solanum berthaultii,639.177,23.141,13.180,0.000,False
+g2422,-22.225,-65.075,Argentina,South America,6,Solanum acaule; Solanum berthaultii,530.110,23.006,12.560,0.000,False
+g2423,-22.225,-65.025,Argentina,South America,4,Solanum acaule,581.676,23.206,13.095,0.000,False
+g3579,-18.125,-65.075,Bolivia,South America,14,Solanum berthaultii; Solanum brevicaule,529.527,25.036,13.234,0.000,False
+g3601,-18.075,-66.375,Bolivia,South America,1,Solanum brevicaule,496.359,20.530,7.359,0.000,False
+g3602,-18.075,-65.225,Bolivia,South America,1,Solanum berthaultii,546.272,24.685,12.769,0.000,False
+g5417,-14.425,-73.225,Peru,South America,4,Solanum candolleanum,923.160,16.973,4.574,0.000,False
+g5442,-14.375,-72.875,Peru,South America,6,Solanum acaule; Solanum brevicaule; Solanum candolleanum,907.438,17.075,4.916,0.000,False
+g5491,-14.275,-72.025,Peru,South America,2,Solanum acaule,948.576,18.560,5.786,0.000,False
+g3542,-18.225,-65.275,Bolivia,South America,3,Solanum berthaultii,585.931,24.900,12.060,0.000,False
+g3760,-17.725,-64.875,Bolivia,South America,2,Solanum berthaultii,931.986,24.687,16.402,0.000,False
+g3719,-17.775,-67.475,Bolivia,South America,2,Solanum brevicaule,355.621,18.843,4.283,0.000,False
+g3699,-17.825,-69.075,Bolivia,South America,2,Solanum brevicaule,308.449,15.712,1.633,0.000,False
+g3662,-17.925,-65.175,Bolivia,South America,3,Solanum berthaultii; Solanum brevicaule,530.848,24.560,13.840,0.000,False
+g3661,-17.925,-65.325,Bolivia,South America,3,Solanum berthaultii; Solanum brevicaule,518.812,24.583,13.524,0.000,False
+g3798,-17.625,-67.525,Bolivia,South America,3,Solanum brevicaule,359.621,18.499,4.263,0.000,False
+g7106,-10.175,-77.175,Peru,South America,1,Solanum acaule,613.453,19.795,10.000,0.000,False
+g4025,-17.225,-67.925,Bolivia,South America,7,Solanum acaule; Solanum candolleanum,431.074,17.895,4.639,0.000,False
+g4029,-17.225,-66.525,Bolivia,South America,2,Solanum brevicaule,745.593,20.568,9.646,0.000,False
+g2439,-22.175,-65.525,Argentina,South America,1,Solanum infundibuliforme,340.874,22.257,7.260,0.000,False
+g7022,-10.475,-76.975,Peru,South America,1,Solanum candolleanum,565.495,18.955,8.572,0.000,False
+g7023,-10.475,-76.475,Peru,South America,3,Solanum candolleanum,735.073,18.855,8.882,0.000,False
+g2399,-22.275,-64.975,Argentina,South America,57,Solanum berthaultii,646.376,23.165,13.325,0.000,False
+g2400,-22.275,-64.925,Argentina,South America,5,Solanum berthaultii,668.074,23.534,13.657,0.000,False
+g4129,-17.025,-68.825,Bolivia,South America,6,Solanum acaule,580.212,17.565,3.239,0.000,False
+g4967,-15.475,-68.325,Bolivia,South America,1,Solanum acaule,1594.683,23.743,15.717,0.000,False
+g4948,-15.525,-69.025,Bolivia,South America,2,Solanum acaule,768.799,16.885,6.261,0.000,False
+g4003,-17.275,-68.725,Bolivia,South America,2,Solanum brevicaule,464.745,17.663,2.396,0.000,False
+g4180,-16.925,-65.375,Bolivia,South America,1,Solanum acaule,3666.451,30.462,22.366,0.000,False
+g3983,-17.325,-67.725,Bolivia,South America,1,Solanum acaule,331.845,18.017,4.574,0.000,False
+g3986,-17.325,-66.325,Bolivia,South America,19,Solanum brevicaule,734.768,21.454,10.354,0.000,False
+g5018,-15.375,-69.075,Bolivia,South America,9,Solanum acaule; Solanum candolleanum,788.357,17.175,5.958,0.000,False
+g4113,-17.075,-66.925,Bolivia,South America,8,Solanum okadae,707.459,20.464,9.577,0.000,False
+g4114,-17.075,-66.825,Bolivia,South America,1,Solanum acaule,733.240,20.030,9.272,0.000,False
+g7256,-9.775,-77.425,Peru,South America,1,Solanum acaule,731.615,18.994,9.712,0.000,False
+g2147,-23.175,-65.325,Argentina,South America,2,Solanum brevicaule,670.444,22.525,9.335,0.000,False
+g2146,-23.175,-65.425,Argentina,South America,84,Solanum acaule; Solanum brevicaule; Solanum infundibuliforme,631.736,22.234,7.987,0.000,False
+g7756,-8.275,-77.275,Peru,South America,8,Solanum candolleanum,713.415,20.575,10.878,0.000,False
+g4812,-15.775,-68.625,Bolivia,South America,1,Solanum brevicaule,1167.414,16.869,8.305,0.000,False
+g4752,-15.875,-68.775,Bolivia,South America,5,Solanum acaule,779.253,16.353,7.235,0.000,False
+g4753,-15.875,-68.625,Bolivia,South America,2,Solanum acaule,964.205,16.531,7.752,0.000,False
+g8582,-6.225,-77.875,Peru,South America,1,Solanum acaule,934.475,24.718,15.587,0.000,False
+g8149,-7.175,-78.525,Peru,South America,1,Solanum candolleanum,721.683,22.813,13.257,0.000,False

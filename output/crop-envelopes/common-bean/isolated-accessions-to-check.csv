@@ -1,0 +1,64 @@
+database_id,source_db,lat,lon,country,region,rain_mm_year,tmax_c,tmin_c,mahalanobis
+WS_7114,WIEWS,24.02,-107.03,Mexico,North and Central America,619.13,30.62,25.51,4.36
+CT-GF-UA_2081,CIAT,-36.33,-72.83,Chile,South America,583.48,18.89,12.33,4.12
+CT-GF-UA_2077,CIAT,-38.17,-71.17,Chile,South America,1448.30,16.31,4.93,3.92
+WS_6962,WIEWS,23.23,-106.42,Mexico,North and Central America,838.40,29.90,24.79,3.72
+CT-GF-UA_11615,CIAT,2.38,-76.42,Colombia,South America,1923.02,17.41,9.26,3.70
+CT-GF-UA_12062,CIAT,2.77,-76.78,Colombia,South America,3212.00,19.65,11.94,3.68
+CT-GF-UA_15636,CIAT,1.18,-76.83,Colombia,South America,3989.11,21.16,13.39,3.66
+CT-GF-UA_267,CIAT,6.03,-75.12,Colombia,South America,5308.58,27.70,17.91,3.58
+CT-GF-UA_1648,CIAT,1.12,-77.88,Colombia,South America,2811.28,19.95,13.43,3.48
+CT-GF-UA_2940,CIAT,0.68,-77.47,Colombia,South America,1646.84,18.03,10.23,3.44
+CT-GF-UA_6506,CIAT,6.47,-75.03,Colombia,South America,4107.48,25.06,14.96,3.36
+CT-GF-UA_6606,CIAT,-1.48,-77.97,Ecuador,South America,5378.79,27.29,19.03,3.30
+CT-GF-UA_12612,CIAT,10.57,-85.67,Costa Rica,North and Central America,1694.72,34.23,29.09,3.29
+CT-GF-UA_353,CIAT,5.67,-75.28,Colombia,South America,2447.47,20.75,10.19,3.28
+CT-GF-UA_6106,CIAT,-0.03,-78.42,Ecuador,South America,532.33,22.05,14.23,3.27
+CT-GF-UA_17215,USDA,17.12,-100.28,Mexico,North and Central America,1136.92,32.07,26.54,3.24
+CT-GF-UA_6248,CIAT,-8.72,-38.92,Brazil,South America,402.24,30.81,20.95,3.13
+CT-GF-UA_2084,CIAT,-35.92,-72.33,Chile,South America,383.02,21.42,11.30,3.06
+CT-GF-UA_12718,CIAT,-7.12,-78.92,Peru,South America,492.01,24.28,16.07,3.05
+GS_1,Genesys,-38.42,-70.67,Argentina,South America,591.58,18.19,5.33,2.99
+CT-GF-UA_6382,CIAT,6.78,-75.72,Colombia,South America,1873.24,19.83,10.72,2.95
+CT-GF-UA_6502,CIAT,6.58,-75.08,Colombia,South America,3466.22,25.34,15.17,2.94
+CT-GF-UA_9570,CIAT,-1.32,-78.47,Ecuador,South America,772.62,19.86,11.06,2.81
+CT-GF-UA_8033,CIAT,-5.17,-79.97,Peru,South America,496.54,30.66,21.29,2.81
+WS_2211,WIEWS,14.88,-92.47,Mexico,North and Central America,1831.13,35.47,28.52,2.80
+CT-GF-UA_18829,GBIF,16.68,-97.22,Mexico,North and Central America,2332.72,28.31,15.46,2.67
+CT-GF-UA_7038,CIAT,9.47,-83.67,Costa Rica,North and Central America,3161.75,23.99,16.93,2.66
+GS_2,Genesys,-27.62,-67.03,Argentina,South America,347.06,24.86,13.75,2.63
+CT-GF-UA_1644,CIAT,4.92,-73.83,Colombia,South America,1216.69,20.04,11.12,2.60
+CT-GF-UA_19470,GBIF,20.48,-97.17,Mexico,North and Central America,1142.64,29.91,23.67,2.59
+CT-GF-UA_14555,CIAT,3.67,-76.67,Colombia,South America,1076.73,24.23,17.76,2.59
+CT-GF-UA_1010,CIAT,-7.83,-35.73,Brazil,South America,637.57,28.70,20.54,2.57
+CT-GF-UA_6023,CIAT,10.53,-66.47,Venezuela,South America,1015.96,27.50,21.12,2.57
+WS_3291,WIEWS,17.27,-96.03,Mexico,North and Central America,3563.91,27.71,18.30,2.52
+CT-GF-UA_18069,USDA,12.18,-84.33,Nicaragua,North and Central America,3736.72,32.56,25.80,2.52
+CT-GF-UA_2511,CIAT,14.62,-91.67,Guatemala,North and Central America,3894.94,32.17,24.06,2.52
+CT-GF-UA_9158,CIAT,9.38,-83.67,Costa Rica,North and Central America,3708.88,27.80,21.81,2.51
+GS_69,Genesys,-22.12,-65.47,Argentina,South America,342.98,22.14,7.55,2.50
+CT-GF-UA_12768,CIAT,4.47,-76.33,Colombia,South America,1435.88,23.27,16.72,2.46
+WS_3485,WIEWS,18.02,-96.47,Mexico,North and Central America,3858.14,31.41,24.57,2.45
+CT-GF-UA_6346,CIAT,15.68,-93.22,Mexico,North and Central America,2192.08,35.24,27.10,2.44
+WS_7388,WIEWS,25.77,-108.92,Mexico,North and Central America,398.85,30.93,18.51,2.42
+CT-GF-UA_5627,CIAT,14.72,-91.53,Guatemala,North and Central America,3393.97,26.07,18.56,2.40
+CT-GF-UA_19612,GBIF,17.07,-97.88,Mexico,North and Central America,2341.86,30.32,18.20,2.33
+CT-GF-UA_19618,GBIF,17.18,-97.83,Mexico,North and Central America,2157.74,27.24,14.93,2.32
+WS_3431,WIEWS,17.77,-96.33,Mexico,North and Central America,3648.22,31.15,23.18,2.32
+CT-GF-UA_6048,CIAT,13.38,-88.53,El Salvador,North and Central America,1991.92,34.90,26.25,2.26
+GS_86,Genesys,-5.08,-80.17,Peru,South America,545.21,30.58,20.33,2.25
+CT-GF-UA_1594,CIAT,-0.17,-74.78,Colombia,South America,3337.44,30.27,23.61,2.22
+CT-GF-UA_17084,USDA,28.32,-107.28,Mexico,North and Central America,555.52,23.43,8.18,2.21
+CT-GF-UA_19710,GBIF,18.48,-95.22,Mexico,North and Central America,2248.40,29.93,24.06,2.20
+CT-GF-UA_17300,USDA,28.62,-107.17,Mexico,North and Central America,463.03,23.74,8.50,2.16
+WS_4155,WIEWS,19.12,-99.72,Mexico,North and Central America,1274.62,22.93,10.34,2.12
+CT-GF-UA_1402,CIAT,9.18,-83.58,Costa Rica,North and Central America,2302.91,28.88,22.92,2.12
+CT-GF-UA_6597,CIAT,3.77,-76.53,Colombia,South America,1200.05,24.47,17.21,2.07
+CT-GF-UA_18960,GBIF,21.12,-104.62,Mexico,North and Central America,1293.94,31.63,17.97,2.01
+CT-GF-UA_7034,CIAT,9.82,-83.88,Costa Rica,North and Central America,1824.22,25.17,18.23,1.95
+CT-GF-UA_19224,GBIF,19.07,-99.88,Mexico,North and Central America,1341.58,24.18,11.60,1.90
+WS_7500,WIEWS,29.62,-107.72,Mexico,North and Central America,459.52,24.54,9.96,1.88
+CT-GF-UA_19590,GBIF,17.07,-95.92,Mexico,North and Central America,2618.16,29.01,18.93,1.87
+CT-GF-UA_14671,CIAT,4.62,-74.38,Colombia,South America,1173.32,26.04,18.51,1.79
+CT-GF-UA_1951,CIAT,15.32,-89.97,Guatemala,North and Central America,2610.50,28.95,20.15,1.66
+WS_6539,WIEWS,21.38,-99.22,Mexico,North and Central America,741.19,27.04,17.30,1.38

@@ -33,8 +33,10 @@ data/SPAM
 data/future-prod-areas
 output/*
 !output/cowpea-envelope/
+!output/crop-envelopes/
 !output/cowpea-envelope/*.png
 !docs/figures/*.png
+!docs/figures/**/*.png
 *.zip
 data/world-map/gadm
 

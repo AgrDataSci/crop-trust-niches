@@ -1,0 +1,51 @@
+order,database_id,source_db,lat,lon,country,region,role,rain_mm_year,tmax_c,tmin_c,tmean_c,season_rain_mm,mahalanobis,others_in_cell,cell_id
+1,paper_1218,paper,43.58,-80.23,Canada,North and Central America,faces a gap (65 production cells),826.95,12.58,3.64,8.11,326.95,3.64,1,g56399
+2,cimmyt_20655,cimmyt,-11.80,-75.37,Peru,South America,faces a gap (49 production cells),673.45,17.60,8.51,13.05,419.70,2.50,0,g6638
+3,cimmyt_12449,cimmyt,-16.54,-68.17,Bolivia,South America,faces a gap (46 production cells),513.59,16.65,4.75,10.70,359.83,2.49,0,g4350
+4,paper_1250,paper,47.00,-92.20,United States of America,North and Central America,faces a gap (39 production cells),904.95,10.69,2.18,6.43,433.27,4.15,1,g57535
+5,paper_1245,paper,46.88,-96.80,United States of America,North and Central America,faces a gap (32 production cells),669.48,12.71,2.30,7.50,347.08,3.43,1,g57490
+6,cimmyt_12851,cimmyt,-42.07,-71.50,Argentina,South America,faces a gap (23 production cells),920.52,15.04,5.48,10.26,559.66,3.02,2,g15
+7,cimmyt_11633,cimmyt,-4.87,-79.13,Ecuador,South America,faces a gap (22 production cells),1887.62,26.35,18.05,22.20,906.05,1.35,1,g9090
+8,cimmyt_15583,cimmyt,16.40,-95.61,Mexico,North and Central America,faces a gap (18 production cells),620.02,33.54,21.23,27.38,487.23,1.78,4,g27529
+9,cimmyt_9248,cimmyt,-20.60,-65.40,Bolivia,South America,faces a gap (10 production cells),476.90,23.39,8.59,15.99,352.45,2.01,0,g2811
+10,cimmyt_18871,cimmyt,-33.60,-70.65,Chile,South America,faces a gap (7 production cells),255.58,22.66,9.90,16.28,174.88,1.99,4,g440
+11,iita_483,iita,-26.42,31.93,eSwatini,Southern Africa,centre of the envelope,985.80,27.95,17.10,22.53,635.14,0.20,0,g1470
+12,paper_368,paper,5.27,-76.53,Colombia,South America,edge of the envelope,8699.68,32.17,25.40,28.78,3156.82,3.21,0,g13195
+13,cimmyt_2617,cimmyt,13.63,-89.83,El Salvador,North and Central America,edge of the envelope,1765.97,35.67,30.45,33.06,1156.19,2.77,2,g23386
+14,cimmyt_251,cimmyt,28.27,-105.47,Mexico,North and Central America,edge of the envelope,284.96,29.75,14.12,21.93,195.53,2.65,2,g41582
+15,cimmyt_2167,cimmyt,1.50,-77.09,Colombia,South America,edge of the envelope,2031.00,20.40,11.91,16.16,1019.71,2.39,1,g12159
+16,cimmyt_7689,cimmyt,-1.54,-78.02,Ecuador,South America,edge of the envelope,5710.49,23.88,15.68,19.78,2312.79,3.06,1,g10580
+17,iita_147,iita,12.90,14.78,Chad,Central Africa,edge of the envelope,417.05,38.01,27.80,32.91,369.75,3.03,0,g22162
+18,cimmyt_608,cimmyt,14.17,-89.09,El Salvador,North and Central America,inside the envelope,2178.53,32.92,22.34,27.63,1410.39,1.59,0,g24409
+19,paper_464,paper,-2.32,-80.70,Ecuador,South America,edge of the envelope,329.78,29.26,23.54,26.40,272.78,3.41,0,g10269
+20,paper_675,paper,-12.33,-74.70,Peru,South America,inside the envelope,796.26,22.36,14.57,18.46,506.60,1.93,1,g6441
+21,paper_780,paper,0.88,-78.52,Ecuador,South America,edge of the envelope,3919.64,28.23,22.88,25.55,1596.87,2.65,0,g11902
+22,usda_1606,usda,6.23,1.10,Togo,West Africa,edge of the envelope,950.44,32.36,27.10,29.73,551.70,2.71,0,g13669
+23,usda_1622,usda,26.25,-107.08,Mexico,North and Central America,edge of the envelope,1088.80,25.22,9.35,17.29,815.52,2.73,7,g39691
+24,cimmyt_18233,cimmyt,-35.74,-72.52,Chile,South America,edge of the envelope,402.10,19.37,13.56,16.47,288.71,3.54,4,g242
+25,usda_1298,usda,15.85,-2.78,Mali,West Africa,edge of the envelope,277.07,36.59,22.63,29.61,259.94,3.29,1,g26986
+26,iita_252,iita,10.45,16.93,Chad,Central Africa,edge of the envelope,921.05,37.29,25.08,31.18,741.24,2.43,0,g18090
+27,cimmyt_10965,cimmyt,24.52,-104.72,Mexico,North and Central America,inside the envelope,584.79,27.51,12.30,19.91,451.51,2.09,4,g37915
+28,genesys_14521,genesys,-40.00,-72.00,Chile,South America,edge of the envelope,1926.26,16.30,7.51,11.90,1121.34,3.19,2,g38
+29,cimmyt_1093,cimmyt,8.28,-81.98,Panama,North and Central America,edge of the envelope,3694.72,32.23,26.93,29.58,2118.33,2.59,4,g15328
+30,usda_1271,usda,1.00,-79.50,Ecuador,South America,edge of the envelope,1367.83,28.91,23.55,26.23,681.31,2.32,0,g11966
+31,cimmyt_17182,cimmyt,-37.50,-70.38,Argentina,South America,edge of the envelope,260.46,19.75,5.09,12.42,165.33,2.52,1,g150
+32,cimmyt_4218,cimmyt,26.79,-101.42,Mexico,North and Central America,inside the envelope,492.57,29.89,17.87,23.88,314.84,1.27,0,g40152
+33,cimmyt_8351,cimmyt,-7.22,-78.84,Peru,South America,edge of the envelope,277.23,25.61,16.57,21.09,193.59,2.31,1,g8115
+34,cimmyt_13601,cimmyt,21.43,-104.60,Mexico,North and Central America,inside the envelope,1123.89,32.24,18.56,25.40,928.93,1.97,4,g34484
+35,paper_1151,paper,14.82,-91.63,Guatemala,North and Central America,edge of the envelope,2797.10,23.38,15.29,19.33,1782.32,2.22,1,g25600
+36,cimmyt_12080,cimmyt,-7.81,-78.04,Peru,South America,inside the envelope,1092.51,20.74,9.47,15.11,663.64,1.74,7,g7895
+37,cimmyt_4912,cimmyt,-31.81,-55.89,Uruguay,South America,inside the envelope,1474.24,24.48,13.92,19.20,540.92,1.17,0,g668
+38,cimmyt_16174,cimmyt,-23.53,-65.76,Argentina,South America,edge of the envelope,622.04,21.11,4.85,12.98,456.10,2.85,1,g2061
+39,cimmyt_13579,cimmyt,27.55,-110.00,Mexico,North and Central America,edge of the envelope,341.72,34.23,18.85,26.54,286.34,3.03,0,g40938
+40,cimmyt_17250,cimmyt,18.20,-93.86,Mexico,North and Central America,edge of the envelope,1890.49,32.33,27.13,29.73,1071.99,2.45,0,g29602
+41,iita_1130,iita,-0.45,42.22,Somalia,East Africa,edge of the envelope,399.45,33.95,26.88,30.41,263.94,3.05,1,g11162
+42,cimmyt_1631,cimmyt,25.87,-97.55,Mexico,North and Central America,inside the envelope,757.55,29.56,21.52,25.54,356.20,1.45,0,g39264
+43,cimmyt_1591,cimmyt,16.96,-97.82,Mexico,North and Central America,inside the envelope,2098.70,30.36,18.29,24.33,1630.96,1.73,3,g28212
+44,iita_632,iita,9.97,2.73,Benin,West Africa,inside the envelope,1182.31,33.90,23.05,28.47,882.13,1.43,0,g17383
+45,cimmyt_2663,cimmyt,13.17,-87.14,Honduras,North and Central America,inside the envelope,2761.06,35.55,25.69,30.62,1827.74,2.11,0,g22573
+46,cimmyt_10685,cimmyt,17.25,-96.02,Mexico,North and Central America,inside the envelope,3563.91,27.71,18.30,23.00,2196.95,2.00,8,g28623
+47,cimmyt_4688,cimmyt,15.88,-97.06,Mexico,North and Central America,edge of the envelope,749.88,35.05,29.82,32.44,545.50,3.19,0,g26971
+48,genesys_13292,genesys,37.16,-105.38,United States of America,North and Central America,edge of the envelope,311.28,15.55,2.66,9.10,152.03,2.87,0,g50298
+49,cimmyt_15526,cimmyt,19.50,-97.32,Mexico,North and Central America,inside the envelope,374.84,23.28,13.29,18.29,210.15,1.72,0,g31394
+50,cimmyt_19466,cimmyt,-18.05,-64.43,Bolivia,South America,inside the envelope,595.22,25.46,16.11,20.78,399.53,1.15,5,g3617

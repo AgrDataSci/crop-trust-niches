@@ -1,0 +1,22 @@
+database_id,source_db,lat,lon,country,region,rain_mm_year,tmax_c,tmin_c,mahalanobis
+views_12652,views,-43.88,-72.38,Chile,South America,3411.39,13.22,5.81,3.98
+genesys_954,genesys,7.12,-73.92,Colombia,South America,3023.42,32.84,25.56,3.21
+genesys_95,genesys,-42.38,-73.67,Chile,South America,2355.71,14.40,7.80,3.15
+cip_2403,cip,7.53,-73.78,Colombia,South America,2765.94,32.45,24.18,3.02
+cip_1315,cip,-1.57,-79.47,Ecuador,South America,2531.13,30.45,24.39,2.92
+views_7117,views,-14.22,-51.92,Brazil,South America,1451.19,33.64,22.91,2.90
+genesys_147,genesys,18.62,-100.58,Mexico,North and Central America,925.33,32.49,20.15,2.79
+genesys_773,genesys,15.93,-96.72,Mexico,North and Central America,1433.00,32.45,23.80,2.64
+cip_667,cip,-18.18,-68.67,Bolivia,South America,276.50,17.21,2.52,2.59
+genesys_1014,genesys,20.77,-101.33,Mexico,North and Central America,764.58,27.43,13.01,2.58
+genesys_722,genesys,4.62,-75.53,Colombia,South America,2972.83,21.91,13.51,2.55
+cip_661,cip,-17.82,-69.08,Bolivia,South America,308.45,15.71,1.63,2.47
+genesys_120,genesys,6.03,-73.42,Colombia,South America,2581.08,24.74,14.93,2.39
+views_5160,views,-17.38,-65.72,Bolivia,South America,415.63,21.10,12.92,2.36
+cip_1569,cip,-34.27,-70.97,Chile,South America,281.77,22.41,9.96,2.17
+genesys_325,genesys,19.43,-101.97,Mexico,North and Central America,1343.77,28.01,15.91,2.15
+views_6156,views,4.08,-75.17,Colombia,South America,1753.54,29.31,19.07,2.14
+views_6154,views,2.17,-76.67,Colombia,South America,2096.29,18.94,10.85,2.13
+genesys_275,genesys,7.28,-73.12,Colombia,South America,1460.38,26.62,20.14,2.12
+views_12844,views,-35.42,-71.67,Chile,South America,343.93,23.37,11.16,1.88
+cip_1234,cip,-5.92,-77.78,Peru,South America,1069.42,25.73,17.22,1.24

@@ -1,0 +1,51 @@
+order,database_id,source_db,lat,lon,country,region,role,rain_mm_year,tmax_c,tmin_c,tmean_c,season_rain_mm,mahalanobis,others_in_cell,cell_id
+1,ICC_13041,icrisat,-29.51,27.62,Lesotho,Southern Africa,faces a gap (47 production cells),706.10,22.84,8.08,15.46,419.23,4.11,2,g857
+2,ICC_4176,icrisat,6.56,30.51,S. Sudan,East Africa,faces a gap (38 production cells),901.71,36.67,27.12,31.90,522.37,1.83,5,g13951
+3,GNS_1733,genesys,-17.97,31.33,Zimbabwe,East Africa,faces a gap (36 production cells),905.16,26.24,14.45,20.35,720.64,1.81,22,g3652
+4,WWS_49136,wiews,-0.46,37.56,Kenya,East Africa,faces a gap (30 production cells),1359.35,29.85,21.13,25.49,634.69,1.42,1,g11133
+5,ICC_17416,icrisat,-17.60,24.80,Namibia,Southern Africa,faces a gap (23 production cells),588.05,32.75,19.82,26.28,486.22,1.39,2,g3826
+6,ICC_7662,icrisat,14.67,4.35,Niger,West Africa,faces a gap (16 production cells),337.71,36.78,23.75,30.26,308.92,1.94,0,g25358
+7,ICC_8987,icrisat,14.25,31.10,Sudan,North Africa,faces a gap (12 production cells),261.70,37.80,25.39,31.59,247.07,2.23,1,g24662
+8,WWS_15,wiews,30.44,72.36,Pakistan,South Asia,faces a gap (6 production cells),254.42,32.35,20.49,26.42,154.92,1.86,1,g43566
+9,ICC_5743,icrisat,40.61,43.10,Turkey,West Asia,faces a gap (5 production cells),572.26,15.12,3.42,9.27,298.60,4.94,1,g54210
+10,WWS_49167,wiews,0.37,37.60,Kenya,East Africa,centre of the envelope,855.48,31.86,21.11,26.49,478.29,0.10,1,g11648
+11,ICC_1993,icrisat,10.51,76.21,India,South Asia,edge of the envelope,3373.85,33.33,26.82,30.08,2364.82,3.19,6,g18299
+12,ICC_7956,icrisat,-0.33,37.32,Kenya,East Africa,edge of the envelope,2657.47,21.81,13.73,17.77,1256.99,3.04,3,g11214
+13,ICC_12039,icrisat,15.35,44.21,Yemen,West Asia,edge of the envelope,271.38,24.42,12.71,18.56,179.86,2.98,3,g26430
+14,WWS_39956,wiews,8.23,35.58,Ethiopia,East Africa,inside the envelope,2472.38,27.28,16.49,21.89,1405.63,2.02,2,g15319
+15,ICC_20149,icrisat,7.80,39.43,Ethiopia,East Africa,edge of the envelope,1310.27,17.55,6.21,11.88,689.61,4.10,1,g15007
+16,ICC_7995,icrisat,-0.10,34.19,Kenya,East Africa,edge of the envelope,1184.58,31.57,26.40,28.98,539.28,4.13,2,g11323
+17,ICC_17549,icrisat,-17.92,13.75,Namibia,Southern Africa,edge of the envelope,268.37,30.39,15.72,23.06,218.20,2.81,1,g3669
+18,ICC_8056,icrisat,0.05,37.40,Kenya,East Africa,edge of the envelope,1087.51,20.56,11.72,16.14,561.38,3.20,4,g11460
+19,ICC_5758,icrisat,39.92,32.85,Turkey,West Asia,edge of the envelope,496.41,18.30,6.76,12.53,238.73,4.08,2,g53376
+20,WWS_39808,wiews,14.75,37.38,Eritrea,East Africa,edge of the envelope,800.55,36.55,22.53,29.54,697.43,2.54,7,g25569
+21,WWS_43541,wiews,14.42,38.78,Ethiopia,East Africa,edge of the envelope,872.67,30.97,16.09,23.53,693.51,3.13,0,g24927
+22,WWS_40874,wiews,15.91,39.13,Eritrea,East Africa,edge of the envelope,345.42,36.94,29.48,33.21,141.32,3.96,1,g27044
+23,ICC_11827,icrisat,9.58,-11.56,Sierra Leone,West Africa,inside the envelope,2138.75,32.81,23.13,27.97,1433.84,1.46,7,g16886
+24,gbif_1563502734,gbif,-14.15,34.32,Malawi,East Africa,edge of the envelope,1002.56,26.37,18.70,22.53,827.02,2.56,8,g5584
+25,ICC_17741,icrisat,11.39,79.70,India,South Asia,edge of the envelope,1547.52,34.49,29.25,31.87,1109.62,4.15,8,g19741
+26,WWS_56141,wiews,30.05,69.92,Pakistan,South Asia,inside the envelope,464.59,27.69,17.01,22.35,286.73,1.69,0,g43195
+27,ICC_8970,icrisat,2.58,45.50,Somalia,East Africa,edge of the envelope,465.53,33.13,24.95,29.04,221.19,2.75,0,g12454
+28,ICC_11049,icrisat,13.22,44.18,Yemen,West Asia,edge of the envelope,404.48,29.41,20.47,24.94,227.23,2.44,0,g22710
+29,ICC_7804,icrisat,0.18,34.77,Kenya,East Africa,inside the envelope,2622.30,29.47,19.67,24.57,1137.56,1.65,5,g11520
+30,WWS_56177,wiews,35.70,71.80,Pakistan,South Asia,edge of the envelope,388.57,21.52,11.09,16.31,261.78,3.38,1,g48419
+31,WWS_43907,wiews,11.23,39.68,Ethiopia,East Africa,edge of the envelope,1568.89,24.15,12.70,18.42,1064.56,2.45,0,g19474
+32,ICC_3310,icrisat,8.71,6.30,Nigeria,West Africa,inside the envelope,1306.86,34.78,24.73,29.76,878.48,1.22,0,g15770
+33,gbif_1563500741,gbif,-2.38,40.67,Kenya,East Africa,edge of the envelope,642.49,34.59,29.35,31.97,380.10,4.72,1,g10266
+34,ICC_2520,icrisat,32.71,74.85,India,South Asia,inside the envelope,1463.15,29.32,17.39,23.35,1072.67,1.62,7,g45644
+35,gbif_1563497654,gbif,15.28,-13.07,Senegal,West Africa,inside the envelope,529.08,38.19,25.89,32.04,493.19,1.87,1,g26288
+36,ICC_12866,icrisat,14.32,44.55,Yemen,West Asia,edge of the envelope,566.07,24.33,13.06,18.70,371.16,2.32,2,g24750
+37,ICC_11970,icrisat,15.03,43.43,Yemen,West Asia,edge of the envelope,257.62,34.32,25.69,30.01,151.66,3.31,4,g25953
+38,ICC_17545,icrisat,-17.64,17.35,Namibia,Southern Africa,edge of the envelope,475.15,31.07,16.79,23.93,372.62,2.40,0,g3821
+39,ICC_10136,icrisat,-1.49,29.63,Rwanda,East Africa,edge of the envelope,1466.11,25.07,16.45,20.76,645.16,2.12,2,g10610
+40,gbif_1563537751,gbif,-16.37,29.75,Zimbabwe,East Africa,inside the envelope,804.58,29.39,18.95,24.17,682.32,0.74,0,g4468
+41,ICC_7623,icrisat,13.76,8.78,Niger,West Africa,inside the envelope,449.32,34.93,21.51,28.22,426.08,1.79,3,g23731
+42,ICC_11882,icrisat,-23.60,29.16,South Africa,Southern Africa,edge of the envelope,388.12,26.68,13.63,20.15,280.85,2.42,5,g2043
+43,WWS_34574,wiews,-26.42,30.33,South Africa,Southern Africa,edge of the envelope,854.14,23.32,11.11,17.21,579.66,2.73,1,g1468
+44,ICC_14298,icrisat,7.83,15.39,Cameroon,Central Africa,inside the envelope,1431.89,33.12,20.68,26.90,1109.46,1.79,1,g15001
+45,ICC_8309,icrisat,-16.28,34.85,Malawi,East Africa,inside the envelope,769.34,33.65,23.60,28.62,584.05,0.95,2,g4543
+46,ICC_2566,icrisat,30.63,77.27,India,South Asia,edge of the envelope,2427.34,24.83,14.69,19.76,2018.85,2.26,4,g43789
+47,ICC_7650,icrisat,14.95,8.98,Niger,West Africa,edge of the envelope,259.56,35.26,21.30,28.28,247.86,2.30,0,g25781
+48,ICC_6057,icrisat,14.88,38.82,Eritrea,East Africa,edge of the envelope,651.11,28.66,14.87,21.77,509.13,2.40,0,g25706
+49,ICC_15228,icrisat,13.36,44.48,Yemen,West Asia,inside the envelope,391.43,31.90,22.29,27.09,224.77,1.99,0,g23004
+50,ICC_9596,icrisat,-16.78,38.86,Mozambique,East Africa,inside the envelope,1213.50,31.84,23.50,27.67,786.39,1.74,0,g4252

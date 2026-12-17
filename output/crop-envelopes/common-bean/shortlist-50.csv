@@ -1,0 +1,51 @@
+order,database_id,source_db,lat,lon,country,region,role,rain_mm_year,tmax_c,tmin_c,tmean_c,season_rain_mm,mahalanobis,others_in_cell,cell_id
+1,CT-GF-UA_19603,GBIF,24.09,-98.97,Mexico,North and Central America,faces a gap (120 production cells),623.77,32.23,20.04,26.13,294.48,1.88,0,g37503
+2,WS_7461,WIEWS,27.11,-109.44,Mexico,North and Central America,faces a gap (100 production cells),402.80,34.20,19.33,26.77,332.48,3.03,1,g40493
+3,CT-GF-UA_1915,CIAT,14.98,-89.72,Guatemala,North and Central America,faces a gap (48 production cells),953.31,33.59,23.79,28.69,599.37,2.06,0,g25824
+4,CT-GF-UA_6150,CIAT,-5.58,-36.92,Brazil,South America,faces a gap (38 production cells),603.66,32.99,22.32,27.65,461.47,2.41,0,g8837
+5,CT-GF-UA_1976,CIAT,16.57,-95.10,Mexico,North and Central America,faces a gap (37 production cells),837.67,34.23,24.69,29.46,658.65,2.49,6,g27719
+6,CT-GF-UA_10793,CIAT,0.63,-77.93,Ecuador,South America,faces a gap (37 production cells),943.60,16.85,8.54,12.69,419.72,3.62,1,g11783
+7,CT-GF-UA_13808,CIAT,-10.87,-38.55,Brazil,South America,faces a gap (21 production cells),713.26,29.78,20.06,24.92,339.88,1.72,0,g6918
+8,CT-GF-UA_16710,USDA,14.92,-91.20,Guatemala,North and Central America,faces a gap (12 production cells),1243.55,24.12,14.20,19.16,854.30,1.30,7,g25751
+9,CT-GF-UA_16702,USDA,14.63,-91.52,Guatemala,North and Central America,faces a gap (9 production cells),3436.50,30.24,22.26,26.25,1980.48,2.17,7,g25225
+10,WS_7385,WIEWS,25.55,-101.77,Mexico,North and Central America,faces a gap (4 production cells),284.39,28.57,15.50,22.03,170.57,2.73,1,g38989
+11,WS_3593,WIEWS,18.35,-100.05,Mexico,North and Central America,centre of the envelope,1061.09,28.29,16.80,22.55,845.09,0.30,2,g29797
+12,CT-GF-UA_5800,CIAT,9.48,-83.48,Costa Rica,North and Central America,edge of the envelope,3814.62,17.93,10.30,14.12,1889.62,4.38,8,g16746
+13,CT-GF-UA_10013,CIAT,28.53,-107.50,Mexico,North and Central America,edge of the envelope,514.02,23.61,7.01,15.31,401.19,2.70,1,g41827
+14,CT-GF-UA_19663,GBIF,8.90,-82.77,Panama,North and Central America,edge of the envelope,3328.24,24.58,18.18,21.38,1727.22,2.69,4,g15920
+15,CT-GF-UA_12608,CIAT,9.92,-85.55,Costa Rica,North and Central America,edge of the envelope,2141.31,33.73,27.98,30.85,1330.38,2.76,0,g17312
+16,CT-GF-UA_1421,CIAT,-2.55,-78.93,Ecuador,South America,edge of the envelope,555.82,20.21,12.63,16.42,272.77,3.56,2,g10177
+17,CT-GF-UA_1561,CIAT,23.63,-103.62,Mexico,North and Central America,inside the envelope,581.97,26.56,12.55,19.55,409.36,1.38,14,g37007
+18,CT-GF-UA_1472,CIAT,6.08,-75.32,Colombia,South America,edge of the envelope,2681.93,22.45,12.58,17.51,1102.03,2.89,0,g13599
+19,WS_3249,WIEWS,17.14,-97.89,Mexico,North and Central America,edge of the envelope,2384.55,29.07,16.86,22.96,1885.35,2.40,0,g28423
+20,CT-GF-UA_19845,GBIF,14.84,-89.16,Honduras,North and Central America,inside the envelope,1548.13,30.33,21.76,26.05,956.44,1.20,2,g25609
+21,CT-GF-UA_22906,GBIF,1.22,-77.65,Colombia,South America,edge of the envelope,1591.90,19.30,12.06,15.68,734.24,3.16,0,g12054
+22,WS_2251,WIEWS,15.15,-92.42,Mexico,North and Central America,edge of the envelope,3922.17,34.46,24.92,29.69,2360.39,2.98,1,g26061
+23,CT-GF-UA_6397,CIAT,26.25,-106.97,Mexico,North and Central America,edge of the envelope,1047.11,24.07,8.17,16.12,800.06,3.04,1,g39692
+24,CT-GF-UA_19865,GBIF,14.08,-88.70,Honduras,North and Central America,inside the envelope,2111.91,33.78,22.83,28.31,1339.39,2.15,5,g24231
+25,CT-GF-UA_1493,CIAT,19.50,-97.38,Mexico,North and Central America,edge of the envelope,356.54,23.16,12.89,18.02,195.40,2.96,4,g31393
+26,CT-GF-UA_17899,USDA,29.43,-110.09,Mexico,North and Central America,inside the envelope,554.31,31.06,15.32,23.19,423.07,2.32,0,g42580
+27,CT-GF-UA_2245,CIAT,9.87,-84.10,Costa Rica,North and Central America,inside the envelope,1888.24,25.81,18.94,22.37,1079.19,1.90,0,g17235
+28,CT-GF-UA_1048,CIAT,-17.70,-65.15,Bolivia,South America,edge of the envelope,689.62,23.22,14.84,19.03,496.81,2.45,3,g3788
+29,CT-GF-UA_11,CIAT,-7.60,-78.03,Peru,South America,inside the envelope,932.22,20.64,9.46,15.05,575.88,2.21,9,g7990
+30,WS_1386,WIEWS,-18.20,-63.90,Bolivia,South America,inside the envelope,641.06,26.19,17.16,21.67,429.43,2.04,2,g3570
+31,CT-GF-UA_12545,CIAT,25.53,-103.47,Mexico,North and Central America,edge of the envelope,301.07,31.34,18.19,24.76,195.07,2.98,3,g38923
+32,CT-GF-UA_1418,CIAT,5.88,-75.48,Colombia,South America,inside the envelope,2363.50,25.44,14.90,20.17,1037.43,2.14,1,g13504
+33,CT-GF-UA_19429,GBIF,15.09,-92.08,Mexico,North and Central America,edge of the envelope,4067.29,28.29,18.94,23.61,2350.02,2.78,0,g25989
+34,CT-GF-UA_24001,GBIF,15.76,-96.51,Mexico,North and Central America,edge of the envelope,883.06,34.51,28.98,31.74,668.76,4.06,1,g26875
+35,CT-GF-UA_4914,CIAT,27.73,-108.65,Mexico,North and Central America,edge of the envelope,817.91,29.23,13.27,21.25,622.99,2.41,0,g41071
+36,CT-GF-UA_19854,GBIF,15.66,-86.67,Honduras,North and Central America,inside the envelope,2394.01,30.88,25.16,28.02,1248.66,2.33,4,g26785
+37,CT-GF-UA_1970,CIAT,17.97,-97.02,Mexico,North and Central America,inside the envelope,436.00,28.90,17.73,23.32,309.41,2.21,2,g29314
+38,CT-GF-UA_7920,CIAT,30.90,-109.47,Mexico,North and Central America,inside the envelope,350.24,26.87,11.91,19.39,239.07,2.14,0,g43980
+39,CT-GF-UA_19693,GBIF,18.73,-95.98,Mexico,North and Central America,edge of the envelope,1359.80,31.76,25.41,28.59,1008.63,2.54,0,g30244
+40,CT-GF-UA_10335,CIAT,19.32,-97.92,Mexico,North and Central America,inside the envelope,726.93,24.04,11.01,17.52,461.64,1.42,9,g31072
+41,CT-GF-UA_12388,CIAT,10.32,-84.90,Costa Rica,North and Central America,inside the envelope,2467.90,28.22,20.79,24.50,1364.50,1.70,0,g17897
+42,CT-GF-UA_10635,CIAT,-1.92,-78.75,Ecuador,South America,edge of the envelope,609.43,19.05,8.83,13.94,292.84,2.88,0,g10415
+43,CT-GF-UA_2213,CIAT,9.93,-83.90,Costa Rica,North and Central America,edge of the envelope,1843.15,21.35,14.66,18.01,974.66,2.81,5,g17317
+44,CT-GF-UA_15482,CIAT,1.02,-77.45,Colombia,South America,edge of the envelope,1069.96,21.37,13.05,17.21,477.17,2.38,1,g11972
+45,WS_6476,WIEWS,21.10,-104.60,Mexico,North and Central America,inside the envelope,1253.32,31.12,17.15,24.13,1055.72,2.04,0,g34034
+46,WS_3050,WIEWS,16.92,-97.05,Mexico,North and Central America,inside the envelope,1328.68,27.07,13.77,20.42,965.72,1.73,4,g28163
+47,CT-GF-UA_19174,GBIF,18.36,-100.47,Mexico,North and Central America,inside the envelope,1053.78,32.28,20.52,26.40,864.04,1.38,0,g29792
+48,CT-GF-UA_5991,CIAT,-8.38,-74.53,Peru,South America,edge of the envelope,1394.60,34.48,26.80,30.64,634.44,2.52,1,g7734
+49,CT-GF-UA_14114,CIAT,5.90,-75.28,Colombia,South America,edge of the envelope,4240.91,22.11,12.02,17.06,1691.65,3.96,2,g13528
+50,CT-GF-UA_3847,CIAT,-3.45,-79.97,Ecuador,South America,edge of the envelope,746.50,31.56,25.70,28.63,557.53,3.73,1,g9700
