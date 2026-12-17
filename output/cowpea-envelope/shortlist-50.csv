@@ -1,0 +1,51 @@
+order,database_id,source_db,lat,lon,country,region,role,rain_mm_year,tmax_c,tmin_c,tmean_c,mahalanobis,others_in_cell,cell_id
+1,wiews_5039,wiews,25.15,69.65,Pakistan,Asia,faces a gap (3 production cells),300.61,35.30,22.46,28.88,2.35,0,c4151
+2,iita_658,iita,16.27,-15.92,Senegal,West Africa,faces a gap (2 production cells),275.63,35.57,22.45,29.01,2.52,2,c4012
+3,wiews_5034,wiews,25.17,69.97,Pakistan,Asia,faces a gap (2 production cells),372.93,34.93,21.98,28.45,2.05,0,c4154
+4,GNS_20868,genesys,14.35,22.57,Sudan,North Africa,faces a gap (1 production cells),366.63,34.91,20.87,27.89,2.41,1,c3850
+5,wiews_4936,wiews,25.50,68.97,Pakistan,Asia,faces a gap (1 production cells),325.17,35.23,22.71,28.97,2.21,1,c4160
+6,wiews_26175,wiews,-14.15,31.33,Zambia,East Africa,centre of the envelope,979.89,30.64,20.27,25.45,0.10,0,c755
+7,wiews_4994,wiews,35.33,71.78,Pakistan,Asia,edge of the envelope,1106.84,14.85,3.59,9.22,3.54,0,c4397
+8,gbif_4721,gbif,40.12,67.84,Uzbekistan,Asia,inside the envelope,410.29,22.78,11.41,17.10,2.27,0,c4572
+9,GNS_17781,genesys,11.78,125.10,Philippines,Asia,edge of the envelope,3852.66,31.11,25.78,28.45,3.08,0,c3153
+10,gbif_4460,gbif,34.29,73.28,Pakistan,Asia,edge of the envelope,1486.69,24.25,11.89,18.07,2.67,0,c4367
+11,GNS_16909,genesys,-2.18,40.82,Kenya,East Africa,edge of the envelope,1347.55,34.95,29.47,32.21,3.37,1,c1563
+12,GNS_6683,genesys,0.17,34.93,Kenya,East Africa,inside the envelope,2627.78,28.25,17.92,23.08,2.19,8,c1699
+13,wiews_4880,wiews,27.60,87.33,Nepal,Asia,edge of the envelope,3087.59,19.34,8.36,13.85,3.79,3,c4189
+14,GNS_20837,genesys,13.40,34.62,Sudan,North Africa,inside the envelope,686.08,39.16,26.44,32.80,2.11,8,c3579
+15,GNS_17945,genesys,43.12,12.13,Italy,Europe,edge of the envelope,840.61,18.84,9.76,14.30,2.44,0,c4802
+16,iita_1166,iita,-25.78,24.60,Botswana,Southern Africa,edge of the envelope,467.62,29.72,13.30,21.51,3.82,7,c40
+17,gbif_4984,gbif,10.25,-12.95,Guinea,West Africa,inside the envelope,1886.16,33.77,23.15,28.46,1.58,1,c2759
+18,GNS_14794,genesys,-7.67,35.70,Tanzania,East Africa,inside the envelope,805.34,25.49,15.60,20.55,1.13,2,c1175
+19,iita_80,iita,-20.30,44.28,Madagascar,East Africa,edge of the envelope,681.08,32.77,26.87,29.82,3.68,6,c246
+20,GNS_156,genesys,29.57,103.73,China,Asia,edge of the envelope,1508.73,24.20,17.86,21.03,2.45,1,c4217
+21,wiews_5250,wiews,41.70,-8.13,Portugal,Europe,edge of the envelope,1655.00,17.30,8.46,12.88,2.81,0,c4753
+22,GNS_16259,genesys,13.58,44.35,Yemen,Asia,inside the envelope,510.12,29.80,19.71,24.75,1.47,2,c3631
+23,iita_1613,iita,-29.30,27.43,South Africa,Southern Africa,edge of the envelope,720.67,24.27,8.66,16.46,3.99,2,c7
+24,iita_1500,iita,8.82,17.32,Chad,Central Africa,inside the envelope,1066.01,35.77,24.36,30.07,1.29,2,c2470
+25,gbif_5034,gbif,36.23,37.38,Syria,Asia,edge of the envelope,292.98,25.95,14.31,20.13,2.41,0,c4411
+26,GNS_15563,genesys,-9.83,33.88,Malawi,East Africa,edge of the envelope,1194.21,30.49,25.08,27.79,3.21,0,c1094
+27,iita_1469,iita,-3.57,13.32,Congo,Central Africa,inside the envelope,1648.37,28.68,21.37,25.03,1.68,1,c1445
+28,GNS_20890,genesys,13.05,23.63,Sudan,North Africa,inside the envelope,654.92,35.00,21.22,28.11,2.19,1,c3473
+29,GNS_20846,genesys,14.42,33.77,Sudan,North Africa,inside the envelope,391.93,38.48,25.83,32.16,2.32,0,c3860
+30,wiews_5030,wiews,35.92,71.87,Pakistan,Asia,edge of the envelope,319.34,19.55,8.71,14.13,3.08,1,c4408
+31,wiews_27576,wiews,41.96,3.04,Spain,Europe,edge of the envelope,588.75,21.72,14.82,18.27,3.27,2,c4788
+32,wiews_7656,wiews,-1.69,34.56,Tanzania,East Africa,inside the envelope,1447.98,29.08,16.84,22.96,2.05,0,c1589
+33,GNS_17807,genesys,23.18,92.07,Bangladesh,Asia,inside the envelope,2895.19,30.90,21.69,26.29,1.95,0,c4115
+34,GNS_7914,genesys,5.93,10.27,Cameroon,Central Africa,inside the envelope,2179.78,25.39,14.87,20.13,2.17,0,c1939
+35,wiews_5254,wiews,41.13,-8.41,Portugal,Europe,edge of the envelope,1350.77,19.94,12.05,15.99,2.35,0,c4649
+36,wiews_14106,wiews,40.13,-5.46,Spain,Europe,inside the envelope,870.99,22.43,12.25,17.34,1.68,0,c4570
+37,wiews_7729,wiews,-6.42,36.40,Tanzania,East Africa,inside the envelope,744.43,29.02,17.45,23.24,0.93,5,c1233
+38,GNS_17872,genesys,16.00,120.42,Philippines,Asia,inside the envelope,2566.42,32.91,26.02,29.46,2.23,0,c4005
+39,wiews_4910,wiews,30.53,72.68,Pakistan,Asia,edge of the envelope,269.71,32.04,20.24,26.14,2.39,0,c4246
+40,wiews_27666,wiews,37.31,-6.25,Spain,Europe,inside the envelope,486.08,25.99,14.42,20.21,1.64,0,c4429
+41,iita_3551,iita,10.25,9.70,Nigeria,West Africa,inside the envelope,1414.31,32.83,20.25,26.54,2.12,1,c2770
+42,gbif_4822,gbif,-23.37,43.67,Madagascar,East Africa,edge of the envelope,343.34,32.29,25.17,28.73,3.99,3,c142
+43,iita_815,iita,14.33,-3.67,Mali,West Africa,inside the envelope,531.20,36.13,24.39,30.26,1.59,1,c3836
+44,wiews_14089,wiews,37.01,-3.01,Spain,Europe,inside the envelope,597.16,21.15,10.31,15.73,2.15,1,c4424
+45,GNS_17888,genesys,47.18,19.80,Hungary,Europe,edge of the envelope,579.40,17.66,8.23,12.94,2.87,2,c4830
+46,wiews_3125,wiews,-0.74,37.79,Kenya,East Africa,inside the envelope,834.51,32.89,23.41,28.15,1.01,0,c1637
+47,wiews_1519,wiews,8.68,40.23,Ethiopia,East Africa,inside the envelope,1196.67,26.11,15.02,20.56,1.39,0,c2447
+48,gbif_5365,gbif,35.29,71.83,Pakistan,Asia,edge of the envelope,1186.77,18.38,7.01,12.70,2.92,0,c4395
+49,GNS_7829,genesys,-14.47,34.53,Malawi,East Africa,inside the envelope,1079.58,27.45,18.32,22.88,0.83,0,c704
+50,GNS_17972,genesys,43.25,12.02,Italy,Europe,edge of the envelope,819.11,16.37,7.44,11.91,2.94,1,c4808

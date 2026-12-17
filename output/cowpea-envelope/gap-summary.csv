@@ -1,0 +1,6 @@
+region,production_cells,gaps,median_distance,median_km_to_nearest,gap_share_pct
+West Africa,943,15,0.054,168.000,1.600
+Central Africa,28,0,0.043,35.000,0.000
+East Africa,24,0,0.063,951.500,0.000
+Americas,4,0,0.106,11899.000,0.000
+All regions,999,15,0.054,170.000,1.500

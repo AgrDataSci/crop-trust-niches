@@ -1,0 +1,19 @@
+step,n
+landrace records in file,12015
+landrace coordinates with 10 or more accessions,190
+"landrace records on those coordinates, dropped",4343
+landrace records kept,7672
+wild relative records in file,17239
+"of which Vigna radiata (mung bean) or V. vexillata, not cowpea genepool",14930
+"wild Vigna unguiculata records with coordinates, kept",1513
+"production pixels in spam-crop-presence.csv (500 ha or more, all systems)",2000
+production pixels drawn for this analysis,1000
+pixels in spam-production-areas-sampled-points.csv (rainfed high-input layer),10000
+rainfed high-input pixels drawn as a second set,1000
+cells with landraces,3192
+cells with wild cowpea,700
+cells with production pixels,1000
+cells with rainfed high-input pixels,1000
+cells in total,5773
+"request batches, cells c1 to c4841",25
+"request batches, cells from c4842",5

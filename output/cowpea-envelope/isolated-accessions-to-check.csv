@@ -1,0 +1,98 @@
+database_id,source_db,lat,lon,country,region,rain_mm_year,tmax_c,tmin_c,mahalanobis
+GNS_16629,genesys,1.93,44.88,Somalia,East Africa,380.17,32.24,26.90,4.95
+GNS_16619,genesys,0.12,42.77,Somalia,East Africa,505.01,33.37,28.22,4.69
+gbif_5107,gbif,39.67,22.82,Greece,Europe,486.65,21.44,16.24,4.58
+gbif_6102,gbif,27.82,87.78,Nepal,Asia,1447.98,9.20,1.49,4.38
+GNS_16590,genesys,2.27,45.42,Somalia,East Africa,399.55,31.03,24.92,4.30
+wiews_1449,wiews,39.42,3.02,Spain,Europe,443.74,22.80,16.95,4.27
+wiews_14139,wiews,36.83,-3.58,Spain,Europe,506.98,22.66,17.00,4.17
+wiews_4938,wiews,24.88,67.03,Pakistan,Asia,295.69,32.09,24.82,4.17
+GNS_16633,genesys,2.02,44.88,Somalia,East Africa,411.17,32.82,26.15,3.98
+GNS_17124,genesys,-2.98,40.02,Kenya,East Africa,1037.93,35.50,30.40,3.93
+GNS_16553,genesys,-30.43,27.57,Lesotho,Southern Africa,801.03,23.12,8.14,3.79
+GNS_16589,genesys,2.33,45.38,Somalia,East Africa,414.21,32.14,25.16,3.73
+wiews_27675,wiews,38.77,0.03,Spain,Europe,694.87,23.11,17.47,3.71
+wiews_2971,wiews,-3.62,39.73,Kenya,East Africa,1081.36,34.23,29.02,3.69
+wiews_2966,wiews,-3.67,39.73,Kenya,East Africa,1178.92,33.68,28.57,3.63
+wiews_14104,wiews,43.48,-3.58,Spain,Europe,1285.44,20.22,15.05,3.53
+wiews_2972,wiews,-3.52,39.67,Kenya,East Africa,850.36,34.30,28.38,3.48
+wiews_28735,wiews,35.08,24.93,Greece,Europe,656.39,21.23,14.88,3.47
+wiews_14153,wiews,41.92,-8.82,Spain,Europe,1596.38,19.69,14.54,3.46
+gbif_4353,gbif,40.27,23.57,Greece,Europe,486.76,21.30,14.03,3.39
+gbif_2340,gbif,-4.33,29.62,Burundi,East Africa,1433.60,31.77,26.66,3.33
+GNS_17896,genesys,47.67,18.88,Hungary,Europe,640.20,15.04,5.73,3.29
+gbif_5557,gbif,35.73,71.83,Pakistan,Asia,412.05,16.68,6.20,3.27
+wiews_27624,wiews,32.12,77.12,India,Asia,1553.21,18.21,6.69,3.27
+wiews_341,wiews,-21.07,-65.17,Bolivia,Americas,466.66,23.78,9.24,3.17
+wiews_4867,wiews,28.02,85.67,Nepal,Asia,2965.70,19.22,9.95,3.15
+wiews_5031,wiews,36.02,72.03,Pakistan,Asia,319.49,18.99,7.86,3.15
+GNS_17784,genesys,10.62,122.72,Philippines,Asia,2830.88,32.25,27.17,3.14
+GNS_12257,genesys,5.12,-1.62,Ghana,West Africa,1759.55,31.15,25.99,3.12
+gbif_4093,gbif,35.33,71.83,Pakistan,Asia,1110.57,17.04,5.78,3.10
+gbif_4350,gbif,35.67,71.67,Pakistan,Asia,416.41,18.08,7.58,3.02
+GNS_18083,genesys,4.38,9.07,Cameroon,Central Africa,2800.48,29.20,24.12,3.02
+GNS_17981,genesys,41.33,13.78,Italy,Europe,933.50,20.33,13.73,3.01
+gbif_5616,gbif,34.92,35.92,Syria,Asia,882.85,24.30,18.07,2.98
+wiews_13042,wiews,-16.73,27.93,Zambia,East Africa,773.59,32.06,25.44,2.96
+wiews_4996,wiews,35.88,71.78,Pakistan,Asia,327.08,20.40,9.80,2.95
+wiews_27658,wiews,39.62,3.12,Spain,Europe,658.62,22.27,15.14,2.94
+wiews_5228,wiews,41.77,-8.28,Portugal,Europe,1919.13,17.63,8.61,2.87
+wiews_1296,wiews,14.78,38.77,Eritrea,East Africa,733.81,29.10,14.60,2.82
+gbif_5555,gbif,40.42,23.48,Greece,Europe,499.56,19.91,11.06,2.82
+wiews_5010,wiews,35.23,71.83,Pakistan,Asia,1246.11,19.45,7.95,2.81
+gbif_5120,gbif,30.38,67.17,Pakistan,Asia,264.17,23.66,11.58,2.79
+gbif_6530,gbif,41.92,-8.47,Portugal,Europe,2262.00,18.87,10.07,2.78
+wiews_14120,wiews,37.67,-1.68,Spain,Europe,310.18,24.21,14.06,2.71
+wiews_14140,wiews,37.62,-2.77,Spain,Europe,313.76,23.11,10.37,2.71
+wiews_1379,wiews,31.98,76.78,India,Asia,2401.67,24.05,13.13,2.69
+wiews_14152,wiews,42.08,-8.32,Portugal,Europe,2038.93,19.09,10.06,2.66
+GNS_16266,genesys,16.18,43.42,Yemen,Asia,352.58,32.14,22.77,2.65
+wiews_5258,wiews,39.48,-8.88,Portugal,Europe,833.06,18.97,10.82,2.64
+GNS_17751,genesys,14.93,120.58,Philippines,Asia,2148.77,33.27,27.16,2.61
+wiews_4984,wiews,34.42,73.22,Pakistan,Asia,1469.06,26.02,13.46,2.57
+wiews_27685,wiews,37.17,-3.73,Spain,Europe,313.07,23.49,11.56,2.56
+wiews_4995,wiews,35.58,71.78,Pakistan,Asia,480.17,20.18,9.47,2.50
+wiews_27680,wiews,39.02,-0.23,Spain,Europe,693.48,24.67,17.19,2.49
+wiews_1451,wiews,42.08,-8.62,Spain,Europe,1761.59,20.25,12.99,2.49
+GNS_17758,genesys,14.97,120.92,Philippines,Asia,2018.55,32.62,26.32,2.45
+wiews_7348,wiews,14.28,-16.73,Senegal,West Africa,584.95,34.15,25.81,2.42
+gbif_4586,gbif,28.57,82.42,Nepal,Asia,1937.13,24.76,13.46,2.42
+gbif_6347,gbif,-2.23,40.12,Kenya,East Africa,742.94,36.15,27.92,2.36
+GNS_3617,genesys,-24.88,25.32,Botswana,Southern Africa,467.73,28.70,14.76,2.33
+wiews_1330,wiews,12.43,75.72,India,Asia,3406.37,26.43,18.14,2.32
+GNS_17253,genesys,-26.48,29.98,South Africa,Southern Africa,786.52,23.35,10.75,2.32
+wiews_5137,wiews,40.73,-8.53,Portugal,Europe,1206.44,20.25,11.93,2.20
+wiews_5009,wiews,35.12,71.97,Pakistan,Asia,1070.43,23.47,11.56,2.14
+GNS_7652,genesys,-20.98,27.27,Botswana,Southern Africa,522.11,29.97,16.25,2.12
+gbif_5389,gbif,27.57,85.12,Nepal,Asia,1925.24,21.92,12.92,2.09
+wiews_2995,wiews,-0.78,34.98,Kenya,East Africa,1955.26,25.47,14.79,2.03
+GNS_1116,genesys,-23.57,27.12,South Africa,Southern Africa,472.19,30.96,17.37,2.02
+wiews_27639,wiews,36.42,-5.47,Spain,Europe,1021.71,23.57,15.86,2.01
+gbif_4264,gbif,13.32,33.77,Sudan,North Africa,603.77,38.77,26.38,1.98
+gbif_5867,gbif,-1.73,40.12,Kenya,East Africa,666.01,36.18,26.99,1.97
+wiews_5041,wiews,29.52,69.03,Pakistan,Asia,346.29,29.38,16.87,1.97
+GNS_17193,genesys,9.57,77.03,India,Asia,2246.74,25.70,18.44,1.95
+wiews_14147,wiews,38.83,-0.33,Spain,Europe,696.36,22.92,13.94,1.94
+GNS_15452,genesys,-8.82,-36.27,Brazil,Americas,900.41,26.45,18.76,1.92
+gbif_4945,gbif,36.12,36.98,Syria,Asia,401.67,26.23,14.25,1.91
+wiews_1525,wiews,8.47,39.27,Ethiopia,East Africa,872.24,28.27,15.48,1.84
+wiews_27679,wiews,38.98,-0.33,Spain,Europe,809.60,22.77,13.87,1.82
+GNS_16610,genesys,2.12,42.27,Somalia,East Africa,610.22,37.87,27.21,1.81
+gbif_3953,gbif,26.88,87.83,Nepal,Asia,2129.13,24.43,15.68,1.80
+wiews_14127,wiews,37.52,-7.28,Spain,Europe,491.24,24.70,13.73,1.76
+gbif_5771,gbif,34.77,72.38,Pakistan,Asia,868.30,25.56,13.51,1.72
+wiews_1319,wiews,16.07,38.23,Eritrea,East Africa,527.98,30.20,17.21,1.70
+wiews_342,wiews,-21.68,-64.67,Bolivia,Americas,771.11,24.78,12.94,1.69
+wiews_7606,wiews,-9.43,34.92,Tanzania,East Africa,1706.06,23.85,15.02,1.63
+GNS_2839,genesys,25.07,102.67,China,Asia,1046.67,22.98,13.86,1.57
+wiews_1643,wiews,21.27,73.22,India,Asia,1806.10,35.50,25.38,1.53
+GNS_20823,genesys,10.97,31.77,Sudan,North Africa,686.38,37.32,26.15,1.53
+wiews_14151,wiews,38.98,-0.57,Spain,Europe,643.98,24.72,13.64,1.48
+gbif_4356,gbif,34.67,72.83,Pakistan,Asia,1042.06,25.14,14.00,1.44
+GNS_15666,genesys,-16.02,35.52,Malawi,East Africa,2112.25,27.77,18.93,1.42
+gbif_3988,gbif,12.72,24.27,Sudan,North Africa,713.36,33.24,20.70,1.40
+GNS_16249,genesys,13.57,44.17,Yemen,Asia,567.88,30.69,20.88,1.38
+wiews_5026,wiews,32.77,72.72,Pakistan,Asia,598.08,28.72,18.74,1.20
+wiews_346,wiews,-18.48,-64.22,Bolivia,Americas,629.36,26.54,15.72,1.17
+GNS_15573,genesys,-9.72,33.52,Malawi,East Africa,1644.70,27.48,18.95,1.16
+wiews_7719,wiews,-6.62,36.77,Tanzania,East Africa,705.69,27.57,18.05,1.16
