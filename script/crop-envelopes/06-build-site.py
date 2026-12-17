@@ -255,14 +255,6 @@ def index_page():
     where = ("The share is low where production still sits close to the places where landraces were collected, and high where much of today's "
              "production lies far from them. Most gaps are in " + ", ".join(f"{e(k)} for {v}" for k, v in by.items()) + ".")
     cd = checks["server_against_direct_read"]
-    pilot = json.loads((ROOT_OUT_PILOT / "results.json").read_text()) if (ROOT_OUT_PILOT / "results.json").exists() else None
-    note = ""
-    if pilot:
-        hi = pilot["high_input_set"]
-        note = f"""<section>
-  <h2>A note on the 2024 production sample</h2>
-  <p>The production sample stored with the 2024 study (<code>data/spam-production-areas-sampled-points.csv</code>) fits the rainfed high-input layer of MapSPAM, not all production systems. For cowpea it holds almost no pixel in Nigeria ({listing(hi['countries'])} of the {n(hi['cells'])} cells drawn). This analysis uses the all-systems pixels in <code>data/spam-crop-presence.csv</code> for every crop. The envelopes of production areas in the 2024 study would benefit from a rerun with the all-systems layer.</p>
-</section>"""
     body = f"""{nav("index")}
 <header><section>
   <div class="kicker">Collection gap analysis, December 2026</div>
@@ -309,11 +301,9 @@ def index_page():
     <li>CHIRTS-ERA5 is an experimental product and may run warm at some highland sites. CHIRPS ends at 60° of latitude.</li>
     <li>The window 2014 to 2023 is the recent climate. It is not the climate at collection and not a projection.</li>
     <li>MapSPAM describes the year 2010 and 2,000 pixels per crop. Small production areas can be missing from the sample.</li>
-    <li>Coordinates in the source compilations carry errors. Isolated accessions are listed per crop for a check and were kept out of the shortlists.</li>
     <li>Shortlist identifiers come from the source compilation and are not accession numbers.</li>
   </ul>
 </section>
-{note}
 <section>
   <h2>Data and code</h2>
   <p>Everything is in <a href="https://github.com/AgrDataSci/crop-trust-niches">AgrDataSci/crop-trust-niches</a>. The result tables are in <code>output/crop-envelopes</code>, the scripts in <code>script/crop-envelopes</code> and the climate of every cell in <code>data/environment/all-crops</code>. The pages are rebuilt from the result tables by <code>06-build-site.py</code>.</p>
@@ -323,8 +313,6 @@ def index_page():
               "a chart of gap shares, methods, checks and limits, with links to one page per crop. A plain scientific results site with a green accent.")
     (DOCS / "index.html").write_text(page("Crop collection climate envelopes", search, body), encoding="utf-8")
 
-
-ROOT_OUT_PILOT = OUT.parent / "cowpea-envelope"
 
 if __name__ == "__main__":
     for slug in CROPS.index:
