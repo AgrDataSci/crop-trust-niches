@@ -1,6 +1,6 @@
 # crop-trust-niches
 
-**Authors.** Julian Ramirez-Villegas, Kauê de Sousa and Hannes Gaisberger (2024 study). Kauê de Sousa (2026 analysis). Full credits are in [Authors and attribution](#authors-and-attribution).
+**Authors.** Julian Ramirez-Villegas, Kauê de Sousa and Hannes Gaisberger (2024 study). Kauê de Sousa and Marie-Angélique Laporte (2026 analysis). Full credits are in [Authors and attribution](#authors-and-attribution).
 
 Data and code behind the study *Assessing the crop diversity conserved in Article 15 collections for their importance to climate change adaptation* (Ramirez-Villegas, de Sousa and Gaisberger, 2024, final report to the Global Crop Diversity Trust), plus a 2026 analysis of the climate envelopes of eleven crop collections built on the same data.
 
@@ -135,11 +135,11 @@ Julian Ramirez-Villegas, Kauê de Sousa and Hannes Gaisberger, Alliance of Biove
 
 ### The 2026 analysis
 
-Kauê de Sousa prepared the climate envelopes, the gap analysis and the website in December 2026, with Claude (Anthropic) as AI assistant, on the data of the 2024 study. The approach follows Luigi Guarino, who set the question and the method for cowpea in his blog post. Brayden Youngberg and Kauê de Sousa built the environment data layer of maniva that supplied the climate.
+Kauê de Sousa and Marie-Angélique Laporte prepared the climate envelopes, the gap analysis and the website in December 2026, with Claude (Anthropic) as AI assistant, on the data of the 2024 study. The approach follows Luigi Guarino, who set the question and the method for cowpea in his blog post. Brayden Youngberg and Kauê de Sousa built the environment data layer of maniva that supplied the climate.
 
 To cite this repository, name the 2024 report above and the repository address. It has no DOI and no licence file yet.
 
-> de Sousa K, Ramirez-Villegas J, Gaisberger H (2026). crop-trust-niches. Climate envelopes of crop collections and their gaps against production areas. https://github.com/AgrDataSci/crop-trust-niches
+> de Sousa K, Laporte M-A (2026). crop-trust-niches. Climate envelopes of crop collections and their gaps against production areas. https://github.com/AgrDataSci/crop-trust-niches
 
 ### Data and tools this work rests on
 

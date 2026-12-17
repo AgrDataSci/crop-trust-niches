@@ -268,7 +268,7 @@ def index_page():
   <div class="kicker">Collection gap analysis, December 2026</div>
   <h1>Do genebank collections cover the climates where crops are grown?</h1>
   <p class="lede">For {len(low)} of {len(sp)} crops fewer than 5% of production cells lack a close climate match among landrace collection sites. The share runs from {best.gap_share_pct:.1f}% for {e(best.crop.lower())} to {worst.gap_share_pct:.1f}% for {e(worst.crop.lower())}.</p>
-  <p class="byline">Prepared by Kauê de Sousa with Claude, on the data of the 2024 study for the Global Crop Diversity Trust by Julian Ramirez-Villegas, Kauê de Sousa and Hannes Gaisberger. The approach follows the blog post by Guarino (2026), <a href="{BLOG}">Probing the climatic envelope of cowpea</a>, and extends it to production areas, wild relatives and {len(s)} crops. Climate values read on {RETRIEVED}.</p>
+  <p class="byline">Prepared by Kauê de Sousa and Marie-Angélique Laporte with Claude, on the data of the 2024 study for the Global Crop Diversity Trust by Julian Ramirez-Villegas, Kauê de Sousa and Hannes Gaisberger. The approach follows the blog post by Guarino (2026), <a href="{BLOG}">Probing the climatic envelope of cowpea</a>, and extends it to production areas, wild relatives and {len(s)} crops. Climate values read on {RETRIEVED}.</p>
 </section></header>
 <section aria-label="Summary"><div class="tiles">
   <div class="tile"><b>{len(s)}</b><span>crops, {len(sp)} of them with production areas in MapSPAM</span></div>
