@@ -1,5 +1,7 @@
 # crop-trust-niches
 
+**Authors.** Julian Ramirez-Villegas, Kauê de Sousa and Hannes Gaisberger (2024 study). Kauê de Sousa (2026 analysis). Full credits are in [Authors and attribution](#authors-and-attribution).
+
 Data and code behind the study *Assessing the crop diversity conserved in Article 15 collections for their importance to climate change adaptation* (Ramirez-Villegas, de Sousa and Gaisberger, 2024, final report to the Global Crop Diversity Trust), plus a 2026 analysis of the climate envelopes of eleven crop collections built on the same data.
 
 The repository answers one practical question. Do the places where genebank accessions were collected cover the climates where the crop is grown?
@@ -123,20 +125,38 @@ Steps 3 to 6 run offline from the files in the repository. Step 2 downloads from
 - **Gap.** A production cell farther from every landrace cell than a threshold. The threshold is the 95th percentile of the distance between each landrace cell and its nearest neighbour in the collection, so each crop has its own (0.13 for wheat to 0.51 for African rice).
 - **Envelope.** The range of climates covered by a set of cells.
 
-## Credits and how to cite
+## Authors and attribution
 
-The 2024 study was carried out by Julian Ramirez-Villegas, Kauê de Sousa and Hannes Gaisberger for the Global Crop Diversity Trust. The 2026 analysis was prepared in December 2026 by Kauê de Sousa with Claude (Anthropic), using maniva and its environment data layer. Luigi Guarino's post set the question.
+### The 2024 study
 
-Cite the data sources for any value you use.
+Julian Ramirez-Villegas, Kauê de Sousa and Hannes Gaisberger, Alliance of Bioversity International and CIAT. They designed and carried out the study and wrote its final report for the Global Crop Diversity Trust (28 February 2024). The cleaned landrace and wild relative tables, the production samples and the R scripts in this repository are their work.
 
-- maniva. An open commons for agricultural research. https://doi.org/10.5281/zenodo.24011051
-- Youngberg B, de Sousa K. Environmental data access for research. AI-ready tools for weather, soil and elevation. https://doi.org/10.5281/zenodo.25092615
-- Funk C et al. (2026). The Climate Hazards Center Infrared Precipitation with Stations, Version 3. Scientific Data 13, 718. Data https://doi.org/10.15780/G2JQ0P
-- CHIRTS-ERA5 daily temperature, Climate Hazards Center, redistributed at https://huggingface.co/datasets/CGIAR-CDH/chirts-era5-daily (accessed 17 December 2026)
-- Guarino L (2026). Probing the climatic envelope of cowpea. Agricultural Biodiversity Weblog. https://agro.biodiver.se/2026/12/probing-the-climatic-envelope-of-cowpea/
-- Ramirez-Villegas J et al. (2022). State of ex situ conservation of landrace groups of 25 major crops. Nature Plants 8, 491-499. https://doi.org/10.1038/s41477-022-01144-8
-- Castañeda-Álvarez NP et al. (2016). Global conservation priorities for crop wild relatives. Nature Plants 2, 1-6.
-- IFPRI (2019). Global Spatially-Disaggregated Crop Production Statistics Data for 2010 Version 2.0. https://doi.org/10.7910/DVN/PRFF8V
+> Ramirez-Villegas J, de Sousa K, Gaisberger H (2024). Assessing the crop diversity conserved in Article 15 collections for their importance to climate change adaptation. Final report submitted to the Global Crop Diversity Trust. Alliance of Bioversity International and CIAT.
+
+### The 2026 analysis
+
+Kauê de Sousa prepared the climate envelopes, the gap analysis and the website in December 2026, with Claude (Anthropic) as AI assistant, on the data of the 2024 study. The approach follows Luigi Guarino, who set the question and the method for cowpea in his blog post. Brayden Youngberg and Kauê de Sousa built the environment data layer of maniva that supplied the climate.
+
+To cite this repository, name the 2024 report above and the repository address. It has no DOI and no licence file yet.
+
+> de Sousa K, Ramirez-Villegas J, Gaisberger H (2026). crop-trust-niches. Climate envelopes of crop collections and their gaps against production areas. https://github.com/AgrDataSci/crop-trust-niches
+
+### Data and tools this work rests on
+
+Cite the source of any value you use.
+
+| What | Authors and reference |
+|---|---|
+| The question and the cowpea method | Guarino L (2026). Probing the climatic envelope of cowpea. Agricultural Biodiversity Weblog. https://agro.biodiver.se/2026/12/probing-the-climatic-envelope-of-cowpea/ |
+| Landrace records | Ramirez-Villegas J et al. (2022). State of ex situ conservation of landrace groups of 25 major crops. Nature Plants 8, 491-499. https://doi.org/10.1038/s41477-022-01144-8 |
+| Wild relative records | Castañeda-Álvarez NP et al. (2016). Global conservation priorities for crop wild relatives. Nature Plants 2, 1-6. |
+| Production areas | IFPRI (2019). Global Spatially-Disaggregated Crop Production Statistics Data for 2010 Version 2.0 (MapSPAM). https://doi.org/10.7910/DVN/PRFF8V |
+| Rainfall | Funk C et al. (2026). The Climate Hazards Center Infrared Precipitation with Stations, Version 3. Scientific Data 13, 718. Data https://doi.org/10.15780/G2JQ0P |
+| Temperature | CHIRTS-ERA5 daily temperature, Climate Hazards Center, University of California Santa Barbara, redistributed at https://huggingface.co/datasets/CGIAR-CDH/chirts-era5-daily (accessed 17 December 2026). Method in Funk C et al. (2019), Journal of Climate. |
+| Access to the climate data | Youngberg B, de Sousa K. Environmental data access for research. AI-ready tools for weather, soil and elevation. https://doi.org/10.5281/zenodo.25092615 |
+| Framework | maniva. An open commons for agricultural research. https://doi.org/10.5281/zenodo.24011051 |
+
+The accessions themselves were collected, conserved and documented by genebanks and their partners, and reached the compilations above through Genesys, WIEWS, GBIF, USDA and the CGIAR genebanks (AfricaRice, CIAT, CIMMYT, CIP, ICARDA, ICRISAT, IITA and IRRI). Their work is the base of every number here.
 
 ## For AI assistants
 
